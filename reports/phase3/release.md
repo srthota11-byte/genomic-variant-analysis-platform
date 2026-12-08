@@ -18,12 +18,12 @@ The public subset has **268 records and 268 distinct normalized alleles and Vari
 - Reference accession `GCF_000001405.40`, GRCh38.p14.
 - Exact subset file SHA-256 `d217ec1f6ca06a064bcca4a55c49a4f9b93311af1ea848aae016a7b343c7df93`. The [selection manifest](../../web/public/demo/manifest.json) names the exact groups, per-group limits and ordering. The repeated selection deduplicates by source ordinal.
 - The seven-row public walkthrough uses three matched inputs, one valid miss, one REF mismatch, one unsupported allele and one malformed row. Source hits were checked against the displayed subset. The public site uses the packaged extract and precomputed results. Browsers can download the [example VCF](../../web/public/demo/example.vcf) and its CSV.
-- The reviewed publication includes project source, workflows, tests, docs, public fixture and demo assets, and historical reports derived from public ClinVar inputs. The Pages artifact is the static `web/out` tree. Git exclusions cover the reference and source cache, PostgreSQL data, build files, test traces and credentials.
+- The reviewed publication includes 84 project files covering source, workflows, tests, docs, public fixture and demo assets, and historical reports derived from public ClinVar inputs. The Pages artifact is the static `web/out` tree. Git exclusions cover the reference and source cache, PostgreSQL data, build files, test traces and credentials.
 - Attribution and source terms are distinct from the project's software rights notice. [NCBI ClinVar data-use policy](https://www.ncbi.nlm.nih.gov/clinvar/docs/maintenance_use/) · [Software notice](../../LICENSE.md).
 
 ## Verification and measurements
 
-Native PostgreSQL tests passed with the full integration suite enabled. The static and synthetic fixture browser suite passed 12 tests. Eight tests passed against the real full catalog. Chromium runs checked desktop and a 390 px narrow viewport, including keyboard navigation and local annotations. The tests exercised Phase 1 to Phase 2 migration and a clean upgrade. Compose configuration validated. A Docker Engine executable was unavailable, so container build and boot were unverified.
+All 53 Python tests passed with PostgreSQL integration enabled. The static and synthetic fixture browser suite passed 12 tests. Eight browser tests passed against the real full catalog. Four additional tests passed against the deployed HTTPS site. Chromium runs checked desktop and a 390 px narrow viewport, including keyboard navigation, direct URLs, the VCF walkthrough, and downloads. The tests exercised Phase 1 to Phase 2 migration and a clean upgrade. Type checking, static build, lock verification and npm audit passed. The rendered layout checks reported zero findings.
 
 The Phase 2 238 ms figure remains the warm median for matching 10,000 accepted catalog alleles, measured without upload processing. The separate Phase 3 [loopback upload timing artifact](upload-timings.json) used one warmup and three timed trials per public fixture size.
 
@@ -51,8 +51,18 @@ NEXT_TELEMETRY_DISABLED=1 NEXT_PUBLIC_GVAP_MODE=demo NEXT_PUBLIC_BASE_PATH=/geno
 npx playwright install chromium
 GVAP_BROWSER_DATABASE_URL="postgresql+psycopg://$(id -un)@127.0.0.1:55432/gvap_browser" npm run test:e2e
 GVAP_FULL_BROWSER=1 npm run test:e2e -- --project=local-desktop --project=local-narrow
+PAGES_URL=https://srthota11-byte.github.io/genomic-variant-analysis-platform/ npm run test:e2e
 ```
 
 ## Public release
 
-Target repository `srthota11-byte/genomic-variant-analysis-platform`. Hosted verification is pending.
+- [Public GitHub repository](https://github.com/srthota11-byte/genomic-variant-analysis-platform)
+- [HTTPS demo](https://srthota11-byte.github.io/genomic-variant-analysis-platform/)
+- [GitHub Actions verification and Pages deploy](https://github.com/srthota11-byte/genomic-variant-analysis-platform/actions/runs/47968495762)
+- [Hosted container build and boot](https://github.com/srthota11-byte/genomic-variant-analysis-platform/actions/runs/47968495913)
+
+The Pages smoke fetched the subset over HTTPS and verified the exact local SHA-256. The public flows used static files without API calls. Project paths, direct query-string links, example VCF and generated CSV were exercised against the deployed site. The Pages build is reproducible from the tagged dependency versions and public fixture files.
+
+Docker Engine was unavailable on the Mac. Hosted Docker Compose v2.38.2 built the PostgreSQL-backed CLI, API and web stack, upgraded and seeded a 21-record synthetic snapshot, then booted the API and web containers and verified their loopback HTTP responses. The first hosted check reached both services but its last assertion used ripgrep, which was absent on that runner. The rerun used the available text check and succeeded. Full-catalog container ingestion and opt-in container upload remain unverified. Native opt-in upload and full-catalog searches were exercised end to end.
+
+The software notice adds no software license. ClinVar's separate data-use policy governs source attribution.
