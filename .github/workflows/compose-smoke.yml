@@ -43,6 +43,6 @@ jobs:
           curl --retry 10 --retry-all-errors --max-time 10 --fail --silent --show-error             http://127.0.0.1:8000/v1/dataset |
             python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["scope"]=="test" and d["counts"]["accepted"]==21 and not d["annotation_enabled"]'
           curl --retry 10 --retry-all-errors --max-time 20 --fail --silent --show-error             -o /tmp/gvap-compose-web.html http://127.0.0.1:3000/
-          rg -q 'Variant Atlas' /tmp/gvap-compose-web.html
+          grep -qF 'Variant Atlas' /tmp/gvap-compose-web.html
       - if: failure()
         run: docker compose logs db api web
