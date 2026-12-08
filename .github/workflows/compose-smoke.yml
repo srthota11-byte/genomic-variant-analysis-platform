@@ -1,0 +1,48 @@
+name: Compose container smoke
+on:
+  push:
+    branches: [main]
+    paths: ["Dockerfile", ".dockerignore", "compose.yaml", "web/Dockerfile", "web/.dockerignore", ".github/workflows/compose-smoke.yml", "scripts/web_fixture.py"]
+  pull_request:
+    paths: ["Dockerfile", ".dockerignore", "compose.yaml", "web/Dockerfile", "web/.dockerignore", ".github/workflows/compose-smoke.yml", "scripts/web_fixture.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compose:
+    runs-on: ubuntu-24.04
+    env:
+      GVAP_DB_PASSWORD: offline_ci_only
+      GVAP_ENABLE_UPLOAD: "0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Build project images and boot PostgreSQL
+        run: |
+          docker compose version
+          echo "GVAP_UID=$(id -u)" >> "$GITHUB_ENV"
+          echo "GVAP_GID=$(id -g)" >> "$GITHUB_ENV"
+          mkdir -p .cache/inputs reports
+          docker compose config --quiet
+          docker compose build cli api web
+          docker compose up -d --wait db
+      - name: Seed the compact catalog through the application image
+        run: |
+          docker compose run --rm -T -v "$PWD/scripts:/checks:ro" cli python - <<'PY'
+          import sys
+          from pathlib import Path
+          from gvap import database
+          sys.path.insert(0, "/checks")
+          from web_fixture import seed
+          seed(database.engine(), Path("/tmp/compose-fixture"))
+          PY
+      - name: Boot local API and web, verify loopback services
+        run: |
+          docker compose up --no-build -d api web
+          curl --retry 10 --retry-all-errors --max-time 10 --fail --silent --show-error             http://127.0.0.1:8000/v1/dataset |
+            python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["scope"]=="test" and d["counts"]["accepted"]==21 and not d["annotation_enabled"]'
+          curl --retry 10 --retry-all-errors --max-time 20 --fail --silent --show-error             -o /tmp/gvap-compose-web.html http://127.0.0.1:3000/
+          rg -q 'Variant Atlas' /tmp/gvap-compose-web.html
+      - if: failure()
+        run: docker compose logs db api web
