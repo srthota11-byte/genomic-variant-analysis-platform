@@ -1,0 +1,71 @@
+{
+  "fixture_sha256": "f2874004e61c8f660675b5d825e1bca3e98933ca46642dd86e37e77be51a1d6d",
+  "protocol": "Loopback HTTP upload, parsing, matching, response download and JSON decode. Larger fixture cycles the seven example rows in memory. Uvicorn startup verification, browser rendering and CSV export are outside measured time.",
+  "public_fixture": "web/public/demo/example.vcf",
+  "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9",
+  "results": [
+    {
+      "bytes": 254,
+      "median_http_seconds": 0.009494999998423737,
+      "outcomes": {
+        "malformed": 1,
+        "matched": 3,
+        "ref_mismatch": 1,
+        "unsupported": 1,
+        "valid_miss": 1
+      },
+      "rows": 7,
+      "samples": [
+        {
+          "http_seconds": 0.009590417001163587,
+          "matcher_seconds": 0.0076138749936944805,
+          "response_bytes": 2204
+        },
+        {
+          "http_seconds": 0.009494999998423737,
+          "matcher_seconds": 0.007397583998681512,
+          "response_bytes": 2202
+        },
+        {
+          "http_seconds": 0.009278874997107778,
+          "matcher_seconds": 0.007392958003038075,
+          "response_bytes": 2203
+        }
+      ],
+      "sha256": "f2874004e61c8f660675b5d825e1bca3e98933ca46642dd86e37e77be51a1d6d"
+    },
+    {
+      "bytes": 250082,
+      "median_http_seconds": 0.29593791699880967,
+      "outcomes": {
+        "malformed": 1428,
+        "matched": 4287,
+        "ref_mismatch": 1428,
+        "unsupported": 1428,
+        "valid_miss": 1429
+      },
+      "rows": 10000,
+      "samples": [
+        {
+          "http_seconds": 0.312653875000251,
+          "matcher_seconds": 0.14323766699817497,
+          "response_bytes": 2551338
+        },
+        {
+          "http_seconds": 0.29593791699880967,
+          "matcher_seconds": 0.15479454200249165,
+          "response_bytes": 2551340
+        },
+        {
+          "http_seconds": 0.2927767090004636,
+          "matcher_seconds": 0.15208800000254996,
+          "response_bytes": 2551341
+        }
+      ],
+      "sha256": "1db9ee502b7e5083cb0223690de88c54ac8a7f713f850c55afe05cfd61d3751c"
+    }
+  ],
+  "scope": "full",
+  "trials": 3,
+  "warmups": 1
+}

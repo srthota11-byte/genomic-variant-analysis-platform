@@ -1,0 +1,36 @@
+{
+  "fasta": {
+    "bytes": 972898531,
+    "downloaded_at": "2026-12-06T15:53:26.075509+00:00",
+    "filename": "GCF_000001405.40_GRCh38.p14_genomic.fna.gz",
+    "md5": "c30471567037b2b2389d43c908c653e1",
+    "sha256": "11912a45a545bf01a10b2a7f10eb7a42924436b4d19b476b1899834fb7ba74a3",
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz"
+  },
+  "november": {
+    "bytes": 201346922,
+    "downloaded_at": "2026-12-06T15:42:26.442010+00:00",
+    "filename": "clinvar_20261101.vcf.gz",
+    "md5": "d10e4ce308dc3f9dc10b94d3027b00f1",
+    "sha256": "0f0f848b8c23c3d994f572c91d84674aec5d8206269aec6605dc09ca88b4a3b4",
+    "source_date": "2026-11-01",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261101.vcf.gz"
+  },
+  "october": {
+    "bytes": 200145964,
+    "downloaded_at": "2026-12-06T15:42:40.854170+00:00",
+    "filename": "clinvar_20261004.vcf.gz",
+    "md5": "c665dba2aa11f745fc38a6973af8025e",
+    "sha256": "4bff32d11c1757330d39b27605a6b2cbf0a81aa1213221f93988357064413581",
+    "source_date": "2026-10-04",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261004.vcf.gz"
+  },
+  "report": {
+    "bytes": 79172,
+    "downloaded_at": "2026-12-06T15:41:35.156433+00:00",
+    "filename": "GCF_000001405.40_GRCh38.p14_assembly_report.txt",
+    "md5": "397f7f7c9f6b8c06600a74f7deb2e67f",
+    "sha256": "04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989",
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_assembly_report.txt"
+  }
+}

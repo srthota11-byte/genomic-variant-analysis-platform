@@ -1,0 +1,15 @@
+*
+!.python-version
+!pyproject.toml
+!uv.lock
+!src/
+!src/**
+!tests/
+!tests/**
+!benchmarks/
+!benchmarks/*.json
+!migrations/
+!migrations/**
+!inputs.json
+!alembic.ini
+**/__pycache__/

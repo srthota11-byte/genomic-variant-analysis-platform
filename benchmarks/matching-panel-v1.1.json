@@ -1,0 +1,1982 @@
+{
+  "version": "1.1.0",
+  "selection": "early-chromosome-1-source-order-v1",
+  "public": {
+    "scope": "full",
+    "source": {
+      "bytes": 201346922,
+      "downloaded_at": "2026-12-06T15:42:26.442010+00:00",
+      "filename": "clinvar_20261101.vcf.gz",
+      "md5": "d10e4ce308dc3f9dc10b94d3027b00f1",
+      "sha256": "0f0f848b8c23c3d994f572c91d84674aec5d8206269aec6605dc09ca88b4a3b4",
+      "source_date": "2026-11-01",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261101.vcf.gz"
+    },
+    "reference_fasta": {
+      "bytes": 972898531,
+      "downloaded_at": "2026-12-06T15:53:26.075509+00:00",
+      "filename": "GCF_000001405.40_GRCh38.p14_genomic.fna.gz",
+      "md5": "c30471567037b2b2389d43c908c653e1",
+      "sha256": "11912a45a545bf01a10b2a7f10eb7a42924436b4d19b476b1899834fb7ba74a3",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz"
+    },
+    "assembly_report": {
+      "bytes": 79172,
+      "downloaded_at": "2026-12-06T15:41:35.156433+00:00",
+      "filename": "GCF_000001405.40_GRCh38.p14_assembly_report.txt",
+      "md5": "397f7f7c9f6b8c06600a74f7deb2e67f",
+      "sha256": "04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_assembly_report.txt"
+    },
+    "cases": [
+      {
+        "id": "public-01",
+        "category": "exact_deletion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 66926,
+          "ref": "AG",
+          "alt": "A"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "3385321"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 1,
+          "variation_id": "3385321",
+          "allele": [
+            66926,
+            "AG",
+            "A"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 66886,
+          "end": 66966,
+          "reference": "AGATGTCTTAACTACGTTAGCAAGAAATTCCTTTTGCTAAAGAATAGCATTCCTGAATTCTTACTAACAGCCATGATAGAA",
+          "input_haplotype": "AGATGTCTTAACTACGTTAGCAAGAAATTCCTTTTGCTAAAAATAGCATTCCTGAATTCTTACTAACAGCCATGATAGAA",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 1,
+              "variation_id": "3385321",
+              "allele": [
+                66926,
+                "AG",
+                "A"
+              ],
+              "reduced_edit": [
+                66927,
+                "G",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-02",
+        "category": "exact_snv",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "2205837"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 2,
+          "variation_id": "2205837",
+          "allele": [
+            69134,
+            "A",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69094,
+          "end": 69174,
+          "reference": "GTGACTGAATTCATTTTTCTGGGTCTCTCTGATTCTCAGGAACTCCAGACCTTCCTATTTATGTTGTTTTTTGTATTCTAT",
+          "input_haplotype": "GTGACTGAATTCATTTTTCTGGGTCTCTCTGATTCTCAGGGACTCCAGACCTTCCTATTTATGTTGTTTTTTGTATTCTAT",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 2,
+              "variation_id": "2205837",
+              "allele": [
+                69134,
+                "A",
+                "G"
+              ],
+              "reduced_edit": [
+                69134,
+                "A",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-03",
+        "category": "exact_snv",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 69241,
+          "ref": "C",
+          "alt": "T"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4562067"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 3,
+          "variation_id": "4562067",
+          "allele": [
+            69241,
+            "C",
+            "T"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69201,
+          "end": 69281,
+          "reference": "TATTGTCATAACAGTGGTATCTGACTCCCACCTTCACTCTCCCATGTACTTCCTGCTAGCCAACCTCTCACTCATTGATCT",
+          "input_haplotype": "TATTGTCATAACAGTGGTATCTGACTCCCACCTTCACTCTTCCATGTACTTCCTGCTAGCCAACCTCTCACTCATTGATCT",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 3,
+              "variation_id": "4562067",
+              "allele": [
+                69241,
+                "C",
+                "T"
+              ],
+              "reduced_edit": [
+                69241,
+                "C",
+                "T"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-04",
+        "category": "exact_snv",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69308,
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "3925305"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 4,
+          "variation_id": "3925305",
+          "allele": [
+            69308,
+            "A",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69268,
+          "end": 69348,
+          "reference": "TCACTCATTGATCTGTCTCTGTCTTCAGTCACAGCCCCCAAGATGATTACTGACTTTTTCAGCCAGCGCAAAGTCATCTCT",
+          "input_haplotype": "TCACTCATTGATCTGTCTCTGTCTTCAGTCACAGCCCCCAGGATGATTACTGACTTTTTCAGCCAGCGCAAAGTCATCTCT",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 4,
+              "variation_id": "3925305",
+              "allele": [
+                69308,
+                "A",
+                "G"
+              ],
+              "reduced_edit": [
+                69308,
+                "A",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-05",
+        "category": "exact_snv",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 69314,
+          "ref": "T",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "3205580"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 5,
+          "variation_id": "3205580",
+          "allele": [
+            69314,
+            "T",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69274,
+          "end": 69354,
+          "reference": "ATTGATCTGTCTCTGTCTTCAGTCACAGCCCCCAAGATGATTACTGACTTTTTCAGCCAGCGCAAAGTCATCTCTTTCAAG",
+          "input_haplotype": "ATTGATCTGTCTCTGTCTTCAGTCACAGCCCCCAAGATGAGTACTGACTTTTTCAGCCAGCGCAAAGTCATCTCTTTCAAG",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 5,
+              "variation_id": "3205580",
+              "allele": [
+                69314,
+                "T",
+                "G"
+              ],
+              "reduced_edit": [
+                69314,
+                "T",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-06",
+        "category": "exact_snv",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69404,
+          "ref": "T",
+          "alt": "C"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "3925306"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 6,
+          "variation_id": "3925306",
+          "allele": [
+            69404,
+            "T",
+            "C"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69364,
+          "end": 69444,
+          "reference": "GTTCAGATATTTCTCCTTCACTTCTTTGGTGGGAGTGAGATGGTGATCCTCATAGCCATGGGCTTTGACAGATATATAGCA",
+          "input_haplotype": "GTTCAGATATTTCTCCTTCACTTCTTTGGTGGGAGTGAGACGGTGATCCTCATAGCCATGGGCTTTGACAGATATATAGCA",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 6,
+              "variation_id": "3925306",
+              "allele": [
+                69404,
+                "T",
+                "C"
+              ],
+              "reduced_edit": [
+                69404,
+                "T",
+                "C"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-07",
+        "category": "exact_snv",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 69416,
+          "ref": "T",
+          "alt": "C"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4832091"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 7,
+          "variation_id": "4832091",
+          "allele": [
+            69416,
+            "T",
+            "C"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69376,
+          "end": 69456,
+          "reference": "CTCCTTCACTTCTTTGGTGGGAGTGAGATGGTGATCCTCATAGCCATGGGCTTTGACAGATATATAGCAATATGCAAGCCC",
+          "input_haplotype": "CTCCTTCACTTCTTTGGTGGGAGTGAGATGGTGATCCTCACAGCCATGGGCTTTGACAGATATATAGCAATATGCAAGCCC",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 7,
+              "variation_id": "4832091",
+              "allele": [
+                69416,
+                "T",
+                "C"
+              ],
+              "reduced_edit": [
+                69416,
+                "T",
+                "C"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-08",
+        "category": "exact_snv",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69423,
+          "ref": "G",
+          "alt": "A"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "3205581"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 8,
+          "variation_id": "3205581",
+          "allele": [
+            69423,
+            "G",
+            "A"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69383,
+          "end": 69463,
+          "reference": "ACTTCTTTGGTGGGAGTGAGATGGTGATCCTCATAGCCATGGGCTTTGACAGATATATAGCAATATGCAAGCCCCTACACT",
+          "input_haplotype": "ACTTCTTTGGTGGGAGTGAGATGGTGATCCTCATAGCCATAGGCTTTGACAGATATATAGCAATATGCAAGCCCCTACACT",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 8,
+              "variation_id": "3205581",
+              "allele": [
+                69423,
+                "G",
+                "A"
+              ],
+              "reduced_edit": [
+                69423,
+                "G",
+                "A"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-09",
+        "category": "exact_snv",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 69506,
+          "ref": "C",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4127217"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 9,
+          "variation_id": "4127217",
+          "allele": [
+            69506,
+            "C",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69466,
+          "end": 69546,
+          "reference": "ACTACAATTATGTGTGGCAACGCATGTGTCGGCATTATGGCTGTCACATGGGGAATTGGCTTTCTCCATTCGGTGAGCCAG",
+          "input_haplotype": "ACTACAATTATGTGTGGCAACGCATGTGTCGGCATTATGGGTGTCACATGGGGAATTGGCTTTCTCCATTCGGTGAGCCAG",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 9,
+              "variation_id": "4127217",
+              "allele": [
+                69506,
+                "C",
+                "G"
+              ],
+              "reduced_edit": [
+                69506,
+                "C",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-10",
+        "category": "exact_deletion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 766399,
+          "ref": "GAATA",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4286633"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 22,
+          "variation_id": "4286633",
+          "allele": [
+            766399,
+            "GAATA",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 766359,
+          "end": 766439,
+          "reference": "CTTCACCTGTTGAATTCATAAGTTCATGTCTGAAAGGTGAGAATAAATACTTAATATTCACTAGGCAATTTCAGCAAAGTA",
+          "input_haplotype": "CTTCACCTGTTGAATTCATAAGTTCATGTCTGAAAGGTGAGAATACTTAATATTCACTAGGCAATTTCAGCAAAGTA",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 22,
+              "variation_id": "4286633",
+              "allele": [
+                766399,
+                "GAATA",
+                "G"
+              ],
+              "reduced_edit": [
+                766400,
+                "AATA",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-11",
+        "category": "exact_insertion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 809284,
+          "ref": "T",
+          "alt": "TGGTCAATCA"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "3892489"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 24,
+          "variation_id": "3892489",
+          "allele": [
+            809284,
+            "T",
+            "TGGTCAATCA"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 809244,
+          "end": 809324,
+          "reference": "ATCCTCCCTTTGTCAAGCGAGTCCTACACTACCCGCCCCTTGGTCACTCAGTAGCCGTCTTGGTTATCGGATCACCTGTTG",
+          "input_haplotype": "ATCCTCCCTTTGTCAAGCGAGTCCTACACTACCCGCCCCTTGGTCAATCAGGTCACTCAGTAGCCGTCTTGGTTATCGGATCACCTGTTG",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 24,
+              "variation_id": "3892489",
+              "allele": [
+                809284,
+                "T",
+                "TGGTCAATCA"
+              ],
+              "reduced_edit": [
+                809285,
+                "",
+                "GGTCAATCA"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-12",
+        "category": "exact_deletion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 930136,
+          "ref": "TCTC",
+          "alt": "T"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "1658573"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 52,
+          "variation_id": "1658573",
+          "allele": [
+            930136,
+            "TCTC",
+            "T"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 930096,
+          "end": 930176,
+          "reference": "TCCTCCTGCCCCACCTTCCTCTCCTCCTGCCCCACCTTCCTCTCCTCCTGCCCCACCAGAACCGGGGGCGGCTGGCAGACA",
+          "input_haplotype": "TCCTCCTGCCCCACCTTCCTCTCCTCCTGCCCCACCTTCCTCTCCTGCCCCACCAGAACCGGGGGCGGCTGGCAGACA",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 52,
+              "variation_id": "1658573",
+              "allele": [
+                930136,
+                "TCTC",
+                "T"
+              ],
+              "reduced_edit": [
+                930137,
+                "CTC",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-13",
+        "category": "exact_deletion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 930181,
+          "ref": "GAC",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4965288"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 60,
+          "variation_id": "4965288",
+          "allele": [
+            930181,
+            "GAC",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 930141,
+          "end": 930221,
+          "reference": "TCCTGCCCCACCAGAACCGGGGGCGGCTGGCAGACAAGAGGACAGTCGCCCTGCCTGCCGCCCGGAACCTGAAGAAGGAGC",
+          "input_haplotype": "TCCTGCCCCACCAGAACCGGGGGCGGCTGGCAGACAAGAGGAGTCGCCCTGCCTGCCGCCCGGAACCTGAAGAAGGAGC",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 60,
+              "variation_id": "4965288",
+              "allele": [
+                930181,
+                "GAC",
+                "G"
+              ],
+              "reduced_edit": [
+                930182,
+                "AC",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-14",
+        "category": "shifted_deletion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 930211,
+          "ref": "GAAG",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "2059344"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 74,
+          "variation_id": "2059344",
+          "allele": [
+            930210,
+            "TGAA",
+            "T"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 930170,
+          "end": 930250,
+          "reference": "GCAGACAAGAGGACAGTCGCCCTGCCTGCCGCCCGGAACCTGAAGAAGGAGCGAACTCCCAGCTTCTCTGCCAGCGATGGT",
+          "input_haplotype": "GCAGACAAGAGGACAGTCGCCCTGCCTGCCGCCCGGAACCTGAAGGAGCGAACTCCCAGCTTCTCTGCCAGCGATGGT",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 74,
+              "variation_id": "2059344",
+              "allele": [
+                930210,
+                "TGAA",
+                "T"
+              ],
+              "reduced_edit": [
+                930211,
+                "GAA",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-15",
+        "category": "shifted_deletion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 930329,
+          "ref": "AAG",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "2025454"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 124,
+          "variation_id": "2025454",
+          "allele": [
+            930328,
+            "GAA",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 930288,
+          "end": 930368,
+          "reference": "CAGGCTTGAAGCAGGAGGATGGTCCGCACATCCGTATCATGAAGAGAAGGTACTTGGACCAGGGCCGGACAGGAAGGCGCA",
+          "input_haplotype": "CAGGCTTGAAGCAGGAGGATGGTCCGCACATCCGTATCATGGAGAAGGTACTTGGACCAGGGCCGGACAGGAAGGCGCA",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 124,
+              "variation_id": "2025454",
+              "allele": [
+                930328,
+                "GAA",
+                "G"
+              ],
+              "reduced_edit": [
+                930329,
+                "AA",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-16",
+        "category": "exact_insertion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 935845,
+          "ref": "A",
+          "alt": "AGCC"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "1370201"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 204,
+          "variation_id": "1370201",
+          "allele": [
+            935845,
+            "A",
+            "AGCC"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 935805,
+          "end": 935885,
+          "reference": "CGTCCACCGCAGCCGCCACCTCGTTATGCCCGAGCATCAGAGCCGCTGTGAATTCCAGAGAGGCAGCCTGGAGATTGGCCT",
+          "input_haplotype": "CGTCCACCGCAGCCGCCACCTCGTTATGCCCGAGCATCAGAGCCGCCGCTGTGAATTCCAGAGAGGCAGCCTGGAGATTGGCCT",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 204,
+              "variation_id": "1370201",
+              "allele": [
+                935845,
+                "A",
+                "AGCC"
+              ],
+              "reduced_edit": [
+                935846,
+                "",
+                "GCC"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-17",
+        "category": "exact_insertion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 935908,
+          "ref": "A",
+          "alt": "AG"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4777315"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 235,
+          "variation_id": "4777315",
+          "allele": [
+            935908,
+            "A",
+            "AG"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 935868,
+          "end": 935948,
+          "reference": "CAGCCTGGAGATTGGCCTGCGACCCGCCGGTGAGGAGCACAGGGGGCCTGAGGGCGGGGTCGGGGCTGTGGGGCCAGAGGA",
+          "input_haplotype": "CAGCCTGGAGATTGGCCTGCGACCCGCCGGTGAGGAGCACAGGGGGGCCTGAGGGCGGGGTCGGGGCTGTGGGGCCAGAGGA",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 235,
+              "variation_id": "4777315",
+              "allele": [
+                935908,
+                "A",
+                "AG"
+              ],
+              "reduced_edit": [
+                935909,
+                "",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-18",
+        "category": "shifted_deletion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 939436,
+          "ref": "CC",
+          "alt": "C"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "1415871"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 354,
+          "variation_id": "1415871",
+          "allele": [
+            939435,
+            "TC",
+            "T"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 939395,
+          "end": 939475,
+          "reference": "TGGGCCTCCCCAGCCACGGTGAGGACCCACCCTGGCATGATCCCCCTCATCACCTCCCCAGCCACGGTGAGGACCCACCCT",
+          "input_haplotype": "TGGGCCTCCCCAGCCACGGTGAGGACCCACCCTGGCATGATCCCCTCATCACCTCCCCAGCCACGGTGAGGACCCACCCT",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 354,
+              "variation_id": "1415871",
+              "allele": [
+                939435,
+                "TC",
+                "T"
+              ],
+              "reduced_edit": [
+                939436,
+                "C",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-19",
+        "category": "exact_insertion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 939436,
+          "ref": "C",
+          "alt": "CT"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "1404104"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 357,
+          "variation_id": "1404104",
+          "allele": [
+            939436,
+            "C",
+            "CT"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 939396,
+          "end": 939476,
+          "reference": "GGGCCTCCCCAGCCACGGTGAGGACCCACCCTGGCATGATCCCCCTCATCACCTCCCCAGCCACGGTGAGGACCCACCCTG",
+          "input_haplotype": "GGGCCTCCCCAGCCACGGTGAGGACCCACCCTGGCATGATCTCCCCTCATCACCTCCCCAGCCACGGTGAGGACCCACCCTG",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 357,
+              "variation_id": "1404104",
+              "allele": [
+                939436,
+                "C",
+                "CT"
+              ],
+              "reduced_edit": [
+                939437,
+                "",
+                "T"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-20",
+        "category": "shifted_deletion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 941216,
+          "ref": "CCTC",
+          "alt": "C"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4973518"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 395,
+          "variation_id": "4973518",
+          "allele": [
+            941215,
+            "CCCT",
+            "C"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 941175,
+          "end": 941255,
+          "reference": "TGCAGCTCTGAGGGGCCCCAGTGGCCTGGAAGCCCACCTGCCCTCCTCCACGGCAGGTCAGCGTCGGAAGCAGGGCCTGGC",
+          "input_haplotype": "TGCAGCTCTGAGGGGCCCCAGTGGCCTGGAAGCCCACCTGCCCTCCACGGCAGGTCAGCGTCGGAAGCAGGGCCTGGC",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 395,
+              "variation_id": "4973518",
+              "allele": [
+                941215,
+                "CCCT",
+                "C"
+              ],
+              "reduced_edit": [
+                941216,
+                "CCT",
+                ""
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-21",
+        "category": "shifted_insertion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 941303,
+          "ref": "A",
+          "alt": "TA"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "2127271"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 425,
+          "variation_id": "2127271",
+          "allele": [
+            941302,
+            "G",
+            "GT"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 941262,
+          "end": 941342,
+          "reference": "CCGGGAGGGCGCCGCCCCAGCTGCCGCCCCGTCCTTCTCGGAGAGGTACTGGGGTGGCTGCCGTTCTCTGCTTGTTTCTGG",
+          "input_haplotype": "CCGGGAGGGCGCCGCCCCAGCTGCCGCCCCGTCCTTCTCGGTAGAGGTACTGGGGTGGCTGCCGTTCTCTGCTTGTTTCTGG",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 425,
+              "variation_id": "2127271",
+              "allele": [
+                941302,
+                "G",
+                "GT"
+              ],
+              "reduced_edit": [
+                941303,
+                "",
+                "T"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-22",
+        "category": "shifted_insertion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 942152,
+          "ref": "C",
+          "alt": "CC"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "2185066"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 455,
+          "variation_id": "2185066",
+          "allele": [
+            942151,
+            "G",
+            "GC"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 942111,
+          "end": 942191,
+          "reference": "CCGCTCATTGCGCTGCCGTCCACAGGGAGCTGCCTCAGCCGCCCCCCTTGCTGTCGCCGCAGAATGCCCCTCACGTCGCCC",
+          "input_haplotype": "CCGCTCATTGCGCTGCCGTCCACAGGGAGCTGCCTCAGCCGCCCCCCCTTGCTGTCGCCGCAGAATGCCCCTCACGTCGCCC",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 455,
+              "variation_id": "2185066",
+              "allele": [
+                942151,
+                "G",
+                "GC"
+              ],
+              "reduced_edit": [
+                942152,
+                "",
+                "C"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-23",
+        "category": "shifted_insertion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "NC_000001.11",
+          "pos": 942424,
+          "ref": "C",
+          "alt": "CC"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "838425"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 529,
+          "variation_id": "838425",
+          "allele": [
+            942423,
+            "G",
+            "GC"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 942383,
+          "end": 942463,
+          "reference": "ACCCCGCGTTGTCCCCCTCCCCACCAGGCTACGGCTTCCTGCCCCCCGCGCAGGCGGAGATGTTCGCCTGGCAGCAGGAGC",
+          "input_haplotype": "ACCCCGCGTTGTCCCCCTCCCCACCAGGCTACGGCTTCCTGCCCCCCCGCGCAGGCGGAGATGTTCGCCTGGCAGCAGGAGC",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 529,
+              "variation_id": "838425",
+              "allele": [
+                942423,
+                "G",
+                "GC"
+              ],
+              "reduced_edit": [
+                942424,
+                "",
+                "C"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-24",
+        "category": "shifted_insertion",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 942468,
+          "ref": "G",
+          "alt": "GCGG"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "1378326"
+        ],
+        "verification": "Apply input and source edits to the same unambiguous reference window. Scan chromosome 1 raw eligible edits within the flanked window and compare resulting sequences.",
+        "anchor_source": {
+          "ordinal": 549,
+          "variation_id": "1378326",
+          "allele": [
+            942467,
+            "T",
+            "TGCG"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 942427,
+          "end": 942507,
+          "reference": "CCCGCGCAGGCGGAGATGTTCGCCTGGCAGCAGGAGCTCCTGCGGAAGCAGAACCTGGCCCGGTAGGTGCGGGGAGGCGGG",
+          "input_haplotype": "CCCGCGCAGGCGGAGATGTTCGCCTGGCAGCAGGAGCTCCTGCGGCGGAAGCAGAACCTGGCCCGGTAGGTGCGGGGAGGCGGG",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 549,
+              "variation_id": "1378326",
+              "allele": [
+                942467,
+                "T",
+                "TGCG"
+              ],
+              "reduced_edit": [
+                942468,
+                "",
+                "GCG"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-25",
+        "category": "nearby_distinct",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "C"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Check the reference and exhaust chromosome 1 raw records at the reduced SNV position; the input changes a different base choice or site from the anchor.",
+        "anchor_source": {
+          "ordinal": 2,
+          "variation_id": "2205837",
+          "allele": [
+            69134,
+            "A",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69094,
+          "end": 69174,
+          "reference": "GTGACTGAATTCATTTTTCTGGGTCTCTCTGATTCTCAGGAACTCCAGACCTTCCTATTTATGTTGTTTTTTGTATTCTAT",
+          "input_haplotype": "GTGACTGAATTCATTTTTCTGGGTCTCTCTGATTCTCAGGCACTCCAGACCTTCCTATTTATGTTGTTTTTTGTATTCTAT",
+          "equivalent_source_rows": []
+        }
+      },
+      {
+        "id": "public-26",
+        "category": "nearby_distinct",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 69241,
+          "ref": "C",
+          "alt": "A"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Check the reference and exhaust chromosome 1 raw records at the reduced SNV position; the input changes a different base choice or site from the anchor.",
+        "anchor_source": {
+          "ordinal": 3,
+          "variation_id": "4562067",
+          "allele": [
+            69241,
+            "C",
+            "T"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69201,
+          "end": 69281,
+          "reference": "TATTGTCATAACAGTGGTATCTGACTCCCACCTTCACTCTCCCATGTACTTCCTGCTAGCCAACCTCTCACTCATTGATCT",
+          "input_haplotype": "TATTGTCATAACAGTGGTATCTGACTCCCACCTTCACTCTACCATGTACTTCCTGCTAGCCAACCTCTCACTCATTGATCT",
+          "equivalent_source_rows": []
+        }
+      },
+      {
+        "id": "public-27",
+        "category": "nearby_distinct",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 69308,
+          "ref": "A",
+          "alt": "C"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Check the reference and exhaust chromosome 1 raw records at the reduced SNV position; the input changes a different base choice or site from the anchor.",
+        "anchor_source": {
+          "ordinal": 4,
+          "variation_id": "3925305",
+          "allele": [
+            69308,
+            "A",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69268,
+          "end": 69348,
+          "reference": "TCACTCATTGATCTGTCTCTGTCTTCAGTCACAGCCCCCAAGATGATTACTGACTTTTTCAGCCAGCGCAAAGTCATCTCT",
+          "input_haplotype": "TCACTCATTGATCTGTCTCTGTCTTCAGTCACAGCCCCCACGATGATTACTGACTTTTTCAGCCAGCGCAAAGTCATCTCT",
+          "equivalent_source_rows": []
+        }
+      },
+      {
+        "id": "public-28",
+        "category": "nearby_distinct",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 69314,
+          "ref": "T",
+          "alt": "A"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Check the reference and exhaust chromosome 1 raw records at the reduced SNV position; the input changes a different base choice or site from the anchor.",
+        "anchor_source": {
+          "ordinal": 5,
+          "variation_id": "3205580",
+          "allele": [
+            69314,
+            "T",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69274,
+          "end": 69354,
+          "reference": "ATTGATCTGTCTCTGTCTTCAGTCACAGCCCCCAAGATGATTACTGACTTTTTCAGCCAGCGCAAAGTCATCTCTTTCAAG",
+          "input_haplotype": "ATTGATCTGTCTCTGTCTTCAGTCACAGCCCCCAAGATGAATACTGACTTTTTCAGCCAGCGCAAAGTCATCTCTTTCAAG",
+          "equivalent_source_rows": []
+        }
+      },
+      {
+        "id": "public-29",
+        "category": "valid_miss",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 79653,
+          "ref": "T",
+          "alt": "A"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Check the reference and exhaust chromosome 1 raw records at the reduced SNV position; the input changes a different base choice or site from the anchor.",
+        "anchor_source": {
+          "ordinal": 6,
+          "variation_id": "3925306",
+          "allele": [
+            69404,
+            "T",
+            "C"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 79613,
+          "end": 79693,
+          "reference": "ATCCCCCAGGCTGAACATTCCCAGTAATAGCAGCTCCACCTGGAGATGGAACCCCCAGGGTCAACTAAAAGCCCCTCTGCC",
+          "input_haplotype": "ATCCCCCAGGCTGAACATTCCCAGTAATAGCAGCTCCACCAGGAGATGGAACCCCCAGGGTCAACTAAAAGCCCCTCTGCC",
+          "equivalent_source_rows": []
+        }
+      },
+      {
+        "id": "public-30",
+        "category": "valid_miss",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 81668,
+          "ref": "T",
+          "alt": "A"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Check the reference and exhaust chromosome 1 raw records at the reduced SNV position; the input changes a different base choice or site from the anchor.",
+        "anchor_source": {
+          "ordinal": 7,
+          "variation_id": "4832091",
+          "allele": [
+            69416,
+            "T",
+            "C"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 81628,
+          "end": 81708,
+          "reference": "ATGATATTTTCAGTTTACGGGGGTTTGTTGAGACATAACTTCATCATACATCAAGGAGCATCTGTATATGGGATATAGTTA",
+          "input_haplotype": "ATGATATTTTCAGTTTACGGGGGTTTGTTGAGACATAACTACATCATACATCAAGGAGCATCTGTATATGGGATATAGTTA",
+          "equivalent_source_rows": []
+        }
+      },
+      {
+        "id": "public-31",
+        "category": "valid_miss",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 83678,
+          "ref": "T",
+          "alt": "C"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Check the reference and exhaust chromosome 1 raw records at the reduced SNV position; the input changes a different base choice or site from the anchor.",
+        "anchor_source": {
+          "ordinal": 8,
+          "variation_id": "3205581",
+          "allele": [
+            69423,
+            "G",
+            "A"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 83638,
+          "end": 83718,
+          "reference": "AGCAGAGAGCTCATTATAAACCATGGGTGCCAGAAGAGCTTAGGATGACATTTTAAAGTTCTGAAAGAAAAAAACACTGTC",
+          "input_haplotype": "AGCAGAGAGCTCATTATAAACCATGGGTGCCAGAAGAGCTCAGGATGACATTTTAAAGTTCTGAAAGAAAAAAACACTGTC",
+          "equivalent_source_rows": []
+        }
+      },
+      {
+        "id": "public-32",
+        "category": "valid_miss",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 85764,
+          "ref": "T",
+          "alt": "A"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Check the reference and exhaust chromosome 1 raw records at the reduced SNV position; the input changes a different base choice or site from the anchor.",
+        "anchor_source": {
+          "ordinal": 9,
+          "variation_id": "4127217",
+          "allele": [
+            69506,
+            "C",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 85724,
+          "end": 85804,
+          "reference": "TTACAAGGGAGCCAACATTATTCAGTGGGGAATAATAGCTTTTTCAACAAAAAGTGCTGGGAATACTGAATATTCATATGC",
+          "input_haplotype": "TTACAAGGGAGCCAACATTATTCAGTGGGGAATAATAGCTATTTCAACAAAAAGTGCTGGGAATACTGAATATTCATATGC",
+          "equivalent_source_rows": []
+        }
+      },
+      {
+        "id": "public-33",
+        "category": "nearby_distinct_positive",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 69581,
+          "ref": "C",
+          "alt": "G"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "2252161"
+        ],
+        "verification": "Check that the two nearby source alleles have different positions and different edited sequences, and exhaust the raw source for equivalent alleles to the input.",
+        "anchor_source": {
+          "ordinal": 2,
+          "variation_id": "2205837",
+          "allele": [
+            69134,
+            "A",
+            "G"
+          ]
+        },
+        "nearby_source": {
+          "ordinal": 10,
+          "variation_id": "2252161",
+          "allele": [
+            69581,
+            "C",
+            "G"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69541,
+          "end": 69621,
+          "reference": "AGCCAGTTGGCGTTTGCCGTGCACTTACTCTTCTGTGGTCCCAATGAGGTCGATAGTTTTTATTGTGACCTTCCTAGGGTA",
+          "input_haplotype": "AGCCAGTTGGCGTTTGCCGTGCACTTACTCTTCTGTGGTCGCAATGAGGTCGATAGTTTTTATTGTGACCTTCCTAGGGTA",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 10,
+              "variation_id": "2252161",
+              "allele": [
+                69581,
+                "C",
+                "G"
+              ],
+              "reduced_edit": [
+                69581,
+                "C",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-34",
+        "category": "nearby_distinct_positive",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 69594,
+          "ref": "T",
+          "alt": "A"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4861413"
+        ],
+        "verification": "Check that the two nearby source alleles have different positions and different edited sequences, and exhaust the raw source for equivalent alleles to the input.",
+        "anchor_source": {
+          "ordinal": 2,
+          "variation_id": "2205837",
+          "allele": [
+            69134,
+            "A",
+            "G"
+          ]
+        },
+        "nearby_source": {
+          "ordinal": 11,
+          "variation_id": "4861413",
+          "allele": [
+            69594,
+            "T",
+            "A"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69554,
+          "end": 69634,
+          "reference": "TTGCCGTGCACTTACTCTTCTGTGGTCCCAATGAGGTCGATAGTTTTTATTGTGACCTTCCTAGGGTAATCAAACTTGCCT",
+          "input_haplotype": "TTGCCGTGCACTTACTCTTCTGTGGTCCCAATGAGGTCGAAAGTTTTTATTGTGACCTTCCTAGGGTAATCAAACTTGCCT",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 11,
+              "variation_id": "4861413",
+              "allele": [
+                69594,
+                "T",
+                "A"
+              ],
+              "reduced_edit": [
+                69594,
+                "T",
+                "A"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-35",
+        "category": "nearby_distinct_positive",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 69623,
+          "ref": "T",
+          "alt": "C"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4127216"
+        ],
+        "verification": "Check that the two nearby source alleles have different positions and different edited sequences, and exhaust the raw source for equivalent alleles to the input.",
+        "anchor_source": {
+          "ordinal": 2,
+          "variation_id": "2205837",
+          "allele": [
+            69134,
+            "A",
+            "G"
+          ]
+        },
+        "nearby_source": {
+          "ordinal": 12,
+          "variation_id": "4127216",
+          "allele": [
+            69623,
+            "T",
+            "C"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69583,
+          "end": 69663,
+          "reference": "AATGAGGTCGATAGTTTTTATTGTGACCTTCCTAGGGTAATCAAACTTGCCTGTACAGATACCTACAGGCTAGATATTATG",
+          "input_haplotype": "AATGAGGTCGATAGTTTTTATTGTGACCTTCCTAGGGTAACCAAACTTGCCTGTACAGATACCTACAGGCTAGATATTATG",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 12,
+              "variation_id": "4127216",
+              "allele": [
+                69623,
+                "T",
+                "C"
+              ],
+              "reduced_edit": [
+                69623,
+                "T",
+                "C"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-36",
+        "category": "nearby_distinct_positive",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 69655,
+          "ref": "G",
+          "alt": "C"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "4562066"
+        ],
+        "verification": "Check that the two nearby source alleles have different positions and different edited sequences, and exhaust the raw source for equivalent alleles to the input.",
+        "anchor_source": {
+          "ordinal": 2,
+          "variation_id": "2205837",
+          "allele": [
+            69134,
+            "A",
+            "G"
+          ]
+        },
+        "nearby_source": {
+          "ordinal": 13,
+          "variation_id": "4562066",
+          "allele": [
+            69655,
+            "G",
+            "C"
+          ]
+        },
+        "window": {
+          "contig": "NC_000001.11",
+          "start": 69615,
+          "end": 69695,
+          "reference": "TAGGGTAATCAAACTTGCCTGTACAGATACCTACAGGCTAGATATTATGGTCATTGCTAACAGTGGTGTGCTCACTGTGTG",
+          "input_haplotype": "TAGGGTAATCAAACTTGCCTGTACAGATACCTACAGGCTACATATTATGGTCATTGCTAACAGTGGTGTGCTCACTGTGTG",
+          "equivalent_source_rows": [
+            {
+              "ordinal": 13,
+              "variation_id": "4562066",
+              "allele": [
+                69655,
+                "G",
+                "C"
+              ],
+              "reduced_edit": [
+                69655,
+                "G",
+                "C"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "public-37",
+        "category": "wrong_ref",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "C",
+          "alt": "G"
+        },
+        "expected_status": "ref_mismatch",
+        "expected_ids": [],
+        "verification": "Pinned FASTA base differs from the input REF.",
+        "reference_base": "A"
+      },
+      {
+        "id": "public-38",
+        "category": "wrong_ref",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "G",
+          "alt": "G"
+        },
+        "expected_status": "ref_mismatch",
+        "expected_ids": [],
+        "verification": "Pinned FASTA base differs from the input REF.",
+        "reference_base": "A"
+      },
+      {
+        "id": "public-39",
+        "category": "wrong_ref",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "T",
+          "alt": "G"
+        },
+        "expected_status": "ref_mismatch",
+        "expected_ids": [],
+        "verification": "Pinned FASTA base differs from the input REF.",
+        "reference_base": "A"
+      },
+      {
+        "id": "public-40",
+        "category": "wrong_assembly",
+        "input": {
+          "assembly": "GRCh37",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "assembly_mismatch",
+        "expected_ids": [],
+        "verification": "Input explicitly names an assembly different from the pinned snapshot."
+      },
+      {
+        "id": "public-41",
+        "category": "wrong_assembly",
+        "input": {
+          "assembly": "GCF_000001405.25",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "assembly_mismatch",
+        "expected_ids": [],
+        "verification": "Input explicitly names an assembly different from the pinned snapshot."
+      },
+      {
+        "id": "public-42",
+        "category": "unsupported",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "<DEL>"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Input has symbolic, ambiguous, multiallelic, no-op, or oversized ALT.",
+        "reference_base": "A"
+      },
+      {
+        "id": "public-43",
+        "category": "unsupported",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "N"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Input has symbolic, ambiguous, multiallelic, no-op, or oversized ALT.",
+        "reference_base": "A"
+      },
+      {
+        "id": "public-44",
+        "category": "unsupported",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "A,C"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Input has symbolic, ambiguous, multiallelic, no-op, or oversized ALT.",
+        "reference_base": "A"
+      },
+      {
+        "id": "public-45",
+        "category": "unsupported",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "A"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Input has symbolic, ambiguous, multiallelic, no-op, or oversized ALT.",
+        "reference_base": "A"
+      },
+      {
+        "id": "public-46",
+        "category": "unsupported",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Input has symbolic, ambiguous, multiallelic, no-op, or oversized ALT.",
+        "reference_base": "A"
+      },
+      {
+        "id": "public-47",
+        "category": "outside_boundary",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 0,
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Position is outside the 1-based reference bounds.",
+        "contig_length": 248956422
+      },
+      {
+        "id": "public-48",
+        "category": "outside_boundary",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": 248956423,
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Position is outside the 1-based reference bounds.",
+        "contig_length": 248956422
+      },
+      {
+        "id": "public-49",
+        "category": "malformed",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "chr1",
+          "pos": "69134",
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "malformed",
+        "expected_ids": [],
+        "verification": "Structured position is a string."
+      },
+      {
+        "id": "public-50",
+        "category": "malformed",
+        "input": {
+          "contig": "chr1",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "malformed",
+        "expected_ids": [],
+        "verification": "Required assembly is absent."
+      },
+      {
+        "id": "public-51",
+        "category": "unsupported",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "MT",
+          "pos": 69134,
+          "ref": "A",
+          "alt": "G"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Mitochondrial contig is outside the nuclear assembly policy."
+      }
+    ],
+    "derived_reference": {
+      "fai": {
+        "bytes": 26165,
+        "md5": "19cd351cdb117a2198689cc8648769f0",
+        "sha256": "0afdd6ac2a873585725622de2310a55a5f6065b623a093467e7e26c66ba61de7"
+      },
+      "fasta": {
+        "bytes": 3339739109,
+        "md5": "689762f267eafe361b6ee4b21638eb51",
+        "sha256": "df6e4918316e05a9cc1fd29c352841d3678b607d7a436819cd43371b52c814c0"
+      }
+    }
+  },
+  "synthetic": {
+    "scope": "synthetic",
+    "assembly_accession": "GCF_000001405.40",
+    "contig": "NC_000001.11",
+    "reference": "CAAAAAGTACGT",
+    "raw_records": [
+      [
+        4,
+        "A",
+        "AA",
+        "11"
+      ],
+      [
+        5,
+        "A",
+        "AA",
+        "12"
+      ],
+      [
+        12,
+        "T",
+        "A",
+        "13"
+      ]
+    ],
+    "cases": [
+      {
+        "id": "fixture-01",
+        "category": "multi_record",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 3,
+          "ref": "A",
+          "alt": "AA"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "11",
+          "12"
+        ],
+        "verification": "Applying each insertion at positions 3, 4 and 5 gives CAAAAAAGTACGT."
+      },
+      {
+        "id": "fixture-02",
+        "category": "first_base",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 1,
+          "ref": "CA",
+          "alt": "A"
+        },
+        "expected_status": "valid_miss",
+        "expected_ids": [],
+        "verification": "Right-anchored deletion gives AAAAAGTACGT. No fixture change produces it."
+      },
+      {
+        "id": "fixture-03",
+        "category": "last_base",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 12,
+          "ref": "T",
+          "alt": "A"
+        },
+        "expected_status": "matched",
+        "expected_ids": [
+          "13"
+        ],
+        "verification": "Allele is the last-base fixture record, producing CAAAAAGTACGA."
+      },
+      {
+        "id": "fixture-04",
+        "category": "boundary_ref_overrun",
+        "input": {
+          "assembly": "GCF_000001405.40",
+          "contig": "1",
+          "pos": 12,
+          "ref": "TA",
+          "alt": "T"
+        },
+        "expected_status": "unsupported",
+        "expected_ids": [],
+        "verification": "Two REF bases beginning at the final base run past the contig length 12."
+      }
+    ]
+  }
+}

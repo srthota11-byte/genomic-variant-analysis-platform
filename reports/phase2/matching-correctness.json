@@ -1,0 +1,2031 @@
+{
+  "full": {
+    "exact": {
+      "cases": [
+        {
+          "category": "exact_deletion",
+          "expected_ids": [
+            "3385321"
+          ],
+          "expected_status": "matched",
+          "id": "public-01",
+          "observed_ids": [
+            "3385321"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:1"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "2205837"
+          ],
+          "expected_status": "matched",
+          "id": "public-02",
+          "observed_ids": [
+            "2205837"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:2"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "4562067"
+          ],
+          "expected_status": "matched",
+          "id": "public-03",
+          "observed_ids": [
+            "4562067"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:3"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "3925305"
+          ],
+          "expected_status": "matched",
+          "id": "public-04",
+          "observed_ids": [
+            "3925305"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:4"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "3205580"
+          ],
+          "expected_status": "matched",
+          "id": "public-05",
+          "observed_ids": [
+            "3205580"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:5"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "3925306"
+          ],
+          "expected_status": "matched",
+          "id": "public-06",
+          "observed_ids": [
+            "3925306"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:6"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "4832091"
+          ],
+          "expected_status": "matched",
+          "id": "public-07",
+          "observed_ids": [
+            "4832091"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:7"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "3205581"
+          ],
+          "expected_status": "matched",
+          "id": "public-08",
+          "observed_ids": [
+            "3205581"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:8"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "4127217"
+          ],
+          "expected_status": "matched",
+          "id": "public-09",
+          "observed_ids": [
+            "4127217"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:9"
+          ]
+        },
+        {
+          "category": "exact_deletion",
+          "expected_ids": [
+            "4286633"
+          ],
+          "expected_status": "matched",
+          "id": "public-10",
+          "observed_ids": [
+            "4286633"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:22"
+          ]
+        },
+        {
+          "category": "exact_insertion",
+          "expected_ids": [
+            "3892489"
+          ],
+          "expected_status": "matched",
+          "id": "public-11",
+          "observed_ids": [
+            "3892489"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:24"
+          ]
+        },
+        {
+          "category": "exact_deletion",
+          "expected_ids": [
+            "1658573"
+          ],
+          "expected_status": "matched",
+          "id": "public-12",
+          "observed_ids": [
+            "1658573"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:52"
+          ]
+        },
+        {
+          "category": "exact_deletion",
+          "expected_ids": [
+            "4965288"
+          ],
+          "expected_status": "matched",
+          "id": "public-13",
+          "observed_ids": [
+            "4965288"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:60"
+          ]
+        },
+        {
+          "category": "shifted_deletion",
+          "expected_ids": [
+            "2059344"
+          ],
+          "expected_status": "matched",
+          "id": "public-14",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "shifted_deletion",
+          "expected_ids": [
+            "2025454"
+          ],
+          "expected_status": "matched",
+          "id": "public-15",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "exact_insertion",
+          "expected_ids": [
+            "1370201"
+          ],
+          "expected_status": "matched",
+          "id": "public-16",
+          "observed_ids": [
+            "1370201"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:204"
+          ]
+        },
+        {
+          "category": "exact_insertion",
+          "expected_ids": [
+            "4777315"
+          ],
+          "expected_status": "matched",
+          "id": "public-17",
+          "observed_ids": [
+            "4777315"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:235"
+          ]
+        },
+        {
+          "category": "shifted_deletion",
+          "expected_ids": [
+            "1415871"
+          ],
+          "expected_status": "matched",
+          "id": "public-18",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "exact_insertion",
+          "expected_ids": [
+            "1404104"
+          ],
+          "expected_status": "matched",
+          "id": "public-19",
+          "observed_ids": [
+            "1404104"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:357"
+          ]
+        },
+        {
+          "category": "shifted_deletion",
+          "expected_ids": [
+            "4973518"
+          ],
+          "expected_status": "matched",
+          "id": "public-20",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "shifted_insertion",
+          "expected_ids": [
+            "2127271"
+          ],
+          "expected_status": "matched",
+          "id": "public-21",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "shifted_insertion",
+          "expected_ids": [
+            "2185066"
+          ],
+          "expected_status": "matched",
+          "id": "public-22",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "shifted_insertion",
+          "expected_ids": [
+            "838425"
+          ],
+          "expected_status": "matched",
+          "id": "public-23",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "shifted_insertion",
+          "expected_ids": [
+            "1378326"
+          ],
+          "expected_status": "matched",
+          "id": "public-24",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-25",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-26",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-27",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-28",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "valid_miss",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-29",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "valid_miss",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-30",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "valid_miss",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-31",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "valid_miss",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-32",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct_positive",
+          "expected_ids": [
+            "2252161"
+          ],
+          "expected_status": "matched",
+          "id": "public-33",
+          "observed_ids": [
+            "2252161"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:10"
+          ]
+        },
+        {
+          "category": "nearby_distinct_positive",
+          "expected_ids": [
+            "4861413"
+          ],
+          "expected_status": "matched",
+          "id": "public-34",
+          "observed_ids": [
+            "4861413"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:11"
+          ]
+        },
+        {
+          "category": "nearby_distinct_positive",
+          "expected_ids": [
+            "4127216"
+          ],
+          "expected_status": "matched",
+          "id": "public-35",
+          "observed_ids": [
+            "4127216"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:12"
+          ]
+        },
+        {
+          "category": "nearby_distinct_positive",
+          "expected_ids": [
+            "4562066"
+          ],
+          "expected_status": "matched",
+          "id": "public-36",
+          "observed_ids": [
+            "4562066"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:13"
+          ]
+        },
+        {
+          "category": "wrong_ref",
+          "expected_ids": [],
+          "expected_status": "ref_mismatch",
+          "id": "public-37",
+          "observed_ids": [],
+          "observed_status": "ref_mismatch",
+          "pass": true,
+          "reason": "ref_mismatch",
+          "record_ids": []
+        },
+        {
+          "category": "wrong_ref",
+          "expected_ids": [],
+          "expected_status": "ref_mismatch",
+          "id": "public-38",
+          "observed_ids": [],
+          "observed_status": "ref_mismatch",
+          "pass": true,
+          "reason": "ref_mismatch",
+          "record_ids": []
+        },
+        {
+          "category": "wrong_ref",
+          "expected_ids": [],
+          "expected_status": "ref_mismatch",
+          "id": "public-39",
+          "observed_ids": [],
+          "observed_status": "ref_mismatch",
+          "pass": true,
+          "reason": "ref_mismatch",
+          "record_ids": []
+        },
+        {
+          "category": "wrong_assembly",
+          "expected_ids": [],
+          "expected_status": "assembly_mismatch",
+          "id": "public-40",
+          "observed_ids": [],
+          "observed_status": "assembly_mismatch",
+          "pass": true,
+          "reason": "contradictory_assembly",
+          "record_ids": []
+        },
+        {
+          "category": "wrong_assembly",
+          "expected_ids": [],
+          "expected_status": "assembly_mismatch",
+          "id": "public-41",
+          "observed_ids": [],
+          "observed_status": "assembly_mismatch",
+          "pass": true,
+          "reason": "contradictory_assembly",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-42",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "ambiguous_or_symbolic_allele",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-43",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "ambiguous_or_symbolic_allele",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-44",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "multiallelic",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-45",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "unsupported_edit_type",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-46",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "unsupported_edit_size",
+          "record_ids": []
+        },
+        {
+          "category": "outside_boundary",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-47",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "bad_position",
+          "record_ids": []
+        },
+        {
+          "category": "outside_boundary",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-48",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "bad_position",
+          "record_ids": []
+        },
+        {
+          "category": "malformed",
+          "expected_ids": [],
+          "expected_status": "malformed",
+          "id": "public-49",
+          "observed_ids": [],
+          "observed_status": "malformed",
+          "pass": true,
+          "reason": "expected_assembly_contig_pos_ref_alt",
+          "record_ids": []
+        },
+        {
+          "category": "malformed",
+          "expected_ids": [],
+          "expected_status": "malformed",
+          "id": "public-50",
+          "observed_ids": [],
+          "observed_status": "malformed",
+          "pass": true,
+          "reason": "expected_assembly_contig_pos_ref_alt",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-51",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "unsupported_contig",
+          "record_ids": []
+        }
+      ],
+      "categories": {
+        "all": {
+          "cases": 51,
+          "eligible": 36,
+          "eligible_correct": 28,
+          "exact_set_accuracy": 0.8431372549019608,
+          "exact_sets": 43,
+          "id_fn": 8,
+          "id_fp": 0,
+          "id_tp": 20,
+          "rejections": 15,
+          "rejections_correct": 15,
+          "status_correct": 43
+        },
+        "exact_deletion": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 4,
+          "status_correct": 4
+        },
+        "exact_insertion": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 4,
+          "status_correct": 4
+        },
+        "exact_snv": {
+          "cases": 8,
+          "eligible": 8,
+          "eligible_correct": 8,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 8,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 8,
+          "status_correct": 8
+        },
+        "malformed": {
+          "cases": 2,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 2,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 2,
+          "rejections_correct": 2,
+          "status_correct": 2
+        },
+        "nearby_distinct": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 4
+        },
+        "nearby_distinct_positive": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 4,
+          "status_correct": 4
+        },
+        "outside_boundary": {
+          "cases": 2,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 2,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 2,
+          "rejections_correct": 2,
+          "status_correct": 2
+        },
+        "shifted_deletion": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 0,
+          "exact_set_accuracy": 0.0,
+          "exact_sets": 0,
+          "id_fn": 4,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 0
+        },
+        "shifted_insertion": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 0,
+          "exact_set_accuracy": 0.0,
+          "exact_sets": 0,
+          "id_fn": 4,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 0
+        },
+        "unsupported": {
+          "cases": 6,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 6,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 6,
+          "rejections_correct": 6,
+          "status_correct": 6
+        },
+        "valid_miss": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 4
+        },
+        "wrong_assembly": {
+          "cases": 2,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 2,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 2,
+          "rejections_correct": 2,
+          "status_correct": 2
+        },
+        "wrong_ref": {
+          "cases": 3,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 3,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 3,
+          "rejections_correct": 3,
+          "status_correct": 3
+        }
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9",
+      "scope": "full",
+      "seconds": {
+        "lookup_and_assembly": 0.5575576249975711,
+        "total": 0.560195375001058,
+        "validation": 0.002628333000757266
+      }
+    },
+    "normalized": {
+      "cases": [
+        {
+          "category": "exact_deletion",
+          "expected_ids": [
+            "3385321"
+          ],
+          "expected_status": "matched",
+          "id": "public-01",
+          "observed_ids": [
+            "3385321"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:1"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "2205837"
+          ],
+          "expected_status": "matched",
+          "id": "public-02",
+          "observed_ids": [
+            "2205837"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:2"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "4562067"
+          ],
+          "expected_status": "matched",
+          "id": "public-03",
+          "observed_ids": [
+            "4562067"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:3"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "3925305"
+          ],
+          "expected_status": "matched",
+          "id": "public-04",
+          "observed_ids": [
+            "3925305"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:4"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "3205580"
+          ],
+          "expected_status": "matched",
+          "id": "public-05",
+          "observed_ids": [
+            "3205580"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:5"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "3925306"
+          ],
+          "expected_status": "matched",
+          "id": "public-06",
+          "observed_ids": [
+            "3925306"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:6"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "4832091"
+          ],
+          "expected_status": "matched",
+          "id": "public-07",
+          "observed_ids": [
+            "4832091"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:7"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "3205581"
+          ],
+          "expected_status": "matched",
+          "id": "public-08",
+          "observed_ids": [
+            "3205581"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:8"
+          ]
+        },
+        {
+          "category": "exact_snv",
+          "expected_ids": [
+            "4127217"
+          ],
+          "expected_status": "matched",
+          "id": "public-09",
+          "observed_ids": [
+            "4127217"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:9"
+          ]
+        },
+        {
+          "category": "exact_deletion",
+          "expected_ids": [
+            "4286633"
+          ],
+          "expected_status": "matched",
+          "id": "public-10",
+          "observed_ids": [
+            "4286633"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:22"
+          ]
+        },
+        {
+          "category": "exact_insertion",
+          "expected_ids": [
+            "3892489"
+          ],
+          "expected_status": "matched",
+          "id": "public-11",
+          "observed_ids": [
+            "3892489"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:24"
+          ]
+        },
+        {
+          "category": "exact_deletion",
+          "expected_ids": [
+            "1658573"
+          ],
+          "expected_status": "matched",
+          "id": "public-12",
+          "observed_ids": [
+            "1658573"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:52"
+          ]
+        },
+        {
+          "category": "exact_deletion",
+          "expected_ids": [
+            "4965288"
+          ],
+          "expected_status": "matched",
+          "id": "public-13",
+          "observed_ids": [
+            "4965288"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:60"
+          ]
+        },
+        {
+          "category": "shifted_deletion",
+          "expected_ids": [
+            "2059344"
+          ],
+          "expected_status": "matched",
+          "id": "public-14",
+          "observed_ids": [
+            "2059344"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:74"
+          ]
+        },
+        {
+          "category": "shifted_deletion",
+          "expected_ids": [
+            "2025454"
+          ],
+          "expected_status": "matched",
+          "id": "public-15",
+          "observed_ids": [
+            "2025454"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:124"
+          ]
+        },
+        {
+          "category": "exact_insertion",
+          "expected_ids": [
+            "1370201"
+          ],
+          "expected_status": "matched",
+          "id": "public-16",
+          "observed_ids": [
+            "1370201"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:204"
+          ]
+        },
+        {
+          "category": "exact_insertion",
+          "expected_ids": [
+            "4777315"
+          ],
+          "expected_status": "matched",
+          "id": "public-17",
+          "observed_ids": [
+            "4777315"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:235"
+          ]
+        },
+        {
+          "category": "shifted_deletion",
+          "expected_ids": [
+            "1415871"
+          ],
+          "expected_status": "matched",
+          "id": "public-18",
+          "observed_ids": [
+            "1415871"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:354"
+          ]
+        },
+        {
+          "category": "exact_insertion",
+          "expected_ids": [
+            "1404104"
+          ],
+          "expected_status": "matched",
+          "id": "public-19",
+          "observed_ids": [
+            "1404104"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:357"
+          ]
+        },
+        {
+          "category": "shifted_deletion",
+          "expected_ids": [
+            "4973518"
+          ],
+          "expected_status": "matched",
+          "id": "public-20",
+          "observed_ids": [
+            "4973518"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:395"
+          ]
+        },
+        {
+          "category": "shifted_insertion",
+          "expected_ids": [
+            "2127271"
+          ],
+          "expected_status": "matched",
+          "id": "public-21",
+          "observed_ids": [
+            "2127271"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:425"
+          ]
+        },
+        {
+          "category": "shifted_insertion",
+          "expected_ids": [
+            "2185066"
+          ],
+          "expected_status": "matched",
+          "id": "public-22",
+          "observed_ids": [
+            "2185066"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:455"
+          ]
+        },
+        {
+          "category": "shifted_insertion",
+          "expected_ids": [
+            "838425"
+          ],
+          "expected_status": "matched",
+          "id": "public-23",
+          "observed_ids": [
+            "838425"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:529"
+          ]
+        },
+        {
+          "category": "shifted_insertion",
+          "expected_ids": [
+            "1378326"
+          ],
+          "expected_status": "matched",
+          "id": "public-24",
+          "observed_ids": [
+            "1378326"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:549"
+          ]
+        },
+        {
+          "category": "nearby_distinct",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-25",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-26",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-27",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-28",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "valid_miss",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-29",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "valid_miss",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-30",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "valid_miss",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-31",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "valid_miss",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "public-32",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "nearby_distinct_positive",
+          "expected_ids": [
+            "2252161"
+          ],
+          "expected_status": "matched",
+          "id": "public-33",
+          "observed_ids": [
+            "2252161"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:10"
+          ]
+        },
+        {
+          "category": "nearby_distinct_positive",
+          "expected_ids": [
+            "4861413"
+          ],
+          "expected_status": "matched",
+          "id": "public-34",
+          "observed_ids": [
+            "4861413"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:11"
+          ]
+        },
+        {
+          "category": "nearby_distinct_positive",
+          "expected_ids": [
+            "4127216"
+          ],
+          "expected_status": "matched",
+          "id": "public-35",
+          "observed_ids": [
+            "4127216"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:12"
+          ]
+        },
+        {
+          "category": "nearby_distinct_positive",
+          "expected_ids": [
+            "4562066"
+          ],
+          "expected_status": "matched",
+          "id": "public-36",
+          "observed_ids": [
+            "4562066"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9:13"
+          ]
+        },
+        {
+          "category": "wrong_ref",
+          "expected_ids": [],
+          "expected_status": "ref_mismatch",
+          "id": "public-37",
+          "observed_ids": [],
+          "observed_status": "ref_mismatch",
+          "pass": true,
+          "reason": "ref_mismatch",
+          "record_ids": []
+        },
+        {
+          "category": "wrong_ref",
+          "expected_ids": [],
+          "expected_status": "ref_mismatch",
+          "id": "public-38",
+          "observed_ids": [],
+          "observed_status": "ref_mismatch",
+          "pass": true,
+          "reason": "ref_mismatch",
+          "record_ids": []
+        },
+        {
+          "category": "wrong_ref",
+          "expected_ids": [],
+          "expected_status": "ref_mismatch",
+          "id": "public-39",
+          "observed_ids": [],
+          "observed_status": "ref_mismatch",
+          "pass": true,
+          "reason": "ref_mismatch",
+          "record_ids": []
+        },
+        {
+          "category": "wrong_assembly",
+          "expected_ids": [],
+          "expected_status": "assembly_mismatch",
+          "id": "public-40",
+          "observed_ids": [],
+          "observed_status": "assembly_mismatch",
+          "pass": true,
+          "reason": "contradictory_assembly",
+          "record_ids": []
+        },
+        {
+          "category": "wrong_assembly",
+          "expected_ids": [],
+          "expected_status": "assembly_mismatch",
+          "id": "public-41",
+          "observed_ids": [],
+          "observed_status": "assembly_mismatch",
+          "pass": true,
+          "reason": "contradictory_assembly",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-42",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "ambiguous_or_symbolic_allele",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-43",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "ambiguous_or_symbolic_allele",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-44",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "multiallelic",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-45",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "unsupported_edit_type",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-46",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "unsupported_edit_size",
+          "record_ids": []
+        },
+        {
+          "category": "outside_boundary",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-47",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "bad_position",
+          "record_ids": []
+        },
+        {
+          "category": "outside_boundary",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-48",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "bad_position",
+          "record_ids": []
+        },
+        {
+          "category": "malformed",
+          "expected_ids": [],
+          "expected_status": "malformed",
+          "id": "public-49",
+          "observed_ids": [],
+          "observed_status": "malformed",
+          "pass": true,
+          "reason": "expected_assembly_contig_pos_ref_alt",
+          "record_ids": []
+        },
+        {
+          "category": "malformed",
+          "expected_ids": [],
+          "expected_status": "malformed",
+          "id": "public-50",
+          "observed_ids": [],
+          "observed_status": "malformed",
+          "pass": true,
+          "reason": "expected_assembly_contig_pos_ref_alt",
+          "record_ids": []
+        },
+        {
+          "category": "unsupported",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "public-51",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "unsupported_contig",
+          "record_ids": []
+        }
+      ],
+      "categories": {
+        "all": {
+          "cases": 51,
+          "eligible": 36,
+          "eligible_correct": 36,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 51,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 28,
+          "rejections": 15,
+          "rejections_correct": 15,
+          "status_correct": 51
+        },
+        "exact_deletion": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 4,
+          "status_correct": 4
+        },
+        "exact_insertion": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 4,
+          "status_correct": 4
+        },
+        "exact_snv": {
+          "cases": 8,
+          "eligible": 8,
+          "eligible_correct": 8,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 8,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 8,
+          "status_correct": 8
+        },
+        "malformed": {
+          "cases": 2,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 2,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 2,
+          "rejections_correct": 2,
+          "status_correct": 2
+        },
+        "nearby_distinct": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 4
+        },
+        "nearby_distinct_positive": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 4,
+          "status_correct": 4
+        },
+        "outside_boundary": {
+          "cases": 2,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 2,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 2,
+          "rejections_correct": 2,
+          "status_correct": 2
+        },
+        "shifted_deletion": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 4,
+          "status_correct": 4
+        },
+        "shifted_insertion": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 4,
+          "status_correct": 4
+        },
+        "unsupported": {
+          "cases": 6,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 6,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 6,
+          "rejections_correct": 6,
+          "status_correct": 6
+        },
+        "valid_miss": {
+          "cases": 4,
+          "eligible": 4,
+          "eligible_correct": 4,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 4
+        },
+        "wrong_assembly": {
+          "cases": 2,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 2,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 2,
+          "rejections_correct": 2,
+          "status_correct": 2
+        },
+        "wrong_ref": {
+          "cases": 3,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 3,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 3,
+          "rejections_correct": 3,
+          "status_correct": 3
+        }
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9",
+      "scope": "full",
+      "seconds": {
+        "lookup_and_assembly": 0.0023787079990142956,
+        "normalization": 0.008498874994984362,
+        "normalization_and_revalidation": 0.009414541993464809,
+        "revalidation_and_copy": 0.00047566700231982395,
+        "total": 0.013457083005050663,
+        "validation": 0.0016455000004498288
+      }
+    }
+  },
+  "panel_sha256": "21cdacbf450dd97005d3542213b85978b95af484c65d915dd097c6130aaf845e",
+  "panel_version": "1.1.0",
+  "synthetic": {
+    "exact": {
+      "cases": [
+        {
+          "category": "multi_record",
+          "expected_ids": [
+            "11",
+            "12"
+          ],
+          "expected_status": "matched",
+          "id": "fixture-01",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": false,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "first_base",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "fixture-02",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "last_base",
+          "expected_ids": [
+            "13"
+          ],
+          "expected_status": "matched",
+          "id": "fixture-03",
+          "observed_ids": [
+            "13"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "85170382ec0b68aebb8eda4309efdad817d22da7ae28d0be35b6e2a583e13620:3"
+          ]
+        },
+        {
+          "category": "boundary_ref_overrun",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "fixture-04",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "bad_position",
+          "record_ids": []
+        }
+      ],
+      "categories": {
+        "all": {
+          "cases": 4,
+          "eligible": 3,
+          "eligible_correct": 2,
+          "exact_set_accuracy": 0.75,
+          "exact_sets": 3,
+          "id_fn": 2,
+          "id_fp": 0,
+          "id_tp": 1,
+          "rejections": 1,
+          "rejections_correct": 1,
+          "status_correct": 3
+        },
+        "boundary_ref_overrun": {
+          "cases": 1,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 1,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 1,
+          "rejections_correct": 1,
+          "status_correct": 1
+        },
+        "first_base": {
+          "cases": 1,
+          "eligible": 1,
+          "eligible_correct": 1,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 1,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 1
+        },
+        "last_base": {
+          "cases": 1,
+          "eligible": 1,
+          "eligible_correct": 1,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 1,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 1,
+          "status_correct": 1
+        },
+        "multi_record": {
+          "cases": 1,
+          "eligible": 1,
+          "eligible_correct": 0,
+          "exact_set_accuracy": 0.0,
+          "exact_sets": 0,
+          "id_fn": 2,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 0
+        }
+      },
+      "release_id": "85170382ec0b68aebb8eda4309efdad817d22da7ae28d0be35b6e2a583e13620",
+      "scope": "synthetic",
+      "seconds": {
+        "lookup_and_assembly": 0.0012308330042287707,
+        "total": 0.0016695000012987293,
+        "validation": 0.0004359170052339323
+      }
+    },
+    "normalized": {
+      "cases": [
+        {
+          "category": "multi_record",
+          "expected_ids": [
+            "11",
+            "12"
+          ],
+          "expected_status": "matched",
+          "id": "fixture-01",
+          "observed_ids": [
+            "11",
+            "12"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "85170382ec0b68aebb8eda4309efdad817d22da7ae28d0be35b6e2a583e13620:1",
+            "85170382ec0b68aebb8eda4309efdad817d22da7ae28d0be35b6e2a583e13620:2"
+          ]
+        },
+        {
+          "category": "first_base",
+          "expected_ids": [],
+          "expected_status": "valid_miss",
+          "id": "fixture-02",
+          "observed_ids": [],
+          "observed_status": "valid_miss",
+          "pass": true,
+          "reason": null,
+          "record_ids": []
+        },
+        {
+          "category": "last_base",
+          "expected_ids": [
+            "13"
+          ],
+          "expected_status": "matched",
+          "id": "fixture-03",
+          "observed_ids": [
+            "13"
+          ],
+          "observed_status": "matched",
+          "pass": true,
+          "reason": null,
+          "record_ids": [
+            "85170382ec0b68aebb8eda4309efdad817d22da7ae28d0be35b6e2a583e13620:3"
+          ]
+        },
+        {
+          "category": "boundary_ref_overrun",
+          "expected_ids": [],
+          "expected_status": "unsupported",
+          "id": "fixture-04",
+          "observed_ids": [],
+          "observed_status": "unsupported",
+          "pass": true,
+          "reason": "bad_position",
+          "record_ids": []
+        }
+      ],
+      "categories": {
+        "all": {
+          "cases": 4,
+          "eligible": 3,
+          "eligible_correct": 3,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 4,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 3,
+          "rejections": 1,
+          "rejections_correct": 1,
+          "status_correct": 4
+        },
+        "boundary_ref_overrun": {
+          "cases": 1,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 1,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "rejections": 1,
+          "rejections_correct": 1,
+          "status_correct": 1
+        },
+        "first_base": {
+          "cases": 1,
+          "eligible": 1,
+          "eligible_correct": 1,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 1,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 0,
+          "status_correct": 1
+        },
+        "last_base": {
+          "cases": 1,
+          "eligible": 1,
+          "eligible_correct": 1,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 1,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 1,
+          "status_correct": 1
+        },
+        "multi_record": {
+          "cases": 1,
+          "eligible": 1,
+          "eligible_correct": 1,
+          "exact_set_accuracy": 1.0,
+          "exact_sets": 1,
+          "id_fn": 0,
+          "id_fp": 0,
+          "id_tp": 2,
+          "status_correct": 1
+        }
+      },
+      "release_id": "85170382ec0b68aebb8eda4309efdad817d22da7ae28d0be35b6e2a583e13620",
+      "scope": "synthetic",
+      "seconds": {
+        "lookup_and_assembly": 0.0005055410001659766,
+        "normalization": 0.006697291995806154,
+        "normalization_and_revalidation": 0.007241915998747572,
+        "revalidation_and_copy": 0.0001334169937763363,
+        "total": 0.008118167002976406,
+        "validation": 0.00035354200372239575
+      }
+    }
+  },
+  "unresolved_normalized_discrepancies": []
+}

@@ -1,0 +1,2500 @@
+{
+  "active_pointer_unchanged": true,
+  "audit": {
+    "conflict_present": true,
+    "germline_scv_present": true,
+    "records": [
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005419006"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3544463",
+          "CLNDISDB": "MONDO:MONDO:0019200,MeSH:D012174,MedGen:C0035334,OMIM:268000,OMIM:PS268000,Orphanet:791",
+          "CLNDN": "Retinitis_pigmentosa",
+          "CLNHGVS": "NC_000001.11:g.66927del",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV005419006",
+          "GENEINFO": "OR4F5:79501"
+        },
+        "normalized": [
+          66926,
+          "AG",
+          "A"
+        ],
+        "ordinal": 1,
+        "original": [
+          66926,
+          "AG",
+          "A"
+        ],
+        "original_chrom": "1",
+        "variation_id": "3385321",
+        "versioned_contig": "NC_000001.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003526545"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2193183",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000001.11:g.69134A>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV003526545",
+          "GENEINFO": "OR4F5:79501",
+          "RS": "781394307"
+        },
+        "normalized": [
+          69134,
+          "A",
+          "G"
+        ],
+        "ordinal": 2,
+        "original": [
+          69134,
+          "A",
+          "G"
+        ],
+        "original_chrom": "1",
+        "variation_id": "2205837",
+        "versioned_contig": "NC_000001.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV007161121"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4679177",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000001.11:g.69241C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV007161121",
+          "GENEINFO": "OR4F5:79501"
+        },
+        "normalized": [
+          69241,
+          "C",
+          "T"
+        ],
+        "ordinal": 3,
+        "original": [
+          69241,
+          "C",
+          "T"
+        ],
+        "original_chrom": "1",
+        "variation_id": "4562067",
+        "versioned_contig": "NC_000001.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV006059617"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4008375",
+          "CLNDISDB": "MONDO:MONDO:0024537,MedGen:C0796274,OMIM:211530,Orphanet:572543,Orphanet:97229|MONDO:MONDO:0100428,MedGen:C0393540,OMIM:211500",
+          "CLNDN": "Brown-Vialetto-van_Laere_syndrome_1|Progressive_bulbar_palsy_of_childhood",
+          "CLNHGVS": "NC_000001.11:g.809289_809290insATCAGGTCA",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Benign",
+          "CLNSIGSCV": "SCV006059617",
+          "GENEINFO": "LINC01409:105378580"
+        },
+        "normalized": [
+          809284,
+          "T",
+          "TGGTCAATCA"
+        ],
+        "ordinal": 24,
+        "original": [
+          809284,
+          "T",
+          "TGGTCAATCA"
+        ],
+        "original_chrom": "1",
+        "variation_id": "3892489",
+        "versioned_contig": "NC_000001.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001541340"
+          ],
+          [
+            "CLNSIGSCV",
+            "SCV003595924"
+          ],
+          [
+            "CLNSIGSCV",
+            "SCV007682944"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "1023510",
+          "CLNDISDB": "MedGen:CN169374|MedGen:C3661900",
+          "CLNDN": "not_specified|not_provided",
+          "CLNHGVS": "NC_000001.11:g.930200G>A",
+          "CLNREVSTAT": "criteria_provided,_conflicting_classifications",
+          "CLNSIG": "Conflicting_classifications_of_pathogenicity",
+          "CLNSIGCONF": "Uncertain_significance_(1)|Likely_benign_(2)",
+          "CLNSIGSCV": "SCV001541340|SCV003595924|SCV007682944",
+          "GENEINFO": "SAMD11:148398",
+          "RS": "368250686"
+        },
+        "normalized": [
+          930200,
+          "G",
+          "A"
+        ],
+        "ordinal": 69,
+        "original": [
+          930200,
+          "G",
+          "A"
+        ],
+        "original_chrom": "1",
+        "variation_id": "1043045",
+        "versioned_contig": "NC_000001.11"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4627002",
+          "CLNHGVS": "NC_000002.12:g.39761C>A",
+          "GENEINFO": "FAM110C:642273"
+        },
+        "normalized": [
+          39761,
+          "C",
+          "A"
+        ],
+        "ordinal": 416550,
+        "original": [
+          39761,
+          "C",
+          "A"
+        ],
+        "original_chrom": "2",
+        "variation_id": "4514049",
+        "versioned_contig": "NC_000002.12"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4623420",
+          "CLNHGVS": "NC_000002.12:g.45438A>T",
+          "GENEINFO": "FAM110C:642273"
+        },
+        "normalized": [
+          45438,
+          "A",
+          "T"
+        ],
+        "ordinal": 416551,
+        "original": [
+          45438,
+          "A",
+          "T"
+        ],
+        "original_chrom": "2",
+        "variation_id": "4514381",
+        "versioned_contig": "NC_000002.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003883484"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2442331",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000002.12:g.45509T>C",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003883484",
+          "GENEINFO": "FAM110C:642273",
+          "RS": "527448123"
+        },
+        "normalized": [
+          45509,
+          "T",
+          "C"
+        ],
+        "ordinal": 416552,
+        "original": [
+          45509,
+          "T",
+          "C"
+        ],
+        "original_chrom": "2",
+        "variation_id": "2474265",
+        "versioned_contig": "NC_000002.12"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4417083",
+          "CLNHGVS": "NC_000003.12:g.197069T>A",
+          "GENEINFO": "CHL1:10752|CHL1-AS2:101927174"
+        },
+        "normalized": [
+          197069,
+          "T",
+          "A"
+        ],
+        "ordinal": 819648,
+        "original": [
+          197069,
+          "T",
+          "A"
+        ],
+        "original_chrom": "3",
+        "variation_id": "4295046",
+        "versioned_contig": "NC_000003.12"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4417098",
+          "CLNHGVS": "NC_000003.12:g.197890A>G",
+          "GENEINFO": "CHL1:10752"
+        },
+        "normalized": [
+          197890,
+          "A",
+          "G"
+        ],
+        "ordinal": 819649,
+        "original": [
+          197890,
+          "A",
+          "G"
+        ],
+        "original_chrom": "3",
+        "variation_id": "4295061",
+        "versioned_contig": "NC_000003.12"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4417321",
+          "CLNHGVS": "NC_000003.12:g.247092A>T",
+          "GENEINFO": "CHL1:10752"
+        },
+        "normalized": [
+          247092,
+          "A",
+          "T"
+        ],
+        "ordinal": 819650,
+        "original": [
+          247092,
+          "A",
+          "T"
+        ],
+        "original_chrom": "3",
+        "variation_id": "4295284",
+        "versioned_contig": "NC_000003.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004699615"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3185512",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000004.12:g.59555G>C",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV004699615",
+          "GENEINFO": "ZNF595:152687",
+          "RS": "1484501500"
+        },
+        "normalized": [
+          59555,
+          "G",
+          "C"
+        ],
+        "ordinal": 1072323,
+        "original": [
+          59555,
+          "G",
+          "C"
+        ],
+        "original_chrom": "4",
+        "variation_id": "3025200",
+        "versioned_contig": "NC_000004.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV006198869"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4100124",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000004.12:g.85742C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV006198869",
+          "GENEINFO": "ZNF595:152687"
+        },
+        "normalized": [
+          85742,
+          "C",
+          "T"
+        ],
+        "ordinal": 1072324,
+        "original": [
+          85742,
+          "C",
+          "T"
+        ],
+        "original_chrom": "4",
+        "variation_id": "3988296",
+        "versioned_contig": "NC_000004.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005544698"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3635860",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000004.12:g.85747C>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV005544698",
+          "GENEINFO": "ZNF595:152687"
+        },
+        "normalized": [
+          85747,
+          "C",
+          "G"
+        ],
+        "ordinal": 1072325,
+        "original": [
+          85747,
+          "C",
+          "G"
+        ],
+        "original_chrom": "4",
+        "variation_id": "3477223",
+        "versioned_contig": "NC_000004.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV007167016"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4681206",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000005.10:g.140353G>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV007167016",
+          "GENEINFO": "PLEKHG4B:153478"
+        },
+        "normalized": [
+          140353,
+          "G",
+          "T"
+        ],
+        "ordinal": 1236868,
+        "original": [
+          140353,
+          "G",
+          "T"
+        ],
+        "original_chrom": "5",
+        "variation_id": "4569290",
+        "versioned_contig": "NC_000005.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV006142533"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4048648",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000005.10:g.140362G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV006142533",
+          "GENEINFO": "PLEKHG4B:153478"
+        },
+        "normalized": [
+          140362,
+          "G",
+          "A"
+        ],
+        "ordinal": 1236869,
+        "original": [
+          140362,
+          "G",
+          "A"
+        ],
+        "original_chrom": "5",
+        "variation_id": "3934212",
+        "versioned_contig": "NC_000005.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005476743"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3576560",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000005.10:g.140369C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV005476743",
+          "GENEINFO": "PLEKHG4B:153478"
+        },
+        "normalized": [
+          140369,
+          "C",
+          "T"
+        ],
+        "ordinal": 1236870,
+        "original": [
+          140369,
+          "C",
+          "T"
+        ],
+        "original_chrom": "5",
+        "variation_id": "3420546",
+        "versioned_contig": "NC_000005.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004775759"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3205585",
+          "CLNDISDB": ".",
+          "CLNDN": "DUSP22-related_disorder",
+          "CLNHGVS": "NC_000006.12:g.292535C>T",
+          "CLNREVSTAT": "no_assertion_criteria_provided",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV004775759",
+          "GENEINFO": "DUSP22:56940",
+          "RS": "375538067"
+        },
+        "normalized": [
+          292535,
+          "C",
+          "T"
+        ],
+        "ordinal": 1460228,
+        "original": [
+          292535,
+          "C",
+          "T"
+        ],
+        "original_chrom": "6",
+        "variation_id": "3051817",
+        "versioned_contig": "NC_000006.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV007276142"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4777136",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000006.12:g.292547A>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV007276142",
+          "GENEINFO": "DUSP22:56940"
+        },
+        "normalized": [
+          292547,
+          "A",
+          "G"
+        ],
+        "ordinal": 1460229,
+        "original": [
+          292547,
+          "A",
+          "G"
+        ],
+        "original_chrom": "6",
+        "variation_id": "4662550",
+        "versioned_contig": "NC_000006.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003629877"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2287219",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000006.12:g.292558A>C",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003629877",
+          "GENEINFO": "DUSP22:56940",
+          "RS": "2480489300"
+        },
+        "normalized": [
+          292558,
+          "A",
+          "C"
+        ],
+        "ordinal": 1460230,
+        "original": [
+          292558,
+          "A",
+          "C"
+        ],
+        "original_chrom": "6",
+        "variation_id": "2295262",
+        "versioned_contig": "NC_000006.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001898975"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "1258617",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000007.14:g.192800G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Benign",
+          "CLNSIGSCV": "SCV001898975",
+          "GENEINFO": "FAM20C:56975",
+          "RS": "4577908"
+        },
+        "normalized": [
+          192800,
+          "G",
+          "A"
+        ],
+        "ordinal": 1667472,
+        "original": [
+          192800,
+          "G",
+          "A"
+        ],
+        "original_chrom": "7",
+        "variation_id": "1270004",
+        "versioned_contig": "NC_000007.14"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001862324"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "1234538",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000007.14:g.193091C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Benign",
+          "CLNSIGSCV": "SCV001862324",
+          "GENEINFO": "FAM20C:56975",
+          "RS": "116903250"
+        },
+        "normalized": [
+          193091,
+          "C",
+          "T"
+        ],
+        "ordinal": 1667473,
+        "original": [
+          193091,
+          "C",
+          "T"
+        ],
+        "original_chrom": "7",
+        "variation_id": "1245869",
+        "versioned_contig": "NC_000007.14"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001023567"
+          ],
+          [
+            "CLNSIGSCV",
+            "SCV004700655"
+          ],
+          [
+            "CLNSIGSCV",
+            "SCV007995112"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "722443",
+          "CLNDISDB": "MedGen:C3661900|.",
+          "CLNDN": "not_provided|FAM20C-related_disorder",
+          "CLNHGVS": "NC_000007.14:g.193205G>A",
+          "CLNREVSTAT": "criteria_provided,_multiple_submitters,_no_conflicts",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV001023567|SCV004700655|SCV007995112",
+          "GENEINFO": "FAM20C:56975",
+          "RS": "749965678"
+        },
+        "normalized": [
+          193205,
+          "G",
+          "A"
+        ],
+        "ordinal": 1667474,
+        "original": [
+          193205,
+          "G",
+          "A"
+        ],
+        "original_chrom": "7",
+        "variation_id": "709117",
+        "versioned_contig": "NC_000007.14"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004995491"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3374043",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000008.11:g.166092G>C",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV004995491",
+          "GENEINFO": "OR4F21:441308",
+          "RS": "1351094424"
+        },
+        "normalized": [
+          166092,
+          "G",
+          "C"
+        ],
+        "ordinal": 1892169,
+        "original": [
+          166092,
+          "G",
+          "C"
+        ],
+        "original_chrom": "8",
+        "variation_id": "3205576",
+        "versioned_contig": "NC_000008.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003683002"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2338920",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000008.11:g.166096T>C",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003683002",
+          "GENEINFO": "OR4F21:441308",
+          "RS": "199977572"
+        },
+        "normalized": [
+          166096,
+          "T",
+          "C"
+        ],
+        "ordinal": 1892170,
+        "original": [
+          166096,
+          "T",
+          "C"
+        ],
+        "original_chrom": "8",
+        "variation_id": "2346974",
+        "versioned_contig": "NC_000008.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV007161113"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4679169",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000008.11:g.166120C>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV007161113",
+          "GENEINFO": "OR4F21:441308"
+        },
+        "normalized": [
+          166120,
+          "C",
+          "A"
+        ],
+        "ordinal": 1892171,
+        "original": [
+          166120,
+          "C",
+          "A"
+        ],
+        "original_chrom": "8",
+        "variation_id": "4562059",
+        "versioned_contig": "NC_000008.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV007205364"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4717541",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000009.12:g.14814T>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV007205364",
+          "GENEINFO": "WASHC1:100287171"
+        },
+        "normalized": [
+          14814,
+          "T",
+          "A"
+        ],
+        "ordinal": 2048239,
+        "original": [
+          14814,
+          "T",
+          "A"
+        ],
+        "original_chrom": "9",
+        "variation_id": "4604342",
+        "versioned_contig": "NC_000009.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004981046"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3338892",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000009.12:g.14821C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV004981046",
+          "GENEINFO": "WASHC1:100287171",
+          "RS": "761521000"
+        },
+        "normalized": [
+          14821,
+          "C",
+          "T"
+        ],
+        "ordinal": 2048240,
+        "original": [
+          14821,
+          "C",
+          "T"
+        ],
+        "original_chrom": "9",
+        "variation_id": "3189544",
+        "versioned_contig": "NC_000009.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005528568"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3623670",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000009.12:g.14824C>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV005528568",
+          "GENEINFO": "WASHC1:100287171"
+        },
+        "normalized": [
+          14824,
+          "C",
+          "G"
+        ],
+        "ordinal": 2048241,
+        "original": [
+          14824,
+          "C",
+          "G"
+        ],
+        "original_chrom": "9",
+        "variation_id": "3468974",
+        "versioned_contig": "NC_000009.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001747522"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "1165944",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000010.11:g.47078_47104del",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV001747522",
+          "GENEINFO": "TUBB8:347688",
+          "RS": "778521360"
+        },
+        "normalized": [
+          47064,
+          "ACCTCCTCCTCGGCATACTCCTCATCCT",
+          "A"
+        ],
+        "ordinal": 2252653,
+        "original": [
+          47064,
+          "ACCTCCTCCTCGGCATACTCCTCATCCT",
+          "A"
+        ],
+        "original_chrom": "10",
+        "variation_id": "1176540",
+        "versioned_contig": "NC_000010.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV007735608"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "5022615",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000010.11:g.47105C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV007735608",
+          "GENEINFO": "TUBB8:347688"
+        },
+        "normalized": [
+          47105,
+          "C",
+          "T"
+        ],
+        "ordinal": 2252654,
+        "original": [
+          47105,
+          "C",
+          "T"
+        ],
+        "original_chrom": "10",
+        "variation_id": "4906398",
+        "versioned_contig": "NC_000010.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001431845"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "965787",
+          "CLNDISDB": "MONDO:MONDO:0021573,MedGen:C4225210,OMIM:616780",
+          "CLNDN": "Oocyte_maturation_defect_2",
+          "CLNHGVS": "NC_000010.11:g.47121T>C",
+          "CLNREVSTAT": "no_assertion_criteria_provided",
+          "CLNSIG": "Likely_pathogenic",
+          "CLNSIGSCV": "SCV001431845",
+          "GENEINFO": "TUBB8:347688",
+          "RS": "1834346707"
+        },
+        "normalized": [
+          47121,
+          "T",
+          "C"
+        ],
+        "ordinal": 2252655,
+        "original": [
+          47121,
+          "T",
+          "C"
+        ],
+        "original_chrom": "10",
+        "variation_id": "977661",
+        "versioned_contig": "NC_000010.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001093474"
+          ],
+          [
+            "CLNSIGSCV",
+            "SCV005324566"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "701694",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000011.10:g.193112C>T",
+          "CLNREVSTAT": "criteria_provided,_multiple_submitters,_no_conflicts",
+          "CLNSIG": "Benign",
+          "CLNSIGSCV": "SCV001093474|SCV005324566",
+          "GENEINFO": "SCGB1C1:147199",
+          "RS": "7951297"
+        },
+        "normalized": [
+          193112,
+          "C",
+          "T"
+        ],
+        "ordinal": 2425360,
+        "original": [
+          193112,
+          "C",
+          "T"
+        ],
+        "original_chrom": "11",
+        "variation_id": "768404",
+        "versioned_contig": "NC_000011.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001093475"
+          ],
+          [
+            "CLNSIGSCV",
+            "SCV005324567"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "701695",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000011.10:g.193722A>G",
+          "CLNREVSTAT": "criteria_provided,_multiple_submitters,_no_conflicts",
+          "CLNSIG": "Benign",
+          "CLNSIGSCV": "SCV001093475|SCV005324567",
+          "GENEINFO": "SCGB1C1:147199",
+          "RS": "2294082"
+        },
+        "normalized": [
+          193722,
+          "A",
+          "G"
+        ],
+        "ordinal": 2425361,
+        "original": [
+          193722,
+          "A",
+          "G"
+        ],
+        "original_chrom": "11",
+        "variation_id": "768405",
+        "versioned_contig": "NC_000011.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV006418266"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4277314",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000011.10:g.193765C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV006418266",
+          "GENEINFO": "SCGB1C1:147199"
+        },
+        "normalized": [
+          193765,
+          "C",
+          "T"
+        ],
+        "ordinal": 2425362,
+        "original": [
+          193765,
+          "C",
+          "T"
+        ],
+        "original_chrom": "11",
+        "variation_id": "4160424",
+        "versioned_contig": "NC_000011.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV001105527"
+          ],
+          [
+            "CLNSIGSCV",
+            "SCV005234062"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "702484",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000012.12:g.66923A>G",
+          "CLNREVSTAT": "criteria_provided,_multiple_submitters,_no_conflicts",
+          "CLNSIG": "Benign",
+          "CLNSIGSCV": "SCV001105527|SCV005234062",
+          "GENEINFO": "IQSEC3:440073",
+          "RS": "182407328"
+        },
+        "normalized": [
+          66923,
+          "A",
+          "G"
+        ],
+        "ordinal": 2694279,
+        "original": [
+          66923,
+          "A",
+          "G"
+        ],
+        "original_chrom": "12",
+        "variation_id": "778075",
+        "versioned_contig": "NC_000012.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003701146"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2348811",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000012.12:g.66992A>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003701146",
+          "GENEINFO": "IQSEC3:440073",
+          "RS": "1168423939"
+        },
+        "normalized": [
+          66992,
+          "A",
+          "G"
+        ],
+        "ordinal": 2694280,
+        "original": [
+          66992,
+          "A",
+          "G"
+        ],
+        "original_chrom": "12",
+        "variation_id": "2360401",
+        "versioned_contig": "NC_000012.12"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003749629"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2379153",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000012.12:g.67084C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003749629",
+          "GENEINFO": "IQSEC3:440073",
+          "RS": "1336394821"
+        },
+        "normalized": [
+          67084,
+          "C",
+          "T"
+        ],
+        "ordinal": 2694281,
+        "original": [
+          67084,
+          "C",
+          "T"
+        ],
+        "original_chrom": "12",
+        "variation_id": "2399191",
+        "versioned_contig": "NC_000012.12"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4503180",
+          "CLNHGVS": "NC_000013.11:g.18739742C>A",
+          "GENEINFO": "LINC00417:100874164"
+        },
+        "normalized": [
+          18739742,
+          "C",
+          "A"
+        ],
+        "ordinal": 2906962,
+        "original": [
+          18739742,
+          "C",
+          "A"
+        ],
+        "original_chrom": "13",
+        "variation_id": "4391136",
+        "versioned_contig": "NC_000013.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003973434"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2712245",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000013.11:g.19173879T>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003973434",
+          "GENEINFO": "TUBA3C:7278",
+          "RS": "762287145"
+        },
+        "normalized": [
+          19173879,
+          "T",
+          "A"
+        ],
+        "ordinal": 2906963,
+        "original": [
+          19173879,
+          "T",
+          "A"
+        ],
+        "original_chrom": "13",
+        "variation_id": "2540626",
+        "versioned_contig": "NC_000013.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003984844"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2725952",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000013.11:g.19173889C>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003984844",
+          "GENEINFO": "TUBA3C:7278",
+          "RS": "1035259651"
+        },
+        "normalized": [
+          19173889,
+          "C",
+          "G"
+        ],
+        "ordinal": 2906964,
+        "original": [
+          19173889,
+          "C",
+          "G"
+        ],
+        "original_chrom": "13",
+        "variation_id": "2552582",
+        "versioned_contig": "NC_000013.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005142895"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3466015",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000014.9:g.18601123C>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV005142895",
+          "GENEINFO": "OR11H12:440153"
+        },
+        "normalized": [
+          18601123,
+          "C",
+          "A"
+        ],
+        "ordinal": 2997650,
+        "original": [
+          18601123,
+          "C",
+          "A"
+        ],
+        "original_chrom": "14",
+        "variation_id": "3302474",
+        "versioned_contig": "NC_000014.9"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004996408"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3366921",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000014.9:g.18601129A>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV004996408",
+          "GENEINFO": "OR11H12:440153",
+          "RS": "1232614381"
+        },
+        "normalized": [
+          18601129,
+          "A",
+          "G"
+        ],
+        "ordinal": 2997651,
+        "original": [
+          18601129,
+          "A",
+          "G"
+        ],
+        "original_chrom": "14",
+        "variation_id": "3204697",
+        "versioned_contig": "NC_000014.9"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003677606"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2340906",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000014.9:g.18601137G>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003677606",
+          "GENEINFO": "OR11H12:440153",
+          "RS": "200891589"
+        },
+        "normalized": [
+          18601137,
+          "G",
+          "T"
+        ],
+        "ordinal": 2997652,
+        "original": [
+          18601137,
+          "G",
+          "T"
+        ],
+        "original_chrom": "14",
+        "variation_id": "2343242",
+        "versioned_contig": "NC_000014.9"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV007622821"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4969056",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000015.10:g.20534290C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV007622821",
+          "GENEINFO": "GOLGA6L6:727832"
+        },
+        "normalized": [
+          20534290,
+          "C",
+          "T"
+        ],
+        "ordinal": 3144106,
+        "original": [
+          20534290,
+          "C",
+          "T"
+        ],
+        "original_chrom": "15",
+        "variation_id": "4858140",
+        "versioned_contig": "NC_000015.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV006250560"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4148696",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000015.10:g.20534291G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV006250560",
+          "GENEINFO": "GOLGA6L6:727832"
+        },
+        "normalized": [
+          20534291,
+          "G",
+          "A"
+        ],
+        "ordinal": 3144107,
+        "original": [
+          20534291,
+          "G",
+          "A"
+        ],
+        "original_chrom": "15",
+        "variation_id": "4030810",
+        "versioned_contig": "NC_000015.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004877122"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3258425",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000015.10:g.20534295C>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV004877122",
+          "GENEINFO": "GOLGA6L6:727832",
+          "RS": "1251610947"
+        },
+        "normalized": [
+          20534295,
+          "C",
+          "A"
+        ],
+        "ordinal": 3144108,
+        "original": [
+          20534295,
+          "C",
+          "A"
+        ],
+        "original_chrom": "15",
+        "variation_id": "3100880",
+        "versioned_contig": "NC_000015.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004131635"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2814544",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000016.10:g.14494G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV004131635",
+          "RS": "4350573"
+        },
+        "normalized": [
+          14494,
+          "G",
+          "A"
+        ],
+        "ordinal": 3304125,
+        "original": [
+          14494,
+          "G",
+          "A"
+        ],
+        "original_chrom": "16",
+        "variation_id": "2645762",
+        "versioned_contig": "NC_000016.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005890552"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3887561",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000016.10:g.16628G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV005890552"
+        },
+        "normalized": [
+          16628,
+          "G",
+          "A"
+        ],
+        "ordinal": 3304126,
+        "original": [
+          16628,
+          "G",
+          "A"
+        ],
+        "original_chrom": "16",
+        "variation_id": "3771411",
+        "versioned_contig": "NC_000016.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005891487"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3887125",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000016.10:g.16688A>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV005891487"
+        },
+        "normalized": [
+          16688,
+          "A",
+          "G"
+        ],
+        "ordinal": 3304127,
+        "original": [
+          16688,
+          "A",
+          "G"
+        ],
+        "original_chrom": "16",
+        "variation_id": "3770974",
+        "versioned_contig": "NC_000016.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV006155184"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4056113",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000017.11:g.137628C>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV006155184",
+          "GENEINFO": "SCGB1C2:653486"
+        },
+        "normalized": [
+          137628,
+          "C",
+          "A"
+        ],
+        "ordinal": 3542716,
+        "original": [
+          137628,
+          "C",
+          "A"
+        ],
+        "original_chrom": "17",
+        "variation_id": "3950761",
+        "versioned_contig": "NC_000017.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005157519"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3479997",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000017.11:g.137642T>C",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV005157519",
+          "GENEINFO": "SCGB1C2:653486"
+        },
+        "normalized": [
+          137642,
+          "T",
+          "C"
+        ],
+        "ordinal": 3542717,
+        "original": [
+          137642,
+          "T",
+          "C"
+        ],
+        "original_chrom": "17",
+        "variation_id": "3316461",
+        "versioned_contig": "NC_000017.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005933151"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3910318",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000017.11:g.138208G>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV005933151",
+          "GENEINFO": "SCGB1C2:653486"
+        },
+        "normalized": [
+          138208,
+          "G",
+          "T"
+        ],
+        "ordinal": 3542718,
+        "original": [
+          138208,
+          "G",
+          "T"
+        ],
+        "original_chrom": "17",
+        "variation_id": "3793067",
+        "versioned_contig": "NC_000017.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004144714"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2818142",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000018.10:g.47963G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV004144714",
+          "GENEINFO": "TUBB8B:260334",
+          "RS": "766957270"
+        },
+        "normalized": [
+          47963,
+          "G",
+          "A"
+        ],
+        "ordinal": 3821444,
+        "original": [
+          47963,
+          "G",
+          "A"
+        ],
+        "original_chrom": "18",
+        "variation_id": "2648506",
+        "versioned_contig": "NC_000018.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004144715"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2818143",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000018.10:g.48098G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV004144715",
+          "GENEINFO": "TUBB8B:260334",
+          "RS": "757502371"
+        },
+        "normalized": [
+          48098,
+          "G",
+          "A"
+        ],
+        "ordinal": 3821445,
+        "original": [
+          48098,
+          "G",
+          "A"
+        ],
+        "original_chrom": "18",
+        "variation_id": "2648507",
+        "versioned_contig": "NC_000018.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004185099"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2840237",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000018.10:g.48404T>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV004185099",
+          "GENEINFO": "TUBB8B:260334",
+          "RS": "571677689"
+        },
+        "normalized": [
+          48404,
+          "T",
+          "G"
+        ],
+        "ordinal": 3821446,
+        "original": [
+          48404,
+          "T",
+          "G"
+        ],
+        "original_chrom": "18",
+        "variation_id": "2672717",
+        "versioned_contig": "NC_000018.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV006383881"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4241510",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000019.10:g.110703G>C",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV006383881",
+          "GENEINFO": "OR4F17:81099"
+        },
+        "normalized": [
+          110703,
+          "G",
+          "C"
+        ],
+        "ordinal": 3898364,
+        "original": [
+          110703,
+          "G",
+          "C"
+        ],
+        "original_chrom": "19",
+        "variation_id": "4127193",
+        "versioned_contig": "NC_000019.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003950288"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2687246",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000019.10:g.110761A>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003950288",
+          "GENEINFO": "OR4F17:81099",
+          "RS": "367800321"
+        },
+        "normalized": [
+          110761,
+          "A",
+          "G"
+        ],
+        "ordinal": 3898365,
+        "original": [
+          110761,
+          "A",
+          "G"
+        ],
+        "original_chrom": "19",
+        "variation_id": "2524911",
+        "versioned_contig": "NC_000019.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV006383876"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4241505",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000019.10:g.110767G>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV006383876",
+          "GENEINFO": "OR4F17:81099"
+        },
+        "normalized": [
+          110767,
+          "G",
+          "T"
+        ],
+        "ordinal": 3898366,
+        "original": [
+          110767,
+          "G",
+          "T"
+        ],
+        "original_chrom": "19",
+        "variation_id": "4127188",
+        "versioned_contig": "NC_000019.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005108118"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3426760",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000020.11:g.87716A>G",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV005108118",
+          "GENEINFO": "DEFB125:245938"
+        },
+        "normalized": [
+          87716,
+          "A",
+          "G"
+        ],
+        "ordinal": 4160923,
+        "original": [
+          87716,
+          "A",
+          "G"
+        ],
+        "original_chrom": "20",
+        "variation_id": "3271462",
+        "versioned_contig": "NC_000020.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003865788"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2427307",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000020.11:g.87722A>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003865788",
+          "GENEINFO": "DEFB125:245938",
+          "RS": "200192457"
+        },
+        "normalized": [
+          87722,
+          "A",
+          "T"
+        ],
+        "ordinal": 4160924,
+        "original": [
+          87722,
+          "A",
+          "T"
+        ],
+        "original_chrom": "20",
+        "variation_id": "2455231",
+        "versioned_contig": "NC_000020.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003635740"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2297758",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000020.11:g.87756G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV003635740",
+          "GENEINFO": "DEFB125:245938",
+          "RS": "748102612"
+        },
+        "normalized": [
+          87756,
+          "G",
+          "A"
+        ],
+        "ordinal": 4160925,
+        "original": [
+          87756,
+          "G",
+          "A"
+        ],
+        "original_chrom": "20",
+        "variation_id": "2307114",
+        "versioned_contig": "NC_000020.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV000588340"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "426703",
+          "CLNDISDB": "MONDO:MONDO:0007295,MedGen:C0376532,Orphanet:1945",
+          "CLNDN": "Self-limited_epilepsy_with_centrotemporal_spikes",
+          "CLNHGVS": "NC_000021.9:g.6116503C>T",
+          "CLNREVSTAT": "no_assertion_criteria_provided",
+          "CLNSIG": "Pathogenic",
+          "CLNSIGSCV": "SCV000588340",
+          "GENEINFO": "LOC102724428:102724428",
+          "RS": "1555841977"
+        },
+        "normalized": [
+          6116503,
+          "C",
+          "T"
+        ],
+        "ordinal": 4260785,
+        "original": [
+          6116503,
+          "C",
+          "T"
+        ],
+        "original_chrom": "21",
+        "variation_id": "433140",
+        "versioned_contig": "NC_000021.9"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005357018"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3513480",
+          "CLNDISDB": ".",
+          "CLNDN": "U2AF1L5-related_condition",
+          "CLNHGVS": "NC_000021.9:g.6493127dup",
+          "CLNREVSTAT": "no_assertion_criteria_provided",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV005357018",
+          "GENEINFO": "LOC102724594:102724594"
+        },
+        "normalized": [
+          6493118,
+          "G",
+          "GA"
+        ],
+        "ordinal": 4260786,
+        "original": [
+          6493118,
+          "G",
+          "GA"
+        ],
+        "original_chrom": "21",
+        "variation_id": "3354259",
+        "versioned_contig": "NC_000021.9"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV005366212"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3517719",
+          "CLNDISDB": ".",
+          "CLNDN": "CRYAA2-related_condition",
+          "CLNHGVS": "NC_000021.9:g.6562008C>T",
+          "CLNREVSTAT": "no_assertion_criteria_provided",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV005366212",
+          "GENEINFO": "LOC102724652:102724652"
+        },
+        "normalized": [
+          6562008,
+          "C",
+          "T"
+        ],
+        "ordinal": 4260787,
+        "original": [
+          6562008,
+          "C",
+          "T"
+        ],
+        "original_chrom": "21",
+        "variation_id": "3358502",
+        "versioned_contig": "NC_000021.9"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV003539426"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "2209958",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000022.11:g.15528171A>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV003539426",
+          "GENEINFO": "OR11H1:81061",
+          "RS": "1177902647"
+        },
+        "normalized": [
+          15528171,
+          "A",
+          "T"
+        ],
+        "ordinal": 4312651,
+        "original": [
+          15528171,
+          "A",
+          "T"
+        ],
+        "original_chrom": "22",
+        "variation_id": "2217450",
+        "versioned_contig": "NC_000022.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV004993964"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "3366904",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000022.11:g.15528190T>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV004993964",
+          "GENEINFO": "OR11H1:81061",
+          "RS": "767866451"
+        },
+        "normalized": [
+          15528190,
+          "T",
+          "A"
+        ],
+        "ordinal": 4312652,
+        "original": [
+          15528190,
+          "T",
+          "A"
+        ],
+        "original_chrom": "22",
+        "variation_id": "3204680",
+        "versioned_contig": "NC_000022.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV007160683"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "4672328",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000022.11:g.15528194G>A",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV007160683",
+          "GENEINFO": "OR11H1:81061"
+        },
+        "normalized": [
+          15528194,
+          "G",
+          "A"
+        ],
+        "ordinal": 4312653,
+        "original": [
+          15528194,
+          "G",
+          "A"
+        ],
+        "original_chrom": "22",
+        "variation_id": "4561267",
+        "versioned_contig": "NC_000022.11"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4588422",
+          "CLNHGVS": "NC_000023.11:g.284151T>A",
+          "GENEINFO": "PLCXD1:55344"
+        },
+        "normalized": [
+          284151,
+          "T",
+          "A"
+        ],
+        "ordinal": 4412551,
+        "original": [
+          284151,
+          "T",
+          "A"
+        ],
+        "original_chrom": "X",
+        "variation_id": "4484081",
+        "versioned_contig": "NC_000023.11"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4588426",
+          "CLNHGVS": "NC_000023.11:g.284165A>G",
+          "GENEINFO": "PLCXD1:55344"
+        },
+        "normalized": [
+          284165,
+          "A",
+          "G"
+        ],
+        "ordinal": 4412552,
+        "original": [
+          284165,
+          "A",
+          "G"
+        ],
+        "original_chrom": "X",
+        "variation_id": "4484085",
+        "versioned_contig": "NC_000023.11"
+      },
+      {
+        "contributing_submission_accessions": [],
+        "fields": {
+          "ALLELEID": "4588427",
+          "CLNHGVS": "NC_000023.11:g.284166G>T",
+          "GENEINFO": "PLCXD1:55344"
+        },
+        "normalized": [
+          284166,
+          "G",
+          "T"
+        ],
+        "ordinal": 4412553,
+        "original": [
+          284166,
+          "G",
+          "T"
+        ],
+        "original_chrom": "X",
+        "variation_id": "4484086",
+        "versioned_contig": "NC_000023.11"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV000309446"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "257891",
+          "CLNDISDB": "MedGen:CN169374",
+          "CLNDN": "not_specified",
+          "CLNHGVS": "NC_000024.10:g.2786976T>C",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Likely_benign",
+          "CLNSIGSCV": "SCV000309446",
+          "GENEINFO": "SRY:6736",
+          "RS": "886038525"
+        },
+        "normalized": [
+          2786976,
+          "T",
+          "C"
+        ],
+        "ordinal": 4612361,
+        "original": [
+          2786976,
+          "T",
+          "C"
+        ],
+        "original_chrom": "Y",
+        "variation_id": "258964",
+        "versioned_contig": "NC_000024.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV002770169"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "1863686",
+          "CLNDISDB": "MedGen:C3661900",
+          "CLNDN": "not_provided",
+          "CLNHGVS": "NC_000024.10:g.2787001C>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV002770169",
+          "GENEINFO": "SRY:6736",
+          "RS": "2521869774"
+        },
+        "normalized": [
+          2787001,
+          "C",
+          "T"
+        ],
+        "ordinal": 4612362,
+        "original": [
+          2787001,
+          "C",
+          "T"
+        ],
+        "original_chrom": "Y",
+        "variation_id": "1806680",
+        "versioned_contig": "NC_000024.10"
+      },
+      {
+        "contributing_submission_accessions": [
+          [
+            "CLNSIGSCV",
+            "SCV002291534"
+          ]
+        ],
+        "fields": {
+          "ALLELEID": "1436956",
+          "CLNDISDB": "MONDO:MONDO:0020712,MedGen:C2748896,OMIM:400044,Orphanet:242",
+          "CLNDN": "46,XY_sex_reversal_1",
+          "CLNHGVS": "NC_000024.10:g.2787015G>T",
+          "CLNREVSTAT": "criteria_provided,_single_submitter",
+          "CLNSIG": "Uncertain_significance",
+          "CLNSIGSCV": "SCV002291534",
+          "GENEINFO": "SRY:6736",
+          "RS": "756606002"
+        },
+        "normalized": [
+          2787015,
+          "G",
+          "T"
+        ],
+        "ordinal": 4612363,
+        "original": [
+          2787015,
+          "G",
+          "T"
+        ],
+        "original_chrom": "Y",
+        "variation_id": "1505389",
+        "versioned_contig": "NC_000024.10"
+      }
+    ],
+    "selection": "First three accepted per chromosome, earliest conflict, germline SCV and positional shift, earliest SNV, insertion, deletion and any changed allele tuple"
+  },
+  "audited_shapes": [
+    "SNV",
+    "deletion",
+    "insertion"
+  ],
+  "changed_allele_tuple_count": 0,
+  "changed_tuple_present": false,
+  "completed_at": "2026-12-07T21:44:31.910500+00:00",
+  "disk_now": "Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on\n/dev/disk3s5   239362496 176711344  24660288    88% 1636957 246602880    1%   /System/Volumes/Data\n",
+  "fingerprint_selection": "2,048 evenly spaced physical ordinals from 1 to scanned, including endpoints; absent rejected ordinals skipped",
+  "fingerprints_after": {
+    "annotation": {
+      "rows": 17112,
+      "sha256": "c770bed21e4dac6369845cc12b37d0548940066dbbb7e8588767480553bd9ab0"
+    },
+    "evidence_link": {
+      "rows": 2806,
+      "sha256": "e5ea73f8ae8e8f0f3dce559c5265a31b0a1342b78a30c97b55c174ad08361e58"
+    },
+    "normalized_variant": {
+      "rows": 2031,
+      "sha256": "d120be6dc502173f3935fb64e6822a94d1a11d76ff7aa9fc6247cdba8be4e52c"
+    },
+    "record_gene": {
+      "rows": 2276,
+      "sha256": "5057e57759f9ee352d72e05611efe6695a957a4a911241e356910828763a547d"
+    },
+    "source_identifier": {
+      "rows": 5329,
+      "sha256": "f0bc66ab1638eae43d8609aef3fc1b66708a3405aac65c277f1f59f08cc64ffb"
+    },
+    "source_record": {
+      "rows": 2031,
+      "sha256": "78cb8d441a462275b0156d0b20874315ffd578545b11d17be0471233c93aa3e9"
+    }
+  },
+  "fingerprints_before": {
+    "annotation": {
+      "rows": 17112,
+      "sha256": "c770bed21e4dac6369845cc12b37d0548940066dbbb7e8588767480553bd9ab0"
+    },
+    "evidence_link": {
+      "rows": 2806,
+      "sha256": "e5ea73f8ae8e8f0f3dce559c5265a31b0a1342b78a30c97b55c174ad08361e58"
+    },
+    "normalized_variant": {
+      "rows": 2031,
+      "sha256": "d120be6dc502173f3935fb64e6822a94d1a11d76ff7aa9fc6247cdba8be4e52c"
+    },
+    "record_gene": {
+      "rows": 2276,
+      "sha256": "5057e57759f9ee352d72e05611efe6695a957a4a911241e356910828763a547d"
+    },
+    "source_identifier": {
+      "rows": 5329,
+      "sha256": "f0bc66ab1638eae43d8609aef3fc1b66708a3405aac65c277f1f59f08cc64ffb"
+    },
+    "source_record": {
+      "rows": 2031,
+      "sha256": "78cb8d441a462275b0156d0b20874315ffd578545b11d17be0471233c93aa3e9"
+    }
+  },
+  "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9",
+  "repeat_seconds": 13.5528419580005,
+  "rerun_observed_counts": {
+    "accepted": 4583040,
+    "contributing_germline_scv_links": 6346129,
+    "database_bytes": 21557393075,
+    "distinct_alleles": 4583040,
+    "distinct_variation_ids": 4583040,
+    "germline_conflict_rows": 182931
+  },
+  "rerun_reused": true,
+  "scope": "full",
+  "storage_at_verification": [
+    {
+      "index_bytes": 16384,
+      "name": "active_release",
+      "table_bytes": 16384,
+      "total_bytes": 32768
+    },
+    {
+      "index_bytes": 16384,
+      "name": "alembic_version",
+      "table_bytes": 8192,
+      "total_bytes": 24576
+    },
+    {
+      "index_bytes": 4624408576,
+      "name": "annotation",
+      "table_bytes": 5661859840,
+      "total_bytes": 10286268416
+    },
+    {
+      "index_bytes": 32768,
+      "name": "dataset_release",
+      "table_bytes": 32768,
+      "total_bytes": 65536
+    },
+    {
+      "index_bytes": 851238912,
+      "name": "evidence_link",
+      "table_bytes": 853057536,
+      "total_bytes": 1704296448
+    },
+    {
+      "index_bytes": 1081344,
+      "name": "gene",
+      "table_bytes": 1490944,
+      "total_bytes": 2572288
+    },
+    {
+      "index_bytes": 690651136,
+      "name": "normalized_variant",
+      "table_bytes": 615718912,
+      "total_bytes": 1306370048
+    },
+    {
+      "index_bytes": 1192001536,
+      "name": "record_gene",
+      "table_bytes": 649912320,
+      "total_bytes": 1841913856
+    },
+    {
+      "index_bytes": 16384,
+      "name": "reference_assembly",
+      "table_bytes": 16384,
+      "total_bytes": 32768
+    },
+    {
+      "index_bytes": 32768,
+      "name": "reference_contig",
+      "table_bytes": 16384,
+      "total_bytes": 49152
+    },
+    {
+      "index_bytes": 3049873408,
+      "name": "source_identifier",
+      "table_bytes": 1585250304,
+      "total_bytes": 4635123712
+    },
+    {
+      "index_bytes": 1054654464,
+      "name": "source_record",
+      "table_bytes": 718626816,
+      "total_bytes": 1773281280
+    }
+  ],
+  "verify_seconds": 31.439455791994988
+}

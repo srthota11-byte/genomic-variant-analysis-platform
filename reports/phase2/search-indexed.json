@@ -1,0 +1,2957 @@
+{
+  "cache": "warm, no cache flushing; workload prechecked, then one representative warmup query per class for every surface/client configuration",
+  "completed_at": "2026-12-07T21:42:46.511502+00:00",
+  "environment": {
+    "database_bytes": 21557384883,
+    "database_temp_stats": {
+      "stats_reset": null,
+      "temp_bytes": 3152994304,
+      "temp_files": 12
+    },
+    "hardware_model_cpu_ram": [
+      "Mac16,12",
+      "10",
+      "17179869184"
+    ],
+    "indexes": [
+      {
+        "bytes": 16384,
+        "indexname": "active_release_pkey",
+        "tablename": "active_release"
+      },
+      {
+        "bytes": 16384,
+        "indexname": "alembic_version_pkc",
+        "tablename": "alembic_version"
+      },
+      {
+        "bytes": 4624408576,
+        "indexname": "annotation_pkey",
+        "tablename": "annotation"
+      },
+      {
+        "bytes": 16384,
+        "indexname": "dataset_release_id_assembly_key",
+        "tablename": "dataset_release"
+      },
+      {
+        "bytes": 16384,
+        "indexname": "dataset_release_pkey",
+        "tablename": "dataset_release"
+      },
+      {
+        "bytes": 851238912,
+        "indexname": "evidence_link_pkey",
+        "tablename": "evidence_link"
+      },
+      {
+        "bytes": 1081344,
+        "indexname": "gene_pkey",
+        "tablename": "gene"
+      },
+      {
+        "bytes": 690651136,
+        "indexname": "normalized_variant_pkey",
+        "tablename": "normalized_variant"
+      },
+      {
+        "bytes": 641703936,
+        "indexname": "record_gene_pkey",
+        "tablename": "record_gene"
+      },
+      {
+        "bytes": 550297600,
+        "indexname": "record_gene_release_symbol_ordinal_idx",
+        "tablename": "record_gene"
+      },
+      {
+        "bytes": 16384,
+        "indexname": "reference_assembly_pkey",
+        "tablename": "reference_assembly"
+      },
+      {
+        "bytes": 16384,
+        "indexname": "reference_contig_assembly_chromosome_key",
+        "tablename": "reference_contig"
+      },
+      {
+        "bytes": 16384,
+        "indexname": "reference_contig_pkey",
+        "tablename": "reference_contig"
+      },
+      {
+        "bytes": 1581031424,
+        "indexname": "source_identifier_pkey",
+        "tablename": "source_identifier"
+      },
+      {
+        "bytes": 1468841984,
+        "indexname": "source_identifier_release_kind_value_ordinal_idx",
+        "tablename": "source_identifier"
+      },
+      {
+        "bytes": 483057664,
+        "indexname": "source_record_pkey",
+        "tablename": "source_record"
+      },
+      {
+        "bytes": 571596800,
+        "indexname": "source_record_release_normalized_idx",
+        "tablename": "source_record"
+      }
+    ],
+    "pg_settings": [
+      {
+        "name": "effective_cache_size",
+        "setting": "524288",
+        "unit": "8kB"
+      },
+      {
+        "name": "jit",
+        "setting": "on",
+        "unit": null
+      },
+      {
+        "name": "maintenance_work_mem",
+        "setting": "65536",
+        "unit": "kB"
+      },
+      {
+        "name": "max_parallel_workers_per_gather",
+        "setting": "2",
+        "unit": null
+      },
+      {
+        "name": "max_wal_size",
+        "setting": "1024",
+        "unit": "MB"
+      },
+      {
+        "name": "plan_cache_mode",
+        "setting": "auto",
+        "unit": null
+      },
+      {
+        "name": "random_page_cost",
+        "setting": "4",
+        "unit": null
+      },
+      {
+        "name": "server_version",
+        "setting": "17.12 (Homebrew)",
+        "unit": null
+      },
+      {
+        "name": "shared_buffers",
+        "setting": "16384",
+        "unit": "8kB"
+      },
+      {
+        "name": "statement_timeout",
+        "setting": "60000",
+        "unit": "ms"
+      },
+      {
+        "name": "synchronous_commit",
+        "setting": "on",
+        "unit": null
+      },
+      {
+        "name": "temp_buffers",
+        "setting": "1024",
+        "unit": "8kB"
+      },
+      {
+        "name": "work_mem",
+        "setting": "4096",
+        "unit": "kB"
+      }
+    ],
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "tables": [
+      {
+        "index_bytes": 16384,
+        "name": "active_release",
+        "table_bytes": 16384,
+        "total_bytes": 32768
+      },
+      {
+        "index_bytes": 16384,
+        "name": "alembic_version",
+        "table_bytes": 8192,
+        "total_bytes": 24576
+      },
+      {
+        "index_bytes": 4624408576,
+        "name": "annotation",
+        "table_bytes": 5661859840,
+        "total_bytes": 10286268416
+      },
+      {
+        "index_bytes": 32768,
+        "name": "dataset_release",
+        "table_bytes": 32768,
+        "total_bytes": 65536
+      },
+      {
+        "index_bytes": 851238912,
+        "name": "evidence_link",
+        "table_bytes": 853057536,
+        "total_bytes": 1704296448
+      },
+      {
+        "index_bytes": 1081344,
+        "name": "gene",
+        "table_bytes": 1490944,
+        "total_bytes": 2572288
+      },
+      {
+        "index_bytes": 690651136,
+        "name": "normalized_variant",
+        "table_bytes": 615718912,
+        "total_bytes": 1306370048
+      },
+      {
+        "index_bytes": 1192001536,
+        "name": "record_gene",
+        "table_bytes": 649912320,
+        "total_bytes": 1841913856
+      },
+      {
+        "index_bytes": 16384,
+        "name": "reference_assembly",
+        "table_bytes": 16384,
+        "total_bytes": 32768
+      },
+      {
+        "index_bytes": 32768,
+        "name": "reference_contig",
+        "table_bytes": 16384,
+        "total_bytes": 49152
+      },
+      {
+        "index_bytes": 3049873408,
+        "name": "source_identifier",
+        "table_bytes": 1585250304,
+        "total_bytes": 4635123712
+      },
+      {
+        "index_bytes": 1054654464,
+        "name": "source_record",
+        "table_bytes": 718626816,
+        "total_bytes": 1773281280
+      }
+    ],
+    "versions": {
+      "SQLAlchemy": "2.0.48",
+      "fastapi": "0.165.2",
+      "httpx": "0.29.0",
+      "psycopg": "3.3.3",
+      "uvicorn": "0.56.0"
+    }
+  },
+  "latency": {
+    "http": {
+      "1": {
+        "per_class": {
+          "allele_id_hit": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 1.11285,
+            "p95_ms": 1.5367
+          },
+          "coordinate_narrow": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 1.37625,
+            "p95_ms": 1.6794
+          },
+          "coordinate_wide": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 12.83625,
+            "p95_ms": 30.3303
+          },
+          "filtered": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 156.62484999999998,
+            "p95_ms": 171.063
+          },
+          "gene_common": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 1.36005,
+            "p95_ms": 1.9537
+          },
+          "gene_rare": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 1.1163500000000002,
+            "p95_ms": 1.5543
+          },
+          "identifier_miss": {
+            "attempts": 36,
+            "errors": 0,
+            "p50_ms": 1.0821,
+            "p95_ms": 1.4368
+          },
+          "page_two": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 1.2704,
+            "p95_ms": 1.4504
+          },
+          "rs_hit": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 1.11785,
+            "p95_ms": 1.4908
+          },
+          "variation_id_hit": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 1.06635,
+            "p95_ms": 1.1938
+          }
+        },
+        "runs": [
+          [
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.9537,
+              "request": 1
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.5084,
+              "request": 32
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 157.3204,
+              "request": 40
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.5367,
+              "request": 13
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.2925,
+              "request": 16
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.3838,
+              "request": 44
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.1529,
+              "request": 18
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0722,
+              "request": 30
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 30.3303,
+              "request": 39
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.256,
+              "request": 4
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.1026,
+              "request": 6
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0955,
+              "request": 22
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 165.8351,
+              "request": 42
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.4278,
+              "request": 24
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.178,
+              "request": 27
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.1165,
+              "request": 19
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 16.6395,
+              "request": 36
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.3203,
+              "request": 23
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.3357,
+              "request": 45
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0674,
+              "request": 10
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.1316,
+              "request": 20
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.9849,
+              "request": 26
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 2.9606,
+              "request": 38
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.4124,
+              "request": 33
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0393,
+              "request": 29
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.3327,
+              "request": 35
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 158.7848,
+              "request": 41
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.3766,
+              "request": 12
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.155,
+              "request": 15
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.3336,
+              "request": 34
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0755,
+              "request": 11
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.4274,
+              "request": 0
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 10.3545,
+              "request": 37
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.2865,
+              "request": 46
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.1281,
+              "request": 31
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0283,
+              "request": 28
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0553,
+              "request": 9
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0082,
+              "request": 8
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0026,
+              "request": 21
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.9903,
+              "request": 17
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.9708,
+              "request": 14
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 155.0295,
+              "request": 43
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.6315,
+              "request": 2
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.3515,
+              "request": 3
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.1258,
+              "request": 25
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.2373,
+              "request": 7
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.0645,
+              "request": 5
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.2056,
+              "request": 47
+            }
+          ],
+          [
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.4515,
+              "request": 14
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.1117,
+              "request": 19
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.1775,
+              "request": 47
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.0546,
+              "request": 15
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.3463,
+              "request": 34
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.1207,
+              "request": 46
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.0149,
+              "request": 13
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.9812,
+              "request": 22
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.2438,
+              "request": 35
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.9794,
+              "request": 27
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0823,
+              "request": 23
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0974,
+              "request": 8
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0647,
+              "request": 9
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.008,
+              "request": 5
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 154.0551,
+              "request": 43
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.4368,
+              "request": 30
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.5765,
+              "request": 0
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.5702,
+              "request": 32
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.2543,
+              "request": 45
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0489,
+              "request": 31
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.2912,
+              "request": 3
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 28.082,
+              "request": 39
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.2128,
+              "request": 20
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.3686,
+              "request": 1
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.1192,
+              "request": 16
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0443,
+              "request": 21
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.0216,
+              "request": 17
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.0796,
+              "request": 6
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 9.3829,
+              "request": 37
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 168.6529,
+              "request": 42
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.4613,
+              "request": 18
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.2328,
+              "request": 28
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.3078,
+              "request": 44
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.1305,
+              "request": 11
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 3.0923,
+              "request": 38
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0462,
+              "request": 29
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.3359,
+              "request": 33
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0191,
+              "request": 25
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.0344,
+              "request": 12
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.2853,
+              "request": 2
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0934,
+              "request": 26
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.0128,
+              "request": 7
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0143,
+              "request": 10
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 155.1555,
+              "request": 41
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 156.421,
+              "request": 40
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.3676,
+              "request": 24
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.2299,
+              "request": 4
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 17.0627,
+              "request": 36
+            }
+          ],
+          [
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.517,
+              "request": 15
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0635,
+              "request": 21
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 15.318,
+              "request": 36
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.4504,
+              "request": 46
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.1878,
+              "request": 22
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.2071,
+              "request": 31
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.1138,
+              "request": 18
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.101,
+              "request": 27
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0819,
+              "request": 29
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.3118,
+              "request": 1
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.031,
+              "request": 13
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.034,
+              "request": 19
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 156.8287,
+              "request": 40
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.4908,
+              "request": 17
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.5543,
+              "request": 4
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.462,
+              "request": 2
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.3206,
+              "request": 0
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 154.0664,
+              "request": 41
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.6794,
+              "request": 35
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.4751,
+              "request": 34
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.1406,
+              "request": 6
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.1181,
+              "request": 24
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0344,
+              "request": 25
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.0197,
+              "request": 23
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.0707,
+              "request": 14
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.9957,
+              "request": 26
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.9927,
+              "request": 30
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.1595,
+              "request": 47
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 10.0045,
+              "request": 37
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.027,
+              "request": 20
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.1519,
+              "request": 44
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 154.831,
+              "request": 43
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.4824,
+              "request": 28
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.1938,
+              "request": 11
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.1301,
+              "request": 7
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.4062,
+              "request": 32
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 3.0936,
+              "request": 38
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 1.1316,
+              "request": 16
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 1.2915,
+              "request": 33
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.2422,
+              "request": 3
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0345,
+              "request": 8
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 171.063,
+              "request": 42
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 30.0128,
+              "request": 39
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.3025,
+              "request": 12
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 1.3785,
+              "request": 45
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.1685,
+              "request": 10
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.0653,
+              "request": 9
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.0881,
+              "request": 5
+            }
+          ]
+        ],
+        "warmup_errors": [],
+        "warmup_requests": 10
+      },
+      "4": {
+        "per_class": {
+          "allele_id_hit": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 2.02145,
+            "p95_ms": 2.7106
+          },
+          "coordinate_narrow": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 3.5163,
+            "p95_ms": 4.749
+          },
+          "coordinate_wide": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 21.5233,
+            "p95_ms": 40.0895
+          },
+          "filtered": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 304.86485,
+            "p95_ms": 335.0885
+          },
+          "gene_common": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 2.88155,
+            "p95_ms": 3.7116
+          },
+          "gene_rare": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 3.0062499999999996,
+            "p95_ms": 4.033
+          },
+          "identifier_miss": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 2.14765,
+            "p95_ms": 3.4282
+          },
+          "page_two": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 3.3364000000000003,
+            "p95_ms": 3.7249
+          },
+          "rs_hit": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 3.0454,
+            "p95_ms": 3.354
+          },
+          "variation_id_hit": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 2.53355,
+            "p95_ms": 4.2339
+          }
+        },
+        "runs": [
+          [
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 2.7131,
+              "request": 1
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 2.4974,
+              "request": 16
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 40.0895,
+              "request": 39
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 335.0885,
+              "request": 42
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 30.2771,
+              "request": 36
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.8143,
+              "request": 20
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.49,
+              "request": 29
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.3926,
+              "request": 15
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 12.7695,
+              "request": 37
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.9289,
+              "request": 9
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 1.5064,
+              "request": 14
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.2635,
+              "request": 25
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 4.749,
+              "request": 32
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 2.799,
+              "request": 44
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 2.78,
+              "request": 4
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 3.324,
+              "request": 24
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 3.2411,
+              "request": 23
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 2.3242,
+              "request": 26
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 3.34,
+              "request": 35
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 3.6926,
+              "request": 34
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 3.3913,
+              "request": 46
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 3.1382,
+              "request": 8
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 313.4029,
+              "request": 43
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 3.2325,
+              "request": 7
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 296.3268,
+              "request": 40
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 3.2563,
+              "request": 18
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 4.033,
+              "request": 6
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 3.4282,
+              "request": 27
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 3.2815,
+              "request": 45
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 7.8397,
+              "request": 38
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 195.803,
+              "request": 41
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 1.607,
+              "request": 11
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.3498,
+              "request": 31
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.2735,
+              "request": 21
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 1.473,
+              "request": 2
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 1.1521,
+              "request": 5
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 2.5365,
+              "request": 13
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 2.7675,
+              "request": 30
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 1.9711,
+              "request": 22
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 2.8345,
+              "request": 19
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 4.2339,
+              "request": 10
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 3.148,
+              "request": 33
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 2.7106,
+              "request": 12
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 3.05,
+              "request": 0
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 2.8441,
+              "request": 28
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 3.354,
+              "request": 17
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 3.7116,
+              "request": 3
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 3.7249,
+              "request": 47
+            }
+          ]
+        ],
+        "warmup_errors": [],
+        "warmup_requests": 10
+      }
+    },
+    "postgresql": {
+      "1": {
+        "per_class": {
+          "allele_id_hit": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 0.15460000000000002,
+            "p95_ms": 0.3637
+          },
+          "coordinate_narrow": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 0.28405,
+            "p95_ms": 0.4316
+          },
+          "coordinate_wide": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 11.2179,
+            "p95_ms": 29.7423
+          },
+          "filtered": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 152.11599999999999,
+            "p95_ms": 166.3383
+          },
+          "gene_common": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 0.2228,
+            "p95_ms": 0.4229
+          },
+          "gene_rare": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 0.1617,
+            "p95_ms": 0.2735
+          },
+          "identifier_miss": {
+            "attempts": 36,
+            "errors": 0,
+            "p50_ms": 0.14435,
+            "p95_ms": 0.281
+          },
+          "page_two": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 0.18725,
+            "p95_ms": 0.2353
+          },
+          "rs_hit": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 0.16085,
+            "p95_ms": 0.3231
+          },
+          "variation_id_hit": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 0.15844999999999998,
+            "p95_ms": 0.1855
+          }
+        },
+        "runs": [
+          [
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2503,
+              "request": 1
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.3414,
+              "request": 32
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 144.5539,
+              "request": 40
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.3637,
+              "request": 13
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.2003,
+              "request": 16
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.2019,
+              "request": 44
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1625,
+              "request": 18
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1426,
+              "request": 30
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 27.4673,
+              "request": 39
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.2735,
+              "request": 4
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1605,
+              "request": 6
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1781,
+              "request": 22
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 158.2713,
+              "request": 42
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.281,
+              "request": 24
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1731,
+              "request": 27
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1608,
+              "request": 19
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 16.2179,
+              "request": 36
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.2539,
+              "request": 23
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.208,
+              "request": 45
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1633,
+              "request": 10
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1403,
+              "request": 20
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1391,
+              "request": 26
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 1.7431,
+              "request": 38
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.2726,
+              "request": 33
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1461,
+              "request": 29
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.2567,
+              "request": 35
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 148.3647,
+              "request": 41
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.2952,
+              "request": 12
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.18,
+              "request": 15
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.3235,
+              "request": 34
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1433,
+              "request": 11
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2167,
+              "request": 0
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 8.8601,
+              "request": 37
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.1861,
+              "request": 46
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1733,
+              "request": 31
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.158,
+              "request": 28
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1649,
+              "request": 9
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1535,
+              "request": 8
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1548,
+              "request": 21
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1419,
+              "request": 17
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.146,
+              "request": 14
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 153.1029,
+              "request": 43
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.4229,
+              "request": 2
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2428,
+              "request": 3
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1687,
+              "request": 25
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1624,
+              "request": 7
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1516,
+              "request": 5
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.1738,
+              "request": 47
+            }
+          ],
+          [
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.1606,
+              "request": 14
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1526,
+              "request": 19
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.1466,
+              "request": 47
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.145,
+              "request": 15
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.2856,
+              "request": 34
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.1519,
+              "request": 46
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.1468,
+              "request": 13
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1394,
+              "request": 22
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.243,
+              "request": 35
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1307,
+              "request": 27
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1234,
+              "request": 23
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1239,
+              "request": 8
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1276,
+              "request": 9
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1172,
+              "request": 5
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 152.0744,
+              "request": 43
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.2797,
+              "request": 30
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.247,
+              "request": 0
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.3353,
+              "request": 32
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.1921,
+              "request": 45
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1518,
+              "request": 31
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.1891,
+              "request": 3
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 29.7423,
+              "request": 39
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.2403,
+              "request": 20
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2185,
+              "request": 1
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1684,
+              "request": 16
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1426,
+              "request": 21
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1321,
+              "request": 17
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.161,
+              "request": 6
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 9.0336,
+              "request": 37
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 165.106,
+              "request": 42
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.2952,
+              "request": 18
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1661,
+              "request": 28
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.1884,
+              "request": 44
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1555,
+              "request": 11
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 1.74,
+              "request": 38
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1402,
+              "request": 29
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.243,
+              "request": 33
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1338,
+              "request": 25
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.1486,
+              "request": 12
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2271,
+              "request": 2
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1356,
+              "request": 26
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1264,
+              "request": 7
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1341,
+              "request": 10
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 148.4868,
+              "request": 41
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 151.509,
+              "request": 40
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.274,
+              "request": 24
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.2031,
+              "request": 4
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 15.0753,
+              "request": 36
+            }
+          ],
+          [
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.247,
+              "request": 15
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1562,
+              "request": 21
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 13.4022,
+              "request": 36
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.2353,
+              "request": 46
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1355,
+              "request": 22
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1206,
+              "request": 31
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1296,
+              "request": 18
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1217,
+              "request": 27
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1137,
+              "request": 29
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.1688,
+              "request": 1
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.1257,
+              "request": 13
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1253,
+              "request": 19
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 152.1576,
+              "request": 40
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.3231,
+              "request": 17
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.2069,
+              "request": 4
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2702,
+              "request": 2
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2072,
+              "request": 0
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 150.446,
+              "request": 41
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.4316,
+              "request": 35
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.2825,
+              "request": 34
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1683,
+              "request": 6
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1534,
+              "request": 24
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.131,
+              "request": 25
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1235,
+              "request": 23
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.1305,
+              "request": 14
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1205,
+              "request": 26
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.122,
+              "request": 30
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.1715,
+              "request": 47
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 8.8681,
+              "request": 37
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.154,
+              "request": 20
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.175,
+              "request": 44
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 153.7427,
+              "request": 43
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.3269,
+              "request": 28
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1855,
+              "request": 11
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1758,
+              "request": 7
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.3091,
+              "request": 32
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 1.7434,
+              "request": 38
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1609,
+              "request": 16
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.26,
+              "request": 33
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2072,
+              "request": 3
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1692,
+              "request": 8
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 166.3383,
+              "request": 42
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 29.574,
+              "request": 39
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.2472,
+              "request": 12
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.2125,
+              "request": 45
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1667,
+              "request": 10
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1614,
+              "request": 9
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1521,
+              "request": 5
+            }
+          ]
+        ],
+        "warmup_errors": [],
+        "warmup_requests": 10
+      },
+      "4": {
+        "per_class": {
+          "allele_id_hit": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 0.19224999999999998,
+            "p95_ms": 0.2865
+          },
+          "coordinate_narrow": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 0.43284999999999996,
+            "p95_ms": 0.476
+          },
+          "coordinate_wide": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 18.862650000000002,
+            "p95_ms": 41.7606
+          },
+          "filtered": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 314.6891,
+            "p95_ms": 322.9715
+          },
+          "gene_common": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 0.3206,
+            "p95_ms": 0.5809
+          },
+          "gene_rare": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 0.3185,
+            "p95_ms": 0.5636
+          },
+          "identifier_miss": {
+            "attempts": 12,
+            "errors": 0,
+            "p50_ms": 0.16955,
+            "p95_ms": 0.3952
+          },
+          "page_two": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 0.42915000000000003,
+            "p95_ms": 0.5763
+          },
+          "rs_hit": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 0.36765,
+            "p95_ms": 0.581
+          },
+          "variation_id_hit": {
+            "attempts": 4,
+            "errors": 0,
+            "p50_ms": 0.28585,
+            "p95_ms": 0.4519
+          }
+        },
+        "runs": [
+          [
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.3298,
+              "request": 1
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.2517,
+              "request": 16
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 41.7606,
+              "request": 39
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 322.9715,
+              "request": 42
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 27.2496,
+              "request": 36
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.242,
+              "request": 20
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1501,
+              "request": 29
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.1472,
+              "request": 15
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 10.4757,
+              "request": 37
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.2652,
+              "request": 9
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.1795,
+              "request": 14
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1545,
+              "request": 25
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.3962,
+              "request": 32
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.3991,
+              "request": 44
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1648,
+              "request": 4
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1561,
+              "request": 24
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.168,
+              "request": 23
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.2873,
+              "request": 26
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.476,
+              "request": 35
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.4695,
+              "request": 34
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.4592,
+              "request": 46
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.4519,
+              "request": 8
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 314.8034,
+              "request": 43
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.5636,
+              "request": 7
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 314.5748,
+              "request": 40
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.581,
+              "request": 18
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.4722,
+              "request": 6
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.3952,
+              "request": 27
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.5763,
+              "request": 45
+            },
+            {
+              "class": "coordinate_wide",
+              "error": null,
+              "ms": 3.0019,
+              "request": 38
+            },
+            {
+              "class": "filtered",
+              "error": null,
+              "ms": 179.447,
+              "request": 41
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.3065,
+              "request": 11
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1782,
+              "request": 31
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1455,
+              "request": 21
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.2752,
+              "request": 2
+            },
+            {
+              "class": "gene_rare",
+              "error": null,
+              "ms": 0.1612,
+              "request": 5
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.2865,
+              "request": 13
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1711,
+              "request": 30
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.1489,
+              "request": 22
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.1595,
+              "request": 19
+            },
+            {
+              "class": "variation_id_hit",
+              "error": null,
+              "ms": 0.1525,
+              "request": 10
+            },
+            {
+              "class": "coordinate_narrow",
+              "error": null,
+              "ms": 0.3348,
+              "request": 33
+            },
+            {
+              "class": "allele_id_hit",
+              "error": null,
+              "ms": 0.205,
+              "request": 12
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.3114,
+              "request": 0
+            },
+            {
+              "class": "identifier_miss",
+              "error": null,
+              "ms": 0.296,
+              "request": 28
+            },
+            {
+              "class": "rs_hit",
+              "error": null,
+              "ms": 0.4836,
+              "request": 17
+            },
+            {
+              "class": "gene_common",
+              "error": null,
+              "ms": 0.5809,
+              "request": 3
+            },
+            {
+              "class": "page_two",
+              "error": null,
+              "ms": 0.2876,
+              "request": 47
+            }
+          ]
+        ],
+        "warmup_errors": [],
+        "warmup_requests": 10
+      }
+    }
+  },
+  "ordered_result_digests": {
+    "http": [
+      "1765280af02080135b21a93a70a9ded092e2d1eaee649be79860bd6d6e2f0cb9",
+      "1ba9c5b26d814d8e7ee5d9ebec074cbd0414aa7e61968b037012ad57a1c77d54",
+      "46e2ba0104960b910abb56f46fe64fe263084cf0bc110b4b3a24d875740698d5",
+      "5dcf6a4baf3e3378f1efb2b5b3e921f63c740a0bcc3278fc0e79740d225aa85d",
+      "a0735e9581db7237739bdfbca8fd17ced188bdffa5cb23d7f76dcac5f60e3906",
+      "808fff3f325fa1bb32ea9d938b1c9e673534620c5e47df8b0ad2671bf65674be",
+      "9f746682fecb3aae7a0f85f5ea0041275ea929dfe39c2575affa08ce96502252",
+      "0781edfbd90cb74e73e22b3cf781ecaf85030e33117e32a89524043b4a8e0232",
+      "b2a7c153d411f9b26eac488c49e6caacd20854c903c764230e6b18f87c070c0d",
+      "adf2b9b07759752a39521611b968b79b007266dc1c07dba4278c55ec43802214",
+      "9b426f5d831b7536f2226fd2270b9659a1f4deaa5d591c4e99686c49b06075c3",
+      "9ad1d989baf4250b50db020141c9186ae493df332d71f70fe1873307dd1b765d",
+      "5affbae3bda031f1775def304e683cbabc2f43dc2f68e701e12c5bf52b5d915e",
+      "d16f767144d38573966c5a13a8afff25a941ffc9be593af5934a9f64ed9040fa",
+      "dbbaf46b15ab786d36388a55de40c7cec9bb049a82298b8c3218fd334acda1b4",
+      "1d1cab5d3cb182ea48abe428b829542c94b2a72da53b857cfe9fb9ba30b9e52d",
+      "0f3cd4ce4477930c6565489886a946ae7ac19b73bf9b484ae1dfca12d626ffce",
+      "3d0d7775e30034fbb23009951b185fab05eb1b0564ea488416f3714bdbbff209",
+      "396724f5c4e471e8dba00db09ab39843725e060a645d07dbb796874089db1cef",
+      "4840ff347fa95c01f29c6770015a557b39eaa0dc18b2da2b0dafb642f8a254de",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "1939a693e9665dee37201d864bec64d4e0e888ba8f7b5712ff7cbf38cc0d04aa",
+      "18a52d07d5344aee028a0d1069cfb25a584e0665006b2858438a76e90513c00a",
+      "98da068721eb84d485dd6542d87a4c1f5e330b17f513f345cde7501ad9a2b0a4",
+      "59af2e1936f71dc49a497d1ee10d711ce876f894d72c767bd9dafa0e943d3324",
+      "18a39efd284af766c967d685e187711de17c3fe8ca9bf2f685e7a19cf0bca8ea",
+      "c36b2bb11715b7d96170d163cf1f2de1014a97c448ba6ab9a32de811329d6ed9",
+      "fbcedde4474f5acd3a32085cc7dbf24e6c03eefa5afa938a72e0abcf20984d94",
+      "48cb658edb6b26abb9fcbb3d444cd1d5a74e5df7307e37f3eb7a843016904381",
+      "3ccb630d9e4992169b39334538fcee25bc321a3dcd5d7fb590417420d7f7f6b4",
+      "e4dba2c54e5633c029fea87d8ce2667929a0409a4e64b63a788137c695e91902",
+      "7d7ea82152aa76555c72c7ee87ff4cbb5a76ba8c9c993d0e1b0583d82c38c0fd",
+      "4d7c2cebe07b676e52c5d48a29071e8bc9e82bfe44cf9d881349487373ec32f4",
+      "1fedd653e34cd81bb7659b06181c883e36af89226c87b367e2125f45897e56ae",
+      "d484a7c0dc4bbe331317ee000e2b3c594bc21235e9bef0a84d8f3f467e732439",
+      "67031f707911044d0a9891b3084252fddca641678212f23933791b167556da6e",
+      "c7f6c750df417d4aa903043aa93b898ba2897965454a921a43b982ecee00acbe",
+      "381d3bd6fb116fd89df62a3b4250998dd0ea5a0eb6f152d1d05da72ab12d9e81"
+    ],
+    "postgresql": [
+      "e378c5a1af798d94f9be5d58e1ef5758e0a16b673463fd97008225fa0319ede7",
+      "042a803500a0fe6d990e8354593558d4c57eaa1f3fdc4e8d1fcc22768fb4dc15",
+      "1dd211c3cf98ebbaff4ce609859feba452e582ec5cd672186464b498d93f5f6b",
+      "9d4f97b94baaf2fc2f27299139c646a3feff08602c7a0103b19ab095ac514d1c",
+      "d2ec7928955ca63972939b465af3083ae1c555c20174920b3e282ec0f7f8a1d5",
+      "ec9adaf67ead029e4f581a2865c924900a452156164bad5d2da80023905e1887",
+      "7925a55d8db986e52d5081538eda02da2cf8ce2be1662eed98d59efbb39016c2",
+      "a83f9a10d3a9c3c87b7d1e2ce8e66b124d1db7c38d6ddc80dc7ec0aa127d7b94",
+      "462ccb9df6d05013cc74bfc94b9671b66b8e639f8c4dc798e3cb7b2eb33b2a84",
+      "ca65a5744a75b2a867908b8ed499969f55a298ac2afa329b2170ca07a33ed0dc",
+      "9d5bf5c8de392306d9591ae35a7710c65880c54fe5aeb7717caee0f96c404246",
+      "021f057c23da0d3b42adde1686713927340b6989aff8ea754616c9d9c62cb5cb",
+      "625c60917b913c88e34011503c311424574e40ceebb9d4715bf775a8d68a728e",
+      "2f9ef691d8b06a7259cc6086243edb7d06144d7a6c1a7e2a7b496eb55fef7d8e",
+      "fd29a84a956a8fd8ab8e7f6c39c9b4e1061e4ff15164f00e5284d7640371e3a1",
+      "81974804aaa4d85ae2c1761f448ecaefa608268428f7df83f2760382cfe0a97f",
+      "52b6dfc43503f47dd453997917c1259f51e57e4640df2082323a2068e74971fe",
+      "d51bc49fdb462ddf3114f815bfcde3947b5502911a61ed39e5087baefbb48640",
+      "7ec72ce4b502a7765e87d9587d39b5588662f3ae1c6240b6b76bba9398f23808",
+      "4bc42e19099d3bd2e8bbfe1bcf157b73292b524552127ff907e8e19a6b086da2",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "28306458ff93e50b6e163943f343234324a8af1930536c57a758afb5af3f585c",
+      "44672e1c313fb70833bd3c7219e65b5d577386fa83099c0c22805fbae6282438",
+      "b3e0ec1f32a8225cee0dd1551e6e3c1530dd01b4c34740ad40c1148084e2caca",
+      "478bd496b15aa87feeff5f42181a46b864a06df0b2cf55542ecda011f44c801e",
+      "94affbb55bc57e6524a81ffbed06ed902b0b30fea5a7bcc1413757c20f7e7099",
+      "ff28fa88a538254bd9f767d30fa22855462800d2dfd7acc12020ca4cbd975571",
+      "cde09ff80414bf711d2dd3c95f7c46b7c8a28027366fa4844cad841fde33baf1",
+      "ed06dccd79aa8f029ab5c4f567afbbd435f74d25d05375472d92e69551b52656",
+      "5e7d634be6dd837c49c3c494105a8b586167a6da9dd8e966e9f050716d61c5c4",
+      "528c93907a35c4f17c50317ecdb09d2197bf99acc2b5c4490ebee19185194ea3",
+      "1f27756c79212fdc2d1e27cabb78f32a50a03bef77ac921a71e2a68dca08ec75",
+      "96c2f7f417bc0aa559c4da0f8c1e733aeaf1e1fc18b002d106aa86b8e29b8f85",
+      "8cf229e7cec9eec93afa952545b6ec6537aabae697a39f73c3b92264c840b987",
+      "48bd3a26cfe0ffb5a8cbedb1b853e6fbb2615cf77f90cab60481dbf0492dc26c",
+      "3caab3f0fe867a96d16ec12324267d57145fb8dca6481cbef53254422301b16d",
+      "568eb36a300124f4e2185e174ebb43a13b62019b6502b8b7269fad65146a5af6"
+    ]
+  },
+  "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9",
+  "requests_per_run": 48,
+  "scope": "full",
+  "timeout_seconds": 60
+}

@@ -1,0 +1,47 @@
+services:
+  db:
+    image: postgres:17.12-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+    environment:
+      POSTGRES_USER: gvap
+      POSTGRES_PASSWORD: ${GVAP_DB_PASSWORD:?set GVAP_DB_PASSWORD for the local database}
+      POSTGRES_DB: gvap
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gvap -d gvap"]
+      interval: 2s
+      timeout: 5s
+      retries: 20
+  cli:
+    build: .
+    environment:
+      GVAP_DATABASE_URL: postgresql+psycopg://gvap:${GVAP_DB_PASSWORD:?set GVAP_DB_PASSWORD for the local database}@db:5432/gvap
+      GVAP_TEST_DATABASE_URL: postgresql+psycopg://gvap:${GVAP_DB_PASSWORD:?set GVAP_DB_PASSWORD for the local database}@db:5432/gvap_test
+    user: "${GVAP_UID:-1000}:${GVAP_GID:-1000}"
+    volumes:
+      - ./.cache/inputs:/app/.cache/inputs
+      - ./reports:/app/reports
+    depends_on:
+      db:
+        condition: service_healthy
+  api:
+    build: .
+    command: ["uvicorn", "gvap.api:create_app", "--factory", "--host", "0.0.0.0", "--no-proxy-headers", "--no-access-log"]
+    environment:
+      GVAP_DATABASE_URL: postgresql+psycopg://gvap:${GVAP_DB_PASSWORD:?set GVAP_DB_PASSWORD for the local database}@db:5432/gvap
+      GVAP_APP_ORIGIN: http://127.0.0.1:3000
+      GVAP_ENABLE_UPLOAD: ${GVAP_ENABLE_UPLOAD:-0}
+      GVAP_UPLOAD_CONTAINER_BRIDGE: "1"
+    user: "${GVAP_UID:-1000}:${GVAP_GID:-1000}"
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - ./.cache/inputs:/app/.cache/inputs
+    depends_on:
+      db:
+        condition: service_healthy
+  web:
+    build: ./web
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: [api]
+volumes:
+  postgres-data:

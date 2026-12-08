@@ -1,0 +1,100 @@
+name: Verify and publish demo
+on:
+  push:
+    branches: [main]
+    paths-ignore: [reports/phase3/release.md]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:17.12-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+        env:
+          POSTGRES_USER: gvap
+          POSTGRES_PASSWORD: offline_ci_only
+          POSTGRES_DB: gvap_test
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U gvap -d gvap_test" --health-interval 3s --health-timeout 5s --health-retries 15
+    env:
+      GVAP_TEST_DATABASE_URL: postgresql+psycopg://gvap:offline_ci_only@127.0.0.1:5432/gvap_test
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/python-tools
+      - run: uv lock --check
+      - run: uv run --locked pytest -q
+
+  browser:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:17.12-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+        env:
+          POSTGRES_USER: gvap
+          POSTGRES_PASSWORD: offline_ci_only
+          POSTGRES_DB: gvap_browser
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U gvap -d gvap_browser" --health-interval 3s --health-timeout 5s --health-retries 15
+    env:
+      GVAP_BROWSER_DATABASE_URL: postgresql+psycopg://gvap:offline_ci_only@127.0.0.1:5432/gvap_browser
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/python-tools
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Verify subset digest
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib
+          root = pathlib.Path("web/public/demo")
+          payload = (root / "subset.json").read_bytes()
+          manifest = json.loads((root / "manifest.json").read_text())
+          assert hashlib.sha256(payload).hexdigest() == manifest["sha256"]
+          assert len(json.loads(payload)["records"]) == manifest["records"]
+          PY
+      - run: npm ci
+        working-directory: web
+      - run: npm run typecheck
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+        env:
+          NEXT_PUBLIC_GVAP_MODE: demo
+          NEXT_PUBLIC_BASE_PATH: /genomic-variant-analysis-platform
+      - run: npx playwright install --with-deps chromium
+        working-directory: web
+      - run: npm run test:e2e
+        working-directory: web
+      - name: Upload Pages build
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: web/out
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [python, browser]
+    runs-on: ubuntu-24.04
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy static demo
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,0 +1,1370 @@
+{
+  "activation_sequence": {
+    "initial_active_release": null,
+    "november": {
+      "content": {
+        "annotation": {
+          "rows": 236644,
+          "sha256": "8ee77d16c81fee5c0a074df08fe946bac6279b4bc5c6702cc2f774a3f9d1f58b"
+        },
+        "evidence_link": {
+          "rows": 33549,
+          "sha256": "b2f60ffba232aef4cfb140babb0904974ceafed70081ef92b9a91e45c51598f5"
+        },
+        "normalized_variant": {
+          "rows": 29874,
+          "sha256": "5689cb1839e16fb43c3c69b39bed508f4c32924ccb2abf77bb88b9e0858db534"
+        },
+        "record_gene": {
+          "rows": 32163,
+          "sha256": "7571ca23d72564ce604b61d76f1c03da667c854fa757c9fcee2dfb96cb7171d0"
+        },
+        "source_identifier": {
+          "rows": 76418,
+          "sha256": "77f24725fdd89f9914af8ad6e8cb6098dc30f6cdf9c313b29e1bbb0335d91574"
+        },
+        "source_record": {
+          "rows": 29874,
+          "sha256": "bd9401c76f9c8ab778f2bc98b852ff084461ffae92035f0647c2dfeb0093f016"
+        }
+      },
+      "pointer": {
+        "changed_at": "2026-12-06T07:54:31.531455-08:00",
+        "previous_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+        "release_id": "d40cf6755f530db1a63feeb404650eaffa37d90d60231689c805bf0f78063380",
+        "singleton": true
+      }
+    },
+    "october": {
+      "content": {
+        "annotation": {
+          "rows": 236702,
+          "sha256": "d6f63dbe2aa05ea955f094037b159da5ec2f215f2fbf38cb4dc0cfd5021ba998"
+        },
+        "evidence_link": {
+          "rows": 33531,
+          "sha256": "01ef2c819062cd320c4f5ff27a49019d5b9b60baa280e23afe93f8f6bed2aa11"
+        },
+        "normalized_variant": {
+          "rows": 29875,
+          "sha256": "3d95dcd10bdf65467f76355d6da7c7d2cea050dc76e4ae7a87222b71bc27994b"
+        },
+        "record_gene": {
+          "rows": 32197,
+          "sha256": "127f70703f9324fb3618eaa01163e4a2316f2635c26f06bca2cd092c0bf97cae"
+        },
+        "source_identifier": {
+          "rows": 76495,
+          "sha256": "eebd7289961acf002934a4ef65a252b64ecead2eab42889f6a68ba45577a0a7c"
+        },
+        "source_record": {
+          "rows": 29875,
+          "sha256": "5b41f65146ef9e5b583de94f7dc4fbb199ca7dfb419eda11d6b5c0991e03a8a5"
+        }
+      },
+      "pointer": {
+        "changed_at": "2026-12-06T07:54:08.611861-08:00",
+        "previous_id": null,
+        "release_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+        "singleton": true
+      }
+    },
+    "reactivation": {
+      "content": {
+        "annotation": {
+          "rows": 236644,
+          "sha256": "8ee77d16c81fee5c0a074df08fe946bac6279b4bc5c6702cc2f774a3f9d1f58b"
+        },
+        "evidence_link": {
+          "rows": 33549,
+          "sha256": "b2f60ffba232aef4cfb140babb0904974ceafed70081ef92b9a91e45c51598f5"
+        },
+        "normalized_variant": {
+          "rows": 29874,
+          "sha256": "5689cb1839e16fb43c3c69b39bed508f4c32924ccb2abf77bb88b9e0858db534"
+        },
+        "record_gene": {
+          "rows": 32163,
+          "sha256": "7571ca23d72564ce604b61d76f1c03da667c854fa757c9fcee2dfb96cb7171d0"
+        },
+        "source_identifier": {
+          "rows": 76418,
+          "sha256": "77f24725fdd89f9914af8ad6e8cb6098dc30f6cdf9c313b29e1bbb0335d91574"
+        },
+        "source_record": {
+          "rows": 29874,
+          "sha256": "bd9401c76f9c8ab778f2bc98b852ff084461ffae92035f0647c2dfeb0093f016"
+        }
+      },
+      "pointer": {
+        "changed_at": "2026-12-06T07:54:46.523900-08:00",
+        "previous_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+        "release_id": "d40cf6755f530db1a63feeb404650eaffa37d90d60231689c805bf0f78063380",
+        "singleton": true
+      }
+    },
+    "repeat": {
+      "content": {
+        "annotation": {
+          "rows": 236644,
+          "sha256": "8ee77d16c81fee5c0a074df08fe946bac6279b4bc5c6702cc2f774a3f9d1f58b"
+        },
+        "evidence_link": {
+          "rows": 33549,
+          "sha256": "b2f60ffba232aef4cfb140babb0904974ceafed70081ef92b9a91e45c51598f5"
+        },
+        "normalized_variant": {
+          "rows": 29874,
+          "sha256": "5689cb1839e16fb43c3c69b39bed508f4c32924ccb2abf77bb88b9e0858db534"
+        },
+        "record_gene": {
+          "rows": 32163,
+          "sha256": "7571ca23d72564ce604b61d76f1c03da667c854fa757c9fcee2dfb96cb7171d0"
+        },
+        "source_identifier": {
+          "rows": 76418,
+          "sha256": "77f24725fdd89f9914af8ad6e8cb6098dc30f6cdf9c313b29e1bbb0335d91574"
+        },
+        "source_record": {
+          "rows": 29874,
+          "sha256": "bd9401c76f9c8ab778f2bc98b852ff084461ffae92035f0647c2dfeb0093f016"
+        }
+      },
+      "pointer": {
+        "changed_at": "2026-12-06T07:54:31.531455-08:00",
+        "previous_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+        "release_id": "d40cf6755f530db1a63feeb404650eaffa37d90d60231689c805bf0f78063380",
+        "singleton": true
+      }
+    },
+    "rollback": {
+      "content": {
+        "annotation": {
+          "rows": 236702,
+          "sha256": "d6f63dbe2aa05ea955f094037b159da5ec2f215f2fbf38cb4dc0cfd5021ba998"
+        },
+        "evidence_link": {
+          "rows": 33531,
+          "sha256": "01ef2c819062cd320c4f5ff27a49019d5b9b60baa280e23afe93f8f6bed2aa11"
+        },
+        "normalized_variant": {
+          "rows": 29875,
+          "sha256": "3d95dcd10bdf65467f76355d6da7c7d2cea050dc76e4ae7a87222b71bc27994b"
+        },
+        "record_gene": {
+          "rows": 32197,
+          "sha256": "127f70703f9324fb3618eaa01163e4a2316f2635c26f06bca2cd092c0bf97cae"
+        },
+        "source_identifier": {
+          "rows": 76495,
+          "sha256": "eebd7289961acf002934a4ef65a252b64ecead2eab42889f6a68ba45577a0a7c"
+        },
+        "source_record": {
+          "rows": 29875,
+          "sha256": "5b41f65146ef9e5b583de94f7dc4fbb199ca7dfb419eda11d6b5c0991e03a8a5"
+        }
+      },
+      "pointer": {
+        "changed_at": "2026-12-06T07:54:44.249975-08:00",
+        "previous_id": "d40cf6755f530db1a63feeb404650eaffa37d90d60231689c805bf0f78063380",
+        "release_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+        "singleton": true
+      }
+    }
+  },
+  "completed_at": "2026-12-06T15:54:47.739685+00:00",
+  "november": {
+    "active": {
+      "changed_at": "2026-12-06T07:54:31.531455-08:00",
+      "previous_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+      "release_id": "d40cf6755f530db1a63feeb404650eaffa37d90d60231689c805bf0f78063380",
+      "singleton": true
+    },
+    "invocation_seconds": 22.049517249688506,
+    "metrics": {
+      "accepted": 29874,
+      "by_chrom": {
+        "1": {
+          "accepted": 9944,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 2,
+            "unsupported_edit_size": 17,
+            "unsupported_edit_type": 37
+          },
+          "selected": 10000
+        },
+        "17": {
+          "accepted": 9964,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 4,
+            "unsupported_edit_size": 8,
+            "unsupported_edit_type": 24
+          },
+          "selected": 10000
+        },
+        "X": {
+          "accepted": 9966,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 2,
+            "unsupported_edit_size": 16,
+            "unsupported_edit_type": 16
+          },
+          "selected": 10000
+        }
+      },
+      "contributing_germline_scv_links": 33549,
+      "database_bytes": 294377139,
+      "distinct_alleles": 29874,
+      "distinct_variation_ids": 29874,
+      "germline_conflict_rows": 702,
+      "rejected": {
+        "ambiguous_or_symbolic_allele": 8,
+        "unsupported_edit_size": 41,
+        "unsupported_edit_type": 77
+      },
+      "scanned": 4616247,
+      "selected": 30000,
+      "stage_rows_per_second": {
+        "database_insert": 3560.77,
+        "database_validation": 292040.83,
+        "normalization": 511654.63,
+        "revalidation_and_copy": 153236.87,
+        "scan_and_prefilter": 1234471.63
+      },
+      "stage_seconds": {
+        "database_insert": 8.38975379196927,
+        "database_validation": 0.10229391697794199,
+        "normalization": 0.058387041091918945,
+        "revalidation_and_copy": 0.19495308306068182,
+        "scan_and_prefilter": 3.739451666828245,
+        "verify_inputs_and_reference": 9.537687624804676
+      }
+    },
+    "provenance": {
+      "assembly": {
+        "accession": "GCF_000001405.40",
+        "name": "GRCh38.p14",
+        "vcf_reference": "GRCh38",
+        "vcf_source": "ClinVar"
+      },
+      "derived_files": {
+        "fai": {
+          "bytes": 26165,
+          "md5": "19cd351cdb117a2198689cc8648769f0",
+          "sha256": "0afdd6ac2a873585725622de2310a55a5f6065b623a093467e7e26c66ba61de7"
+        },
+        "fasta": {
+          "bytes": 3339739109,
+          "md5": "689762f267eafe361b6ee4b21638eb51",
+          "sha256": "df6e4918316e05a9cc1fd29c352841d3678b607d7a436819cd43371b52c814c0"
+        }
+      },
+      "identity": {
+        "assembly": "GCF_000001405.40",
+        "bcftools": {
+          "bcftools": "1.25",
+          "bcftools_htslib": "1.25"
+        },
+        "policy": "clinvar-grch38-primary-snv-indel50-v1",
+        "reference_sha256": {
+          "fasta": "11912a45a545bf01a10b2a7f10eb7a42924436b4d19b476b1899834fb7ba74a3",
+          "report": "04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989"
+        },
+        "scope": "smoke",
+        "selection": {
+          "1": 10000,
+          "17": 10000,
+          "X": 10000
+        },
+        "source_date": "2026-11-01",
+        "source_sha256": "0f0f848b8c23c3d994f572c91d84674aec5d8206269aec6605dc09ca88b4a3b4"
+      },
+      "reference_files": {
+        "fasta": {
+          "bytes": 972898531,
+          "downloaded_at": "2026-12-06T15:53:26.075509+00:00",
+          "filename": "GCF_000001405.40_GRCh38.p14_genomic.fna.gz",
+          "md5": "c30471567037b2b2389d43c908c653e1",
+          "sha256": "11912a45a545bf01a10b2a7f10eb7a42924436b4d19b476b1899834fb7ba74a3",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz"
+        },
+        "report": {
+          "bytes": 79172,
+          "downloaded_at": "2026-12-06T15:41:35.156433+00:00",
+          "filename": "GCF_000001405.40_GRCh38.p14_assembly_report.txt",
+          "md5": "397f7f7c9f6b8c06600a74f7deb2e67f",
+          "sha256": "04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_assembly_report.txt"
+        }
+      },
+      "reference_source_date": "2022-02-03",
+      "source": {
+        "bytes": 201346922,
+        "downloaded_at": "2026-12-06T15:42:26.442010+00:00",
+        "filename": "clinvar_20261101.vcf.gz",
+        "md5": "d10e4ce308dc3f9dc10b94d3027b00f1",
+        "sha256": "0f0f848b8c23c3d994f572c91d84674aec5d8206269aec6605dc09ca88b4a3b4",
+        "source_date": "2026-11-01",
+        "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261101.vcf.gz"
+      },
+      "started_at": "2026-12-06T15:54:19.037224+00:00",
+      "tools": {
+        "SQLAlchemy": "2.0.48",
+        "alembic": "1.18.4",
+        "bcftools": "1.25",
+        "bcftools_htslib": "1.25",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "postgresql": "17.12 (Homebrew)",
+        "psycopg": "3.3.3",
+        "psycopg_implementation": "binary",
+        "psycopg_libpq": 180000,
+        "pysam": "0.23.3",
+        "pysam_htslib": "1.21",
+        "python": "3.12.14"
+      },
+      "vcf_header": [
+        "##fileformat=VCFv4.1",
+        "##fileDate=2026-11-01",
+        "##source=ClinVar",
+        "##reference=GRCh38",
+        "##ID=<Description=\"ClinVar Variation ID\">",
+        "##INFO=<ID=AF_ESP,Number=1,Type=Float,Description=\"allele frequencies from GO-ESP\">",
+        "##INFO=<ID=AF_EXAC,Number=1,Type=Float,Description=\"allele frequencies from ExAC\">",
+        "##INFO=<ID=AF_TGP,Number=1,Type=Float,Description=\"allele frequencies from TGP\">",
+        "##INFO=<ID=ALLELEID,Number=1,Type=Integer,Description=\"the ClinVar Allele ID\">",
+        "##INFO=<ID=CLNDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB\">",
+        "##INFO=<ID=CLNDNINCL,Number=.,Type=String,Description=\"For included Variant : ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB\">",
+        "##INFO=<ID=CLNDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for germline classifications, e.g. OMIM:NNNNNN\">",
+        "##INFO=<ID=CLNDISDBINCL,Number=.,Type=String,Description=\"For included Variant: Tag-value pairs of disease database name and identifier for germline classifications, e.g. OMIM:NNNNNN\">",
+        "##INFO=<ID=CLNHGVS,Number=.,Type=String,Description=\"Top-level (primary assembly, alt, or patch) HGVS expression.\">",
+        "##INFO=<ID=CLNREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of germline classification for the Variation ID\">",
+        "##INFO=<ID=CLNSIG,Number=.,Type=String,Description=\"Aggregate germline classification for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=CLNSIGCONF,Number=.,Type=String,Description=\"Conflicting germline classification for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=CLNSIGINCL,Number=.,Type=String,Description=\"Germline classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=CLNSIGSCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate germline classification in ClinVar; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=CLNVC,Number=1,Type=String,Description=\"Variant type\">",
+        "##INFO=<ID=CLNVCSO,Number=1,Type=String,Description=\"Sequence Ontology id for variant type\">",
+        "##INFO=<ID=CLNVI,Number=.,Type=String,Description=\"the variant's clinical sources reported as tag-value pairs of database and variant identifier\">",
+        "##INFO=<ID=DBVARID,Number=.,Type=String,Description=\"nsv accessions from dbVar for the variant\">",
+        "##INFO=<ID=GENEINFO,Number=1,Type=String,Description=\"Gene(s) for the variant reported as gene symbol:gene id. The gene symbol and id are delimited by a colon (:) and each pair is delimited by a vertical bar (|)\">",
+        "##INFO=<ID=MC,Number=.,Type=String,Description=\"comma separated list of molecular consequence in the form of Sequence Ontology ID|molecular_consequence\">",
+        "##INFO=<ID=ONCDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in ONCDISDB\">",
+        "##INFO=<ID=ONCDNINCL,Number=.,Type=String,Description=\"For included variant: ClinVar's preferred disease name for the concept specified by disease identifiers in ONCDISDBINCL\">",
+        "##INFO=<ID=ONCDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for oncogenicity classifications, e.g. MedGen:NNNNNN\">",
+        "##INFO=<ID=ONCDISDBINCL,Number=.,Type=String,Description=\"For included variant: Tag-value pairs of disease database name and identifier for oncogenicity classifications, e.g. OMIM:NNNNNN\">",
+        "##INFO=<ID=ONC,Number=.,Type=String,Description=\"Aggregate oncogenicity classification for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=ONCINCL,Number=.,Type=String,Description=\"Oncogenicity classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=ONCREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of oncogenicity classification for the Variation ID\">",
+        "##INFO=<ID=ONCSCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate oncogenicity classification in ClinVar; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=ONCCONF,Number=.,Type=String,Description=\"Conflicting oncogenicity classification for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=ORIGIN,Number=.,Type=String,Description=\"Allele origin. One or more of the following values may be added: 0 - unknown; 1 - germline; 2 - somatic; 4 - inherited; 8 - paternal; 16 - maternal; 32 - de-novo; 64 - biparental; 128 - uniparental; 256 - not-tested; 512 - tested-inconclusive; 1073741824 - other\">",
+        "##INFO=<ID=RS,Number=.,Type=String,Description=\"dbSNP ID (i.e. rs number)\">",
+        "##INFO=<ID=SCIDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in SCIDISDB\">",
+        "##INFO=<ID=SCIDNINCL,Number=.,Type=String,Description=\"For included variant: ClinVar's preferred disease name for the concept specified by disease identifiers in SCIDISDBINCL\">",
+        "##INFO=<ID=SCIDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for somatic clinial impact classifications, e.g. MedGen:NNNNNN\">",
+        "##INFO=<ID=SCIDISDBINCL,Number=.,Type=String,Description=\"For included variant: Tag-value pairs of disease database name and identifier for somatic clinical impact classifications, e.g. OMIM:NNNNNN\">",
+        "##INFO=<ID=SCIREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of somatic clinical impact for the Variation ID\">",
+        "##INFO=<ID=SCI,Number=.,Type=String,Description=\"Aggregate somatic clinical impact for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=SCIINCL,Number=.,Type=String,Description=\"Somatic clinical impact classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=SCISCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate somatic clinical impact in ClinVar; multiple values are separated by a vertical bar\">",
+        "#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO"
+      ],
+      "vcf_info_definitions": {
+        "AF_ESP": "##INFO=<ID=AF_ESP,Number=1,Type=Float,Description=\"allele frequencies from GO-ESP\">",
+        "AF_EXAC": "##INFO=<ID=AF_EXAC,Number=1,Type=Float,Description=\"allele frequencies from ExAC\">",
+        "AF_TGP": "##INFO=<ID=AF_TGP,Number=1,Type=Float,Description=\"allele frequencies from TGP\">",
+        "ALLELEID": "##INFO=<ID=ALLELEID,Number=1,Type=Integer,Description=\"the ClinVar Allele ID\">",
+        "CLNDISDB": "##INFO=<ID=CLNDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for germline classifications, e.g. OMIM:NNNNNN\">",
+        "CLNDISDBINCL": "##INFO=<ID=CLNDISDBINCL,Number=.,Type=String,Description=\"For included Variant: Tag-value pairs of disease database name and identifier for germline classifications, e.g. OMIM:NNNNNN\">",
+        "CLNDN": "##INFO=<ID=CLNDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB\">",
+        "CLNDNINCL": "##INFO=<ID=CLNDNINCL,Number=.,Type=String,Description=\"For included Variant : ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB\">",
+        "CLNHGVS": "##INFO=<ID=CLNHGVS,Number=.,Type=String,Description=\"Top-level (primary assembly, alt, or patch) HGVS expression.\">",
+        "CLNREVSTAT": "##INFO=<ID=CLNREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of germline classification for the Variation ID\">",
+        "CLNSIG": "##INFO=<ID=CLNSIG,Number=.,Type=String,Description=\"Aggregate germline classification for this single variant; multiple values are separated by a vertical bar\">",
+        "CLNSIGCONF": "##INFO=<ID=CLNSIGCONF,Number=.,Type=String,Description=\"Conflicting germline classification for this single variant; multiple values are separated by a vertical bar\">",
+        "CLNSIGINCL": "##INFO=<ID=CLNSIGINCL,Number=.,Type=String,Description=\"Germline classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "CLNSIGSCV": "##INFO=<ID=CLNSIGSCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate germline classification in ClinVar; multiple values are separated by a vertical bar\">",
+        "CLNVC": "##INFO=<ID=CLNVC,Number=1,Type=String,Description=\"Variant type\">",
+        "CLNVCSO": "##INFO=<ID=CLNVCSO,Number=1,Type=String,Description=\"Sequence Ontology id for variant type\">",
+        "CLNVI": "##INFO=<ID=CLNVI,Number=.,Type=String,Description=\"the variant's clinical sources reported as tag-value pairs of database and variant identifier\">",
+        "DBVARID": "##INFO=<ID=DBVARID,Number=.,Type=String,Description=\"nsv accessions from dbVar for the variant\">",
+        "GENEINFO": "##INFO=<ID=GENEINFO,Number=1,Type=String,Description=\"Gene(s) for the variant reported as gene symbol:gene id. The gene symbol and id are delimited by a colon (:) and each pair is delimited by a vertical bar (|)\">",
+        "MC": "##INFO=<ID=MC,Number=.,Type=String,Description=\"comma separated list of molecular consequence in the form of Sequence Ontology ID|molecular_consequence\">",
+        "ONC": "##INFO=<ID=ONC,Number=.,Type=String,Description=\"Aggregate oncogenicity classification for this single variant; multiple values are separated by a vertical bar\">",
+        "ONCCONF": "##INFO=<ID=ONCCONF,Number=.,Type=String,Description=\"Conflicting oncogenicity classification for this single variant; multiple values are separated by a vertical bar\">",
+        "ONCDISDB": "##INFO=<ID=ONCDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for oncogenicity classifications, e.g. MedGen:NNNNNN\">",
+        "ONCDISDBINCL": "##INFO=<ID=ONCDISDBINCL,Number=.,Type=String,Description=\"For included variant: Tag-value pairs of disease database name and identifier for oncogenicity classifications, e.g. OMIM:NNNNNN\">",
+        "ONCDN": "##INFO=<ID=ONCDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in ONCDISDB\">",
+        "ONCDNINCL": "##INFO=<ID=ONCDNINCL,Number=.,Type=String,Description=\"For included variant: ClinVar's preferred disease name for the concept specified by disease identifiers in ONCDISDBINCL\">",
+        "ONCINCL": "##INFO=<ID=ONCINCL,Number=.,Type=String,Description=\"Oncogenicity classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "ONCREVSTAT": "##INFO=<ID=ONCREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of oncogenicity classification for the Variation ID\">",
+        "ONCSCV": "##INFO=<ID=ONCSCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate oncogenicity classification in ClinVar; multiple values are separated by a vertical bar\">",
+        "ORIGIN": "##INFO=<ID=ORIGIN,Number=.,Type=String,Description=\"Allele origin. One or more of the following values may be added: 0 - unknown; 1 - germline; 2 - somatic; 4 - inherited; 8 - paternal; 16 - maternal; 32 - de-novo; 64 - biparental; 128 - uniparental; 256 - not-tested; 512 - tested-inconclusive; 1073741824 - other\">",
+        "RS": "##INFO=<ID=RS,Number=.,Type=String,Description=\"dbSNP ID (i.e. rs number)\">",
+        "SCI": "##INFO=<ID=SCI,Number=.,Type=String,Description=\"Aggregate somatic clinical impact for this single variant; multiple values are separated by a vertical bar\">",
+        "SCIDISDB": "##INFO=<ID=SCIDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for somatic clinial impact classifications, e.g. MedGen:NNNNNN\">",
+        "SCIDISDBINCL": "##INFO=<ID=SCIDISDBINCL,Number=.,Type=String,Description=\"For included variant: Tag-value pairs of disease database name and identifier for somatic clinical impact classifications, e.g. OMIM:NNNNNN\">",
+        "SCIDN": "##INFO=<ID=SCIDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in SCIDISDB\">",
+        "SCIDNINCL": "##INFO=<ID=SCIDNINCL,Number=.,Type=String,Description=\"For included variant: ClinVar's preferred disease name for the concept specified by disease identifiers in SCIDISDBINCL\">",
+        "SCIINCL": "##INFO=<ID=SCIINCL,Number=.,Type=String,Description=\"Somatic clinical impact classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "SCIREVSTAT": "##INFO=<ID=SCIREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of somatic clinical impact for the Variation ID\">",
+        "SCISCV": "##INFO=<ID=SCISCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate somatic clinical impact in ClinVar; multiple values are separated by a vertical bar\">"
+      }
+    },
+    "release_id": "d40cf6755f530db1a63feeb404650eaffa37d90d60231689c805bf0f78063380",
+    "reused": false
+  },
+  "november_repeat": {
+    "active": {
+      "changed_at": "2026-12-06T07:54:31.531455-08:00",
+      "previous_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+      "release_id": "d40cf6755f530db1a63feeb404650eaffa37d90d60231689c805bf0f78063380",
+      "singleton": true
+    },
+    "invocation_seconds": 9.050540541764349,
+    "metrics": {
+      "accepted": 29874,
+      "by_chrom": {
+        "1": {
+          "accepted": 9944,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 2,
+            "unsupported_edit_size": 17,
+            "unsupported_edit_type": 37
+          },
+          "selected": 10000
+        },
+        "17": {
+          "accepted": 9964,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 4,
+            "unsupported_edit_size": 8,
+            "unsupported_edit_type": 24
+          },
+          "selected": 10000
+        },
+        "X": {
+          "accepted": 9966,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 2,
+            "unsupported_edit_size": 16,
+            "unsupported_edit_type": 16
+          },
+          "selected": 10000
+        }
+      },
+      "contributing_germline_scv_links": 33549,
+      "database_bytes": 294377139,
+      "distinct_alleles": 29874,
+      "distinct_variation_ids": 29874,
+      "germline_conflict_rows": 702,
+      "rejected": {
+        "ambiguous_or_symbolic_allele": 8,
+        "unsupported_edit_size": 41,
+        "unsupported_edit_type": 77
+      },
+      "scanned": 4616247,
+      "selected": 30000,
+      "stage_rows_per_second": {
+        "database_insert": 3560.77,
+        "database_validation": 292040.83,
+        "normalization": 511654.63,
+        "revalidation_and_copy": 153236.87,
+        "scan_and_prefilter": 1234471.63
+      },
+      "stage_seconds": {
+        "database_insert": 8.38975379196927,
+        "database_validation": 0.10229391697794199,
+        "normalization": 0.058387041091918945,
+        "revalidation_and_copy": 0.19495308306068182,
+        "scan_and_prefilter": 3.739451666828245,
+        "verify_inputs_and_reference": 9.537687624804676
+      }
+    },
+    "observed_counts": {
+      "accepted": 29874,
+      "contributing_germline_scv_links": 33549,
+      "database_bytes": 279910067,
+      "distinct_alleles": 29874,
+      "distinct_variation_ids": 29874,
+      "germline_conflict_rows": 702
+    },
+    "release_id": "d40cf6755f530db1a63feeb404650eaffa37d90d60231689c805bf0f78063380",
+    "reused": true
+  },
+  "october": {
+    "active": {
+      "changed_at": "2026-12-06T07:54:08.611861-08:00",
+      "previous_id": null,
+      "release_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+      "singleton": true
+    },
+    "invocation_seconds": 39.573802208993584,
+    "metrics": {
+      "accepted": 29875,
+      "by_chrom": {
+        "1": {
+          "accepted": 9944,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 2,
+            "unsupported_edit_size": 17,
+            "unsupported_edit_type": 37
+          },
+          "selected": 10000
+        },
+        "17": {
+          "accepted": 9965,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 4,
+            "unsupported_edit_size": 8,
+            "unsupported_edit_type": 23
+          },
+          "selected": 10000
+        },
+        "X": {
+          "accepted": 9966,
+          "rejected": {
+            "ambiguous_or_symbolic_allele": 2,
+            "unsupported_edit_size": 16,
+            "unsupported_edit_type": 16
+          },
+          "selected": 10000
+        }
+      },
+      "contributing_germline_scv_links": 33531,
+      "database_bytes": 140244659,
+      "distinct_alleles": 29875,
+      "distinct_variation_ids": 29875,
+      "germline_conflict_rows": 702,
+      "rejected": {
+        "ambiguous_or_symbolic_allele": 8,
+        "unsupported_edit_size": 41,
+        "unsupported_edit_type": 76
+      },
+      "scanned": 4588517,
+      "selected": 30000,
+      "stage_rows_per_second": {
+        "database_insert": 8103.66,
+        "database_validation": 856210.39,
+        "normalization": 551412.92,
+        "revalidation_and_copy": 152587.05,
+        "scan_and_prefilter": 1230171.9
+      },
+      "stage_seconds": {
+        "database_insert": 3.686607333831489,
+        "database_validation": 0.0348921250551939,
+        "normalization": 0.05417899880558252,
+        "revalidation_and_copy": 0.19578987499698997,
+        "scan_and_prefilter": 3.7299803337082267,
+        "verify_inputs_and_reference": 31.8411305421032
+      }
+    },
+    "provenance": {
+      "assembly": {
+        "accession": "GCF_000001405.40",
+        "name": "GRCh38.p14",
+        "vcf_reference": "GRCh38",
+        "vcf_source": "ClinVar"
+      },
+      "derived_files": {
+        "fai": {
+          "bytes": 26165,
+          "md5": "19cd351cdb117a2198689cc8648769f0",
+          "sha256": "0afdd6ac2a873585725622de2310a55a5f6065b623a093467e7e26c66ba61de7"
+        },
+        "fasta": {
+          "bytes": 3339739109,
+          "md5": "689762f267eafe361b6ee4b21638eb51",
+          "sha256": "df6e4918316e05a9cc1fd29c352841d3678b607d7a436819cd43371b52c814c0"
+        }
+      },
+      "identity": {
+        "assembly": "GCF_000001405.40",
+        "bcftools": {
+          "bcftools": "1.25",
+          "bcftools_htslib": "1.25"
+        },
+        "policy": "clinvar-grch38-primary-snv-indel50-v1",
+        "reference_sha256": {
+          "fasta": "11912a45a545bf01a10b2a7f10eb7a42924436b4d19b476b1899834fb7ba74a3",
+          "report": "04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989"
+        },
+        "scope": "smoke",
+        "selection": {
+          "1": 10000,
+          "17": 10000,
+          "X": 10000
+        },
+        "source_date": "2026-10-04",
+        "source_sha256": "4bff32d11c1757330d39b27605a6b2cbf0a81aa1213221f93988357064413581"
+      },
+      "reference_files": {
+        "fasta": {
+          "bytes": 972898531,
+          "downloaded_at": "2026-12-06T15:53:26.075509+00:00",
+          "filename": "GCF_000001405.40_GRCh38.p14_genomic.fna.gz",
+          "md5": "c30471567037b2b2389d43c908c653e1",
+          "sha256": "11912a45a545bf01a10b2a7f10eb7a42924436b4d19b476b1899834fb7ba74a3",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz"
+        },
+        "report": {
+          "bytes": 79172,
+          "downloaded_at": "2026-12-06T15:41:35.156433+00:00",
+          "filename": "GCF_000001405.40_GRCh38.p14_assembly_report.txt",
+          "md5": "397f7f7c9f6b8c06600a74f7deb2e67f",
+          "sha256": "04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989",
+          "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_assembly_report.txt"
+        }
+      },
+      "reference_source_date": "2022-02-03",
+      "source": {
+        "bytes": 200145964,
+        "downloaded_at": "2026-12-06T15:42:40.854170+00:00",
+        "filename": "clinvar_20261004.vcf.gz",
+        "md5": "c665dba2aa11f745fc38a6973af8025e",
+        "sha256": "4bff32d11c1757330d39b27605a6b2cbf0a81aa1213221f93988357064413581",
+        "source_date": "2026-10-04",
+        "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261004.vcf.gz"
+      },
+      "started_at": "2026-12-06T15:54:00.893001+00:00",
+      "tools": {
+        "SQLAlchemy": "2.0.48",
+        "alembic": "1.18.4",
+        "bcftools": "1.25",
+        "bcftools_htslib": "1.25",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "postgresql": "17.12 (Homebrew)",
+        "psycopg": "3.3.3",
+        "psycopg_implementation": "binary",
+        "psycopg_libpq": 180000,
+        "pysam": "0.23.3",
+        "pysam_htslib": "1.21",
+        "python": "3.12.14"
+      },
+      "vcf_header": [
+        "##fileformat=VCFv4.1",
+        "##fileDate=2026-10-04",
+        "##source=ClinVar",
+        "##reference=GRCh38",
+        "##ID=<Description=\"ClinVar Variation ID\">",
+        "##INFO=<ID=AF_ESP,Number=1,Type=Float,Description=\"allele frequencies from GO-ESP\">",
+        "##INFO=<ID=AF_EXAC,Number=1,Type=Float,Description=\"allele frequencies from ExAC\">",
+        "##INFO=<ID=AF_TGP,Number=1,Type=Float,Description=\"allele frequencies from TGP\">",
+        "##INFO=<ID=ALLELEID,Number=1,Type=Integer,Description=\"the ClinVar Allele ID\">",
+        "##INFO=<ID=CLNDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB\">",
+        "##INFO=<ID=CLNDNINCL,Number=.,Type=String,Description=\"For included Variant : ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB\">",
+        "##INFO=<ID=CLNDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for germline classifications, e.g. OMIM:NNNNNN\">",
+        "##INFO=<ID=CLNDISDBINCL,Number=.,Type=String,Description=\"For included Variant: Tag-value pairs of disease database name and identifier for germline classifications, e.g. OMIM:NNNNNN\">",
+        "##INFO=<ID=CLNHGVS,Number=.,Type=String,Description=\"Top-level (primary assembly, alt, or patch) HGVS expression.\">",
+        "##INFO=<ID=CLNREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of germline classification for the Variation ID\">",
+        "##INFO=<ID=CLNSIG,Number=.,Type=String,Description=\"Aggregate germline classification for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=CLNSIGCONF,Number=.,Type=String,Description=\"Conflicting germline classification for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=CLNSIGINCL,Number=.,Type=String,Description=\"Germline classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=CLNSIGSCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate germline classification in ClinVar; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=CLNVC,Number=1,Type=String,Description=\"Variant type\">",
+        "##INFO=<ID=CLNVCSO,Number=1,Type=String,Description=\"Sequence Ontology id for variant type\">",
+        "##INFO=<ID=CLNVI,Number=.,Type=String,Description=\"the variant's clinical sources reported as tag-value pairs of database and variant identifier\">",
+        "##INFO=<ID=DBVARID,Number=.,Type=String,Description=\"nsv accessions from dbVar for the variant\">",
+        "##INFO=<ID=GENEINFO,Number=1,Type=String,Description=\"Gene(s) for the variant reported as gene symbol:gene id. The gene symbol and id are delimited by a colon (:) and each pair is delimited by a vertical bar (|)\">",
+        "##INFO=<ID=MC,Number=.,Type=String,Description=\"comma separated list of molecular consequence in the form of Sequence Ontology ID|molecular_consequence\">",
+        "##INFO=<ID=ONCDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in ONCDISDB\">",
+        "##INFO=<ID=ONCDNINCL,Number=.,Type=String,Description=\"For included variant: ClinVar's preferred disease name for the concept specified by disease identifiers in ONCDISDBINCL\">",
+        "##INFO=<ID=ONCDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for oncogenicity classifications, e.g. MedGen:NNNNNN\">",
+        "##INFO=<ID=ONCDISDBINCL,Number=.,Type=String,Description=\"For included variant: Tag-value pairs of disease database name and identifier for oncogenicity classifications, e.g. OMIM:NNNNNN\">",
+        "##INFO=<ID=ONC,Number=.,Type=String,Description=\"Aggregate oncogenicity classification for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=ONCINCL,Number=.,Type=String,Description=\"Oncogenicity classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=ONCREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of oncogenicity classification for the Variation ID\">",
+        "##INFO=<ID=ONCSCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate oncogenicity classification in ClinVar; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=ONCCONF,Number=.,Type=String,Description=\"Conflicting oncogenicity classification for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=ORIGIN,Number=.,Type=String,Description=\"Allele origin. One or more of the following values may be added: 0 - unknown; 1 - germline; 2 - somatic; 4 - inherited; 8 - paternal; 16 - maternal; 32 - de-novo; 64 - biparental; 128 - uniparental; 256 - not-tested; 512 - tested-inconclusive; 1073741824 - other\">",
+        "##INFO=<ID=RS,Number=.,Type=String,Description=\"dbSNP ID (i.e. rs number)\">",
+        "##INFO=<ID=SCIDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in SCIDISDB\">",
+        "##INFO=<ID=SCIDNINCL,Number=.,Type=String,Description=\"For included variant: ClinVar's preferred disease name for the concept specified by disease identifiers in SCIDISDBINCL\">",
+        "##INFO=<ID=SCIDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for somatic clinial impact classifications, e.g. MedGen:NNNNNN\">",
+        "##INFO=<ID=SCIDISDBINCL,Number=.,Type=String,Description=\"For included variant: Tag-value pairs of disease database name and identifier for somatic clinical impact classifications, e.g. OMIM:NNNNNN\">",
+        "##INFO=<ID=SCIREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of somatic clinical impact for the Variation ID\">",
+        "##INFO=<ID=SCI,Number=.,Type=String,Description=\"Aggregate somatic clinical impact for this single variant; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=SCIINCL,Number=.,Type=String,Description=\"Somatic clinical impact classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "##INFO=<ID=SCISCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate somatic clinical impact in ClinVar; multiple values are separated by a vertical bar\">",
+        "#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO"
+      ],
+      "vcf_info_definitions": {
+        "AF_ESP": "##INFO=<ID=AF_ESP,Number=1,Type=Float,Description=\"allele frequencies from GO-ESP\">",
+        "AF_EXAC": "##INFO=<ID=AF_EXAC,Number=1,Type=Float,Description=\"allele frequencies from ExAC\">",
+        "AF_TGP": "##INFO=<ID=AF_TGP,Number=1,Type=Float,Description=\"allele frequencies from TGP\">",
+        "ALLELEID": "##INFO=<ID=ALLELEID,Number=1,Type=Integer,Description=\"the ClinVar Allele ID\">",
+        "CLNDISDB": "##INFO=<ID=CLNDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for germline classifications, e.g. OMIM:NNNNNN\">",
+        "CLNDISDBINCL": "##INFO=<ID=CLNDISDBINCL,Number=.,Type=String,Description=\"For included Variant: Tag-value pairs of disease database name and identifier for germline classifications, e.g. OMIM:NNNNNN\">",
+        "CLNDN": "##INFO=<ID=CLNDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB\">",
+        "CLNDNINCL": "##INFO=<ID=CLNDNINCL,Number=.,Type=String,Description=\"For included Variant : ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB\">",
+        "CLNHGVS": "##INFO=<ID=CLNHGVS,Number=.,Type=String,Description=\"Top-level (primary assembly, alt, or patch) HGVS expression.\">",
+        "CLNREVSTAT": "##INFO=<ID=CLNREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of germline classification for the Variation ID\">",
+        "CLNSIG": "##INFO=<ID=CLNSIG,Number=.,Type=String,Description=\"Aggregate germline classification for this single variant; multiple values are separated by a vertical bar\">",
+        "CLNSIGCONF": "##INFO=<ID=CLNSIGCONF,Number=.,Type=String,Description=\"Conflicting germline classification for this single variant; multiple values are separated by a vertical bar\">",
+        "CLNSIGINCL": "##INFO=<ID=CLNSIGINCL,Number=.,Type=String,Description=\"Germline classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "CLNSIGSCV": "##INFO=<ID=CLNSIGSCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate germline classification in ClinVar; multiple values are separated by a vertical bar\">",
+        "CLNVC": "##INFO=<ID=CLNVC,Number=1,Type=String,Description=\"Variant type\">",
+        "CLNVCSO": "##INFO=<ID=CLNVCSO,Number=1,Type=String,Description=\"Sequence Ontology id for variant type\">",
+        "CLNVI": "##INFO=<ID=CLNVI,Number=.,Type=String,Description=\"the variant's clinical sources reported as tag-value pairs of database and variant identifier\">",
+        "DBVARID": "##INFO=<ID=DBVARID,Number=.,Type=String,Description=\"nsv accessions from dbVar for the variant\">",
+        "GENEINFO": "##INFO=<ID=GENEINFO,Number=1,Type=String,Description=\"Gene(s) for the variant reported as gene symbol:gene id. The gene symbol and id are delimited by a colon (:) and each pair is delimited by a vertical bar (|)\">",
+        "MC": "##INFO=<ID=MC,Number=.,Type=String,Description=\"comma separated list of molecular consequence in the form of Sequence Ontology ID|molecular_consequence\">",
+        "ONC": "##INFO=<ID=ONC,Number=.,Type=String,Description=\"Aggregate oncogenicity classification for this single variant; multiple values are separated by a vertical bar\">",
+        "ONCCONF": "##INFO=<ID=ONCCONF,Number=.,Type=String,Description=\"Conflicting oncogenicity classification for this single variant; multiple values are separated by a vertical bar\">",
+        "ONCDISDB": "##INFO=<ID=ONCDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for oncogenicity classifications, e.g. MedGen:NNNNNN\">",
+        "ONCDISDBINCL": "##INFO=<ID=ONCDISDBINCL,Number=.,Type=String,Description=\"For included variant: Tag-value pairs of disease database name and identifier for oncogenicity classifications, e.g. OMIM:NNNNNN\">",
+        "ONCDN": "##INFO=<ID=ONCDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in ONCDISDB\">",
+        "ONCDNINCL": "##INFO=<ID=ONCDNINCL,Number=.,Type=String,Description=\"For included variant: ClinVar's preferred disease name for the concept specified by disease identifiers in ONCDISDBINCL\">",
+        "ONCINCL": "##INFO=<ID=ONCINCL,Number=.,Type=String,Description=\"Oncogenicity classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "ONCREVSTAT": "##INFO=<ID=ONCREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of oncogenicity classification for the Variation ID\">",
+        "ONCSCV": "##INFO=<ID=ONCSCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate oncogenicity classification in ClinVar; multiple values are separated by a vertical bar\">",
+        "ORIGIN": "##INFO=<ID=ORIGIN,Number=.,Type=String,Description=\"Allele origin. One or more of the following values may be added: 0 - unknown; 1 - germline; 2 - somatic; 4 - inherited; 8 - paternal; 16 - maternal; 32 - de-novo; 64 - biparental; 128 - uniparental; 256 - not-tested; 512 - tested-inconclusive; 1073741824 - other\">",
+        "RS": "##INFO=<ID=RS,Number=.,Type=String,Description=\"dbSNP ID (i.e. rs number)\">",
+        "SCI": "##INFO=<ID=SCI,Number=.,Type=String,Description=\"Aggregate somatic clinical impact for this single variant; multiple values are separated by a vertical bar\">",
+        "SCIDISDB": "##INFO=<ID=SCIDISDB,Number=.,Type=String,Description=\"Tag-value pairs of disease database name and identifier submitted for somatic clinial impact classifications, e.g. MedGen:NNNNNN\">",
+        "SCIDISDBINCL": "##INFO=<ID=SCIDISDBINCL,Number=.,Type=String,Description=\"For included variant: Tag-value pairs of disease database name and identifier for somatic clinical impact classifications, e.g. OMIM:NNNNNN\">",
+        "SCIDN": "##INFO=<ID=SCIDN,Number=.,Type=String,Description=\"ClinVar's preferred disease name for the concept specified by disease identifiers in SCIDISDB\">",
+        "SCIDNINCL": "##INFO=<ID=SCIDNINCL,Number=.,Type=String,Description=\"For included variant: ClinVar's preferred disease name for the concept specified by disease identifiers in SCIDISDBINCL\">",
+        "SCIINCL": "##INFO=<ID=SCIINCL,Number=.,Type=String,Description=\"Somatic clinical impact classification for a haplotype or genotype that includes this variant. Reported as pairs of VariationID:classification; multiple values are separated by a vertical bar\">",
+        "SCIREVSTAT": "##INFO=<ID=SCIREVSTAT,Number=.,Type=String,Description=\"ClinVar review status of somatic clinical impact for the Variation ID\">",
+        "SCISCV": "##INFO=<ID=SCISCV,Number=.,Type=String,Description=\"SCV accession numbers for the submissions that contribute to the aggregate somatic clinical impact in ClinVar; multiple values are separated by a vertical bar\">"
+      }
+    },
+    "release_id": "fb37119fa2eb6a92e1ff3efb68ce03456f14c7274d9ee0283cfcb7eb5d71d01c",
+    "reused": false
+  },
+  "schema_version": 1,
+  "selection": {
+    "chromosome_mapping": "assembly-report aliases",
+    "quotas": {
+      "1": 10000,
+      "17": 10000,
+      "X": 10000
+    },
+    "rule": "first source records per chromosome before allele filtering"
+  },
+  "snapshot_comparison": {
+    "added": 109,
+    "changed": 144,
+    "removed": 110,
+    "unchanged": 29621
+  },
+  "source_audits": {
+    "november": {
+      "conflict_present": true,
+      "germline_scv_present": true,
+      "records": [
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV005419006"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "3544463",
+            "CLNDISDB": "MONDO:MONDO:0019200,MeSH:D012174,MedGen:C0035334,OMIM:268000,OMIM:PS268000,Orphanet:791",
+            "CLNDN": "Retinitis_pigmentosa",
+            "CLNHGVS": "NC_000001.11:g.66927del",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV005419006",
+            "GENEINFO": "OR4F5:79501"
+          },
+          "normalized": [
+            66926,
+            "AG",
+            "A"
+          ],
+          "ordinal": 1,
+          "original": [
+            66926,
+            "AG",
+            "A"
+          ],
+          "original_chrom": "1",
+          "variation_id": "3385321",
+          "versioned_contig": "NC_000001.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV003526545"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "2193183",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000001.11:g.69134A>G",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Likely_benign",
+            "CLNSIGSCV": "SCV003526545",
+            "GENEINFO": "OR4F5:79501",
+            "RS": "781394307"
+          },
+          "normalized": [
+            69134,
+            "A",
+            "G"
+          ],
+          "ordinal": 2,
+          "original": [
+            69134,
+            "A",
+            "G"
+          ],
+          "original_chrom": "1",
+          "variation_id": "2205837",
+          "versioned_contig": "NC_000001.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV007161121"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "4679177",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000001.11:g.69241C>T",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV007161121",
+            "GENEINFO": "OR4F5:79501"
+          },
+          "normalized": [
+            69241,
+            "C",
+            "T"
+          ],
+          "ordinal": 3,
+          "original": [
+            69241,
+            "C",
+            "T"
+          ],
+          "original_chrom": "1",
+          "variation_id": "4562067",
+          "versioned_contig": "NC_000001.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV001541340"
+            ],
+            [
+              "CLNSIGSCV",
+              "SCV003595924"
+            ],
+            [
+              "CLNSIGSCV",
+              "SCV007682944"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "1023510",
+            "CLNDISDB": "MedGen:CN169374|MedGen:C3661900",
+            "CLNDN": "not_specified|not_provided",
+            "CLNHGVS": "NC_000001.11:g.930200G>A",
+            "CLNREVSTAT": "criteria_provided,_conflicting_classifications",
+            "CLNSIG": "Conflicting_classifications_of_pathogenicity",
+            "CLNSIGCONF": "Uncertain_significance_(1)|Likely_benign_(2)",
+            "CLNSIGSCV": "SCV001541340|SCV003595924|SCV007682944",
+            "GENEINFO": "SAMD11:148398",
+            "RS": "368250686"
+          },
+          "normalized": [
+            930200,
+            "G",
+            "A"
+          ],
+          "ordinal": 69,
+          "original": [
+            930200,
+            "G",
+            "A"
+          ],
+          "original_chrom": "1",
+          "variation_id": "1043045",
+          "versioned_contig": "NC_000001.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV006155184"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "4056113",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000017.11:g.137628C>A",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV006155184",
+            "GENEINFO": "SCGB1C2:653486"
+          },
+          "normalized": [
+            137628,
+            "C",
+            "A"
+          ],
+          "ordinal": 3542716,
+          "original": [
+            137628,
+            "C",
+            "A"
+          ],
+          "original_chrom": "17",
+          "variation_id": "3950761",
+          "versioned_contig": "NC_000017.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV005157519"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "3479997",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000017.11:g.137642T>C",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV005157519",
+            "GENEINFO": "SCGB1C2:653486"
+          },
+          "normalized": [
+            137642,
+            "T",
+            "C"
+          ],
+          "ordinal": 3542717,
+          "original": [
+            137642,
+            "T",
+            "C"
+          ],
+          "original_chrom": "17",
+          "variation_id": "3316461",
+          "versioned_contig": "NC_000017.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV005933151"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "3910318",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000017.11:g.138208G>T",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV005933151",
+            "GENEINFO": "SCGB1C2:653486"
+          },
+          "normalized": [
+            138208,
+            "G",
+            "T"
+          ],
+          "ordinal": 3542718,
+          "original": [
+            138208,
+            "G",
+            "T"
+          ],
+          "original_chrom": "17",
+          "variation_id": "3793067",
+          "versioned_contig": "NC_000017.11"
+        },
+        {
+          "contributing_submission_accessions": [],
+          "fields": {
+            "ALLELEID": "4588422",
+            "CLNHGVS": "NC_000023.11:g.284151T>A",
+            "GENEINFO": "PLCXD1:55344"
+          },
+          "normalized": [
+            284151,
+            "T",
+            "A"
+          ],
+          "ordinal": 4412551,
+          "original": [
+            284151,
+            "T",
+            "A"
+          ],
+          "original_chrom": "X",
+          "variation_id": "4484081",
+          "versioned_contig": "NC_000023.11"
+        },
+        {
+          "contributing_submission_accessions": [],
+          "fields": {
+            "ALLELEID": "4588426",
+            "CLNHGVS": "NC_000023.11:g.284165A>G",
+            "GENEINFO": "PLCXD1:55344"
+          },
+          "normalized": [
+            284165,
+            "A",
+            "G"
+          ],
+          "ordinal": 4412552,
+          "original": [
+            284165,
+            "A",
+            "G"
+          ],
+          "original_chrom": "X",
+          "variation_id": "4484085",
+          "versioned_contig": "NC_000023.11"
+        },
+        {
+          "contributing_submission_accessions": [],
+          "fields": {
+            "ALLELEID": "4588427",
+            "CLNHGVS": "NC_000023.11:g.284166G>T",
+            "GENEINFO": "PLCXD1:55344"
+          },
+          "normalized": [
+            284166,
+            "G",
+            "T"
+          ],
+          "ordinal": 4412553,
+          "original": [
+            284166,
+            "G",
+            "T"
+          ],
+          "original_chrom": "X",
+          "variation_id": "4484086",
+          "versioned_contig": "NC_000023.11"
+        }
+      ],
+      "selection": "First three accepted per chromosome, earliest conflict, germline SCV and positional shift"
+    },
+    "october": {
+      "conflict_present": true,
+      "germline_scv_present": true,
+      "records": [
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV005419006"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "3544463",
+            "CLNDISDB": "MONDO:MONDO:0019200,MeSH:D012174,MedGen:C0035334,OMIM:268000,OMIM:PS268000,Orphanet:791",
+            "CLNDN": "Retinitis_pigmentosa",
+            "CLNHGVS": "NC_000001.11:g.66927del",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV005419006",
+            "GENEINFO": "OR4F5:79501"
+          },
+          "normalized": [
+            66926,
+            "AG",
+            "A"
+          ],
+          "ordinal": 1,
+          "original": [
+            66926,
+            "AG",
+            "A"
+          ],
+          "original_chrom": "1",
+          "variation_id": "3385321",
+          "versioned_contig": "NC_000001.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV003526545"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "2193183",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000001.11:g.69134A>G",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Likely_benign",
+            "CLNSIGSCV": "SCV003526545",
+            "GENEINFO": "OR4F5:79501",
+            "RS": "781394307"
+          },
+          "normalized": [
+            69134,
+            "A",
+            "G"
+          ],
+          "ordinal": 2,
+          "original": [
+            69134,
+            "A",
+            "G"
+          ],
+          "original_chrom": "1",
+          "variation_id": "2205837",
+          "versioned_contig": "NC_000001.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV007161121"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "4679177",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000001.11:g.69241C>T",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV007161121",
+            "GENEINFO": "OR4F5:79501"
+          },
+          "normalized": [
+            69241,
+            "C",
+            "T"
+          ],
+          "ordinal": 3,
+          "original": [
+            69241,
+            "C",
+            "T"
+          ],
+          "original_chrom": "1",
+          "variation_id": "4562067",
+          "versioned_contig": "NC_000001.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV001541340"
+            ],
+            [
+              "CLNSIGSCV",
+              "SCV003595924"
+            ],
+            [
+              "CLNSIGSCV",
+              "SCV007682944"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "1023510",
+            "CLNDISDB": "MedGen:CN169374|MedGen:C3661900",
+            "CLNDN": "not_specified|not_provided",
+            "CLNHGVS": "NC_000001.11:g.930200G>A",
+            "CLNREVSTAT": "criteria_provided,_conflicting_classifications",
+            "CLNSIG": "Conflicting_classifications_of_pathogenicity",
+            "CLNSIGCONF": "Uncertain_significance_(1)|Likely_benign_(2)",
+            "CLNSIGSCV": "SCV001541340|SCV003595924|SCV007682944",
+            "GENEINFO": "SAMD11:148398",
+            "RS": "368250686"
+          },
+          "normalized": [
+            930200,
+            "G",
+            "A"
+          ],
+          "ordinal": 69,
+          "original": [
+            930200,
+            "G",
+            "A"
+          ],
+          "original_chrom": "1",
+          "variation_id": "1043045",
+          "versioned_contig": "NC_000001.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV006155184"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "4056113",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000017.11:g.137628C>A",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV006155184",
+            "GENEINFO": "SCGB1C2:653486"
+          },
+          "normalized": [
+            137628,
+            "C",
+            "A"
+          ],
+          "ordinal": 3520666,
+          "original": [
+            137628,
+            "C",
+            "A"
+          ],
+          "original_chrom": "17",
+          "variation_id": "3950761",
+          "versioned_contig": "NC_000017.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV005157519"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "3479997",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000017.11:g.137642T>C",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV005157519",
+            "GENEINFO": "SCGB1C2:653486"
+          },
+          "normalized": [
+            137642,
+            "T",
+            "C"
+          ],
+          "ordinal": 3520667,
+          "original": [
+            137642,
+            "T",
+            "C"
+          ],
+          "original_chrom": "17",
+          "variation_id": "3316461",
+          "versioned_contig": "NC_000017.11"
+        },
+        {
+          "contributing_submission_accessions": [
+            [
+              "CLNSIGSCV",
+              "SCV005933151"
+            ]
+          ],
+          "fields": {
+            "ALLELEID": "3910318",
+            "CLNDISDB": "MedGen:CN169374",
+            "CLNDN": "not_specified",
+            "CLNHGVS": "NC_000017.11:g.138208G>T",
+            "CLNREVSTAT": "criteria_provided,_single_submitter",
+            "CLNSIG": "Uncertain_significance",
+            "CLNSIGSCV": "SCV005933151",
+            "GENEINFO": "SCGB1C2:653486"
+          },
+          "normalized": [
+            138208,
+            "G",
+            "T"
+          ],
+          "ordinal": 3520668,
+          "original": [
+            138208,
+            "G",
+            "T"
+          ],
+          "original_chrom": "17",
+          "variation_id": "3793067",
+          "versioned_contig": "NC_000017.11"
+        },
+        {
+          "contributing_submission_accessions": [],
+          "fields": {
+            "ALLELEID": "4588422",
+            "CLNHGVS": "NC_000023.11:g.284151T>A",
+            "GENEINFO": "PLCXD1:55344"
+          },
+          "normalized": [
+            284151,
+            "T",
+            "A"
+          ],
+          "ordinal": 4386058,
+          "original": [
+            284151,
+            "T",
+            "A"
+          ],
+          "original_chrom": "X",
+          "variation_id": "4484081",
+          "versioned_contig": "NC_000023.11"
+        },
+        {
+          "contributing_submission_accessions": [],
+          "fields": {
+            "ALLELEID": "4588426",
+            "CLNHGVS": "NC_000023.11:g.284165A>G",
+            "GENEINFO": "PLCXD1:55344"
+          },
+          "normalized": [
+            284165,
+            "A",
+            "G"
+          ],
+          "ordinal": 4386059,
+          "original": [
+            284165,
+            "A",
+            "G"
+          ],
+          "original_chrom": "X",
+          "variation_id": "4484085",
+          "versioned_contig": "NC_000023.11"
+        },
+        {
+          "contributing_submission_accessions": [],
+          "fields": {
+            "ALLELEID": "4588427",
+            "CLNHGVS": "NC_000023.11:g.284166G>T",
+            "GENEINFO": "PLCXD1:55344"
+          },
+          "normalized": [
+            284166,
+            "G",
+            "T"
+          ],
+          "ordinal": 4386060,
+          "original": [
+            284166,
+            "G",
+            "T"
+          ],
+          "original_chrom": "X",
+          "variation_id": "4484086",
+          "versioned_contig": "NC_000023.11"
+        }
+      ],
+      "selection": "First three accepted per chromosome, earliest conflict, germline SCV and positional shift"
+    }
+  }
+}

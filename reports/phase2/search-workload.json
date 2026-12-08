@@ -1,0 +1,464 @@
+{
+  "cases_per_class": 4,
+  "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9",
+  "requests": [
+    {
+      "class": "gene_common",
+      "query": {
+        "kind": "gene",
+        "limit": 25,
+        "value": "TTN-AS1"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "gene_common",
+      "query": {
+        "kind": "gene",
+        "limit": 25,
+        "value": "DICER1"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "gene_common",
+      "query": {
+        "kind": "gene",
+        "limit": 25,
+        "value": "PKD1"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "gene_common",
+      "query": {
+        "kind": "gene",
+        "limit": 25,
+        "value": "USH2A"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "gene_rare",
+      "query": {
+        "kind": "gene",
+        "limit": 25,
+        "value": "ARHGAP11B-DT"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "gene_rare",
+      "query": {
+        "kind": "gene",
+        "limit": 25,
+        "value": "ANKRD40CL"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "gene_rare",
+      "query": {
+        "kind": "gene",
+        "limit": 25,
+        "value": "ASAH1-AS1"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "gene_rare",
+      "query": {
+        "kind": "gene",
+        "limit": 25,
+        "value": "AFDN-DT"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "variation_id_hit",
+      "query": {
+        "kind": "variation_id",
+        "limit": 25,
+        "value": "3338827"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "variation_id_hit",
+      "query": {
+        "kind": "variation_id",
+        "limit": 25,
+        "value": "560659"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "variation_id_hit",
+      "query": {
+        "kind": "variation_id",
+        "limit": 25,
+        "value": "3540447"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "variation_id_hit",
+      "query": {
+        "kind": "variation_id",
+        "limit": 25,
+        "value": "350996"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "allele_id_hit",
+      "query": {
+        "kind": "allele_id",
+        "limit": 25,
+        "value": "377767"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "allele_id_hit",
+      "query": {
+        "kind": "allele_id",
+        "limit": 25,
+        "value": "3845064"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "allele_id_hit",
+      "query": {
+        "kind": "allele_id",
+        "limit": 25,
+        "value": "1937693"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "allele_id_hit",
+      "query": {
+        "kind": "allele_id",
+        "limit": 25,
+        "value": "1908084"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "rs_hit",
+      "query": {
+        "kind": "rs",
+        "limit": 25,
+        "value": "rs1304295296"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "rs_hit",
+      "query": {
+        "kind": "rs",
+        "limit": 25,
+        "value": "rs1212726848"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "rs_hit",
+      "query": {
+        "kind": "rs",
+        "limit": 25,
+        "value": "rs11607663"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "rs_hit",
+      "query": {
+        "kind": "rs",
+        "limit": 25,
+        "value": "rs72694906"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "variation_id",
+        "limit": 25,
+        "value": "4964320186303521359803836105122"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "variation_id",
+        "limit": 25,
+        "value": "8013819182253826183193528710832"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "variation_id",
+        "limit": 25,
+        "value": "1750112663425525122012724326830"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "variation_id",
+        "limit": 25,
+        "value": "5818492863205223066032308647625"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "allele_id",
+        "limit": 25,
+        "value": "7366299119889561969444712122495"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "allele_id",
+        "limit": 25,
+        "value": "7618243836353250609021035762002"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "allele_id",
+        "limit": 25,
+        "value": "3846829199279583199524874408266"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "allele_id",
+        "limit": 25,
+        "value": "1731049376566576809140255041961"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "rs",
+        "limit": 25,
+        "value": "9264352640286184827636581422740"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "rs",
+        "limit": 25,
+        "value": "1129704721682424746495777660615"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "rs",
+        "limit": 25,
+        "value": "2429014845499199637305033133558"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "identifier_miss",
+      "query": {
+        "kind": "rs",
+        "limit": 25,
+        "value": "9753755197670875941254553599249"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "coordinate_narrow",
+      "query": {
+        "end": 3228833,
+        "kind": "coordinate",
+        "limit": 25,
+        "start": 3228829,
+        "value": "20"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "coordinate_narrow",
+      "query": {
+        "end": 152326588,
+        "kind": "coordinate",
+        "limit": 25,
+        "start": 152326584,
+        "value": "6"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "coordinate_narrow",
+      "query": {
+        "end": 46835545,
+        "kind": "coordinate",
+        "limit": 25,
+        "start": 46835541,
+        "value": "6"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "coordinate_narrow",
+      "query": {
+        "end": 49531795,
+        "kind": "coordinate",
+        "limit": 25,
+        "start": 49531791,
+        "value": "3"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "coordinate_wide",
+      "query": {
+        "end": 43431320,
+        "kind": "coordinate",
+        "limit": 25,
+        "start": 42931320,
+        "value": "1"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "coordinate_wide",
+      "query": {
+        "end": 5709064,
+        "kind": "coordinate",
+        "limit": 25,
+        "start": 5209064,
+        "value": "11"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "coordinate_wide",
+      "query": {
+        "end": 80649381,
+        "kind": "coordinate",
+        "limit": 25,
+        "start": 80149381,
+        "value": "5"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "coordinate_wide",
+      "query": {
+        "end": 46565797,
+        "kind": "coordinate",
+        "limit": 25,
+        "start": 46065797,
+        "value": "21"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "filtered",
+      "query": {
+        "classification": "Benign",
+        "kind": "gene",
+        "limit": 25,
+        "review_status": "criteria_provided,_multiple_submitters,_no_conflicts",
+        "value": "ttn"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "filtered",
+      "query": {
+        "classification": "Benign/Likely_benign",
+        "kind": "gene",
+        "limit": 25,
+        "review_status": "criteria_provided,_multiple_submitters,_no_conflicts",
+        "value": "ttn"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "filtered",
+      "query": {
+        "classification": "Benign/Likely_benign",
+        "kind": "gene",
+        "limit": 25,
+        "review_status": "criteria_provided,_single_submitter",
+        "value": "ttn"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "filtered",
+      "query": {
+        "classification": "Conflicting_classifications_of_pathogenicity",
+        "kind": "gene",
+        "limit": 25,
+        "review_status": "criteria_provided,_conflicting_classifications",
+        "value": "ttn"
+      },
+      "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9"
+    },
+    {
+      "class": "page_two",
+      "page": "WyI2MmZjMmY0ZDdjMDhjNDllZTQ4YjAwZTlhN2I5MjNkMDM5MWQ1NzY1YWE3OTA1MDQxZDk4OWVjMDcyNGQyZWE5IiwgNDQ0NjM2MiwgImUwOThhOGVkZDljY2I3YTczNzI1ZWM1ZmQzNmU2MGY1MjBmOWZjNjcwYjkwYzcwMWIyYzg5Y2VjNTM5ODRkNmQiXQ==",
+      "query": {
+        "kind": "gene",
+        "limit": 10,
+        "value": "dmd"
+      }
+    },
+    {
+      "class": "page_two",
+      "page": "WyI2MmZjMmY0ZDdjMDhjNDllZTQ4YjAwZTlhN2I5MjNkMDM5MWQ1NzY1YWE3OTA1MDQxZDk4OWVjMDcyNGQyZWE5IiwgMzkzMTE1LCAiYTBkMTAxMDRlNzBhZGYyOTJjZmU3ZTBkNWRkNTZkMWVjZmI3YWIyM2ZjOWExMWEyYWEzN2RiZDE2MmRkOGExYyJd",
+      "query": {
+        "kind": "gene",
+        "limit": 10,
+        "value": "ryr2"
+      }
+    },
+    {
+      "class": "page_two",
+      "page": "WyI2MmZjMmY0ZDdjMDhjNDllZTQ4YjAwZTlhN2I5MjNkMDM5MWQ1NzY1YWE3OTA1MDQxZDk4OWVjMDcyNGQyZWE5IiwgNjY5MjYzLCAiYTVlMzA1OGUyMjc4MTNjN2U0NTUxNDEwM2FmOTU3NzQyY2E2NTNlMDM3NmMyYWI3YzFkYTU2MDdjZTc2Y2YxMCJd",
+      "query": {
+        "kind": "gene",
+        "limit": 10,
+        "value": "ttn"
+      }
+    },
+    {
+      "class": "page_two",
+      "page": "WyI2MmZjMmY0ZDdjMDhjNDllZTQ4YjAwZTlhN2I5MjNkMDM5MWQ1NzY1YWE3OTA1MDQxZDk4OWVjMDcyNGQyZWE5IiwgMzMzMDA4OSwgImM3YWVkZDZmYmY2M2YwZDljMDQ5NDhmMjEwMDY0MDA4NTlhMzljYzU2MjJiMmRmNTA0N2ZhOGYyNWIxYmE1YTUiXQ==",
+      "query": {
+        "kind": "gene",
+        "limit": 10,
+        "value": "tsc2"
+      }
+    }
+  ],
+  "scope": "full",
+  "seed": 20261101
+}

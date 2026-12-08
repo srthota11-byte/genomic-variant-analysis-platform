@@ -1,0 +1,10 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr1	69134	.	A	G	.	.	.
+NC_000001.11	941303	.	A	TA	.	.	.
+chr1	930211	.	GAAG	G	.	.	.
+1	79653	.	T	A	.	.	.
+chr1	69134	.	C	G	.	.	.
+chr1	69134	.	A	<DEL>	.	.	.
+1	invalid	.	A	G	.	.	.

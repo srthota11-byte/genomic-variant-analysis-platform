@@ -1,0 +1,98 @@
+{
+  "input_sha256": "9602b8eb9d87dc9dce5355d9bc5fd894cfa9594a3790839523da817b93887cd7",
+  "release_id": "62fc2f4d7c08c49ee48b00e9a7b923d0391d5765aa7905041d989ec0724d2ea9",
+  "repeats": 3,
+  "scope": "full",
+  "seed": 20261101,
+  "selection": "seeded physical ordinals with accepted rows, ordered by ordinal; sizes are prefixes of the same 10000 inputs",
+  "timings": {
+    "100": [
+      {
+        "items_per_second": 9311.384037521575,
+        "lookup_and_assembly": 0.0014637499989476055,
+        "normalization": 0.007212291995529085,
+        "normalization_and_revalidation": 0.008060749998549,
+        "revalidation_and_copy": 0.0005338330010999925,
+        "total": 0.010739542005467229,
+        "validation": 0.0012007500045001507
+      },
+      {
+        "items_per_second": 9679.448601842549,
+        "lookup_and_assembly": 0.0014377920015249401,
+        "normalization": 0.0069129580006119795,
+        "normalization_and_revalidation": 0.007725458002823871,
+        "revalidation_and_copy": 0.0005035419962950982,
+        "total": 0.0103311670027324,
+        "validation": 0.0011500830005388707
+      },
+      {
+        "items_per_second": 9518.181105509004,
+        "lookup_and_assembly": 0.0013135830013197847,
+        "normalization": 0.007186832997831516,
+        "normalization_and_revalidation": 0.008018374996026978,
+        "revalidation_and_copy": 0.0005298750038491562,
+        "total": 0.010506209000595845,
+        "validation": 0.001160167004854884
+      }
+    ],
+    "1000": [
+      {
+        "items_per_second": 34405.840206940025,
+        "lookup_and_assembly": 0.008651750002172776,
+        "normalization": 0.009602207996067591,
+        "normalization_and_revalidation": 0.014612041995860636,
+        "revalidation_and_copy": 0.0045699999973294325,
+        "total": 0.02906483300466789,
+        "validation": 0.005781792002380826
+      },
+      {
+        "items_per_second": 35032.55838385036,
+        "lookup_and_assembly": 0.008546249999199063,
+        "normalization": 0.009528082999167964,
+        "normalization_and_revalidation": 0.014543875004164875,
+        "revalidation_and_copy": 0.004624416003935039,
+        "total": 0.028544875000079628,
+        "validation": 0.005438207997940481
+      },
+      {
+        "items_per_second": 34559.97275027993,
+        "lookup_and_assembly": 0.0088090419958462,
+        "normalization": 0.009812333999434486,
+        "normalization_and_revalidation": 0.0148990000016056,
+        "revalidation_and_copy": 0.004651374998502433,
+        "total": 0.028935207999893464,
+        "validation": 0.005206665999139659
+      }
+    ],
+    "10000": [
+      {
+        "items_per_second": 42101.983635267505,
+        "lookup_and_assembly": 0.10701633300050162,
+        "normalization": 0.035326917000929825,
+        "normalization_and_revalidation": 0.0836453329975484,
+        "revalidation_and_copy": 0.04768141599925002,
+        "total": 0.23751849999825936,
+        "validation": 0.04683133299840847
+      },
+      {
+        "items_per_second": 40644.19009052799,
+        "lookup_and_assembly": 0.10983783299889183,
+        "normalization": 0.03569729200535221,
+        "normalization_and_revalidation": 0.08548979199986206,
+        "revalidation_and_copy": 0.04914370799815515,
+        "total": 0.24603762500191806,
+        "validation": 0.05068170800223015
+      },
+      {
+        "items_per_second": 44026.09867090188,
+        "lookup_and_assembly": 0.09698133299389156,
+        "normalization": 0.03584716700424906,
+        "normalization_and_revalidation": 0.08413504099735292,
+        "revalidation_and_copy": 0.047703500000352506,
+        "total": 0.22713800000201445,
+        "validation": 0.045994083004188724
+      }
+    ]
+  },
+  "warmup": 1
+}

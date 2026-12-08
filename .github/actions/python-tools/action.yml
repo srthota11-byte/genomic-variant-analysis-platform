@@ -1,0 +1,26 @@
+name: Offline Python and bcftools
+description: Install locked Python packages and build the pinned bcftools release without genomic input downloads.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      with:
+        python-version-file: .python-version
+    - shell: bash
+      run: |
+        sudo apt-get update -q
+        sudo apt-get install -y --no-install-recommends build-essential bzip2 zlib1g-dev libbz2-dev liblzma-dev
+        python -m pip install uv==0.12.17
+        uv sync --locked
+        prefix="$RUNNER_TEMP/gvap-bcftools"
+        build_dir="$(mktemp -d)"
+        curl --fail --silent --show-error --location --retry 2 --max-time 180 \
+          https://github.com/samtools/bcftools/releases/download/1.25/bcftools-1.25.tar.bz2 \
+          --output "$build_dir/bcftools.tar.bz2"
+        echo "f96e583d2315998645bb56756f1c8f230c489512db2655b0f623198ebc8a2d99  $build_dir/bcftools.tar.bz2" | sha256sum --check -
+        tar -xjf "$build_dir/bcftools.tar.bz2" -C "$build_dir"
+        cd "$build_dir/bcftools-1.25"
+        ./configure --prefix="$prefix" --disable-libcurl --disable-bcftools-plugins
+        make -j2
+        make install
+        echo "$prefix/bin" >> "$GITHUB_PATH"
