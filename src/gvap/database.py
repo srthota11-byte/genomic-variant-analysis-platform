@@ -85,8 +85,8 @@ SELECT
 """
 
 
-def engine():
-    return create_engine(os.environ["GVAP_DATABASE_URL"])
+def engine(**options):
+    return create_engine(os.environ["GVAP_DATABASE_URL"], **options)
 
 
 def release_id(identity):

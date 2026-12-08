@@ -66,3 +66,10 @@ The Pages smoke fetched the subset over HTTPS and verified the exact local SHA-2
 Docker Engine was unavailable on the Mac. Hosted Docker Compose v2.38.2 built the PostgreSQL-backed CLI, API and web stack, upgraded and seeded a 21-record synthetic snapshot, then booted the API and web containers and verified their loopback HTTP responses. The first hosted check reached both services but its last assertion used ripgrep, which was absent on that runner. The rerun used the available text check and succeeded. Full-catalog container ingestion and opt-in container upload remain unverified. Native opt-in upload and full-catalog searches were exercised end to end.
 
 The software notice adds no software license. ClinVar's separate data-use policy governs source attribution.
+
+
+## Local upload deadline follow-up
+
+The upload body keeps its 30-second receive deadline. After receipt, processing shares a separate 30-second budget across bcftools, PostgreSQL catalog statements, and cooperative parser and matcher checks. The API returns a fixed HTTP 504 after the worker finishes canceling the timed-out operation and cleaning up. Uploads use a dedicated connection pool. The CLI, offline panel generator, and historical measurements retain their original behavior.
+
+The timeout regressions run a real stalled child process and a PostgreSQL statement that waits. They check process reaping, transaction rollback, scratch cleanup, upload-slot ownership and a successful subsequent upload. Timeout responses, captured app logs and the local PostgreSQL statement log were checked for the synthetic VCF marker.

@@ -16,13 +16,23 @@ def create_app(db=None, *, upload_config=None, reference=None):
     @asynccontextmanager
     async def lifespan(app):
         app.state.db = database.engine() if db is None else db
+        app.state.upload_db = app.state.db
         try:
             if config.enabled:
+                if db is None:
+                    # Keep slow catalog traffic from holding the upload's connection slot.
+                    app.state.upload_db = database.engine(
+                        pool_size=1, max_overflow=0,
+                        pool_timeout=upload.PROCESSING_TIMEOUT_SECONDS,
+                        connect_args={"connect_timeout": 5},
+                    )
                 app.state.reference = reference or matching.verified(
                     Path(".cache/inputs"), manifest_from(Path("inputs.json"))
                 )
             yield
         finally:
+            if app.state.upload_db is not app.state.db:
+                app.state.upload_db.dispose()
             if db is None:
                 app.state.db.dispose()
 

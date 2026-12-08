@@ -85,7 +85,8 @@ def lookup(cursor, release, keys, contigs, mode):
     """, params)
 
 
-def match(cursor, reference, items, mode="normalized", release_id=None, *, snapshot=None, contigs=None):
+def match(cursor, reference, items, mode="normalized", release_id=None, *, snapshot=None, contigs=None,
+          remaining=None):
     if not isinstance(items, list) or not 1 <= len(items) <= MAX_BATCH:
         raise ValueError(f"batch must be an array of 1 to {MAX_BATCH} structured alleles")
     if mode not in ("normalized", "exact"):
@@ -104,6 +105,8 @@ def match(cursor, reference, items, mode="normalized", release_id=None, *, snaps
     lookup_keys = {}
     with pysam.FastaFile(str(reference.path)) as fasta:
         for ordinal, item in enumerate(items, 1):
+            if remaining is not None:
+                remaining()
             status, reason, contig = classify(item, release, aliases, fasta)
             results.append({"item": ordinal, "status": status or "valid_miss", "reason": reason, "matches": []})
             if status:
@@ -122,13 +125,17 @@ def match(cursor, reference, items, mode="normalized", release_id=None, *, snaps
 
             start = perf_counter()
             with TemporaryDirectory(dir=reference.scratch) as scratch:
-                variants.normalize_batch(pending, contigs, fasta, reference.path, Path(scratch), emit, timings)
+                variants.normalize_batch(
+                    pending, contigs, fasta, reference.path, Path(scratch), emit, timings, remaining=remaining,
+                )
             timings["normalization_and_revalidation"] = perf_counter() - start
 
     matches = defaultdict(dict)
     start = perf_counter()
     if lookup_keys:
         for row in lookup(cursor, release["id"], lookup_keys, contigs, mode):
+            if remaining is not None:
+                remaining()
             ids = matches[row["item"]].setdefault(row["ordinal"], [])
             if row["variation_id"] is not None:
                 ids.append(row["variation_id"])

@@ -190,7 +190,7 @@ def equivalent(fasta, accession, raw, normalized):
     return apply(raw_pos, raw_ref, raw_alt) == apply(pos, ref, alt)
 
 
-def normalize_batch(batch, contigs, fasta, target, scratch, emit, timings):
+def normalize_batch(batch, contigs, fasta, target, scratch, emit, timings, *, remaining=None):
     source = scratch / "batch.vcf"
     destination = scratch / "normalized.vcf"
     started = perf_counter()
@@ -201,16 +201,20 @@ def normalize_batch(batch, contigs, fasta, target, scratch, emit, timings):
             out.write(f"##contig=<ID={c.accession},length={c.length}>\n")
         out.write(COLUMNS + "\n")
         for record, contig in batch:
+            if remaining is not None:
+                remaining()
             out.write(f"{contig.accession}\t{record.pos}\t{record.ordinal}\t"
                       f"{record.ref}\t{record.alt}\t.\t.\t.\n")
     subprocess.run([
         "bcftools", "norm", "--fasta-ref", str(target), "--check-ref", "e",
         "--no-version", "-Ov", "-o", str(destination), str(source),
-    ], check=True, capture_output=True, text=True)
+    ], check=True, capture_output=True, text=True, timeout=remaining() if remaining is not None else None)
     timings["normalization"] += perf_counter() - started
     started = perf_counter()
     with destination.open() as result:
         for line in result:
+            if remaining is not None:
+                remaining()
             if line.startswith("#"):
                 continue
             row = Record.read(0, line)

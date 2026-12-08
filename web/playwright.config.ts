@@ -19,7 +19,9 @@ const projects = [
 ];
 
 export default defineConfig({
-  testDir: "./e2e", fullyParallel: true, workers: 2,
+  testDir: "./e2e", fullyParallel: true,
+  // Local projects share an API that accepts one upload at a time.
+  workers: hosted ? 2 : 1,
   reporter: process.env.CI ? "github" : "list", retries: process.env.CI ? 1 : 0,
   use: { trace: "retain-on-failure" }, projects,
   webServer: hosted ? undefined : [

@@ -3,16 +3,21 @@ import asyncio
 import io
 import os
 import re
+import subprocess
 from dataclasses import dataclass
 from ipaddress import ip_address
+from time import monotonic
 
 from fastapi import HTTPException, Request
+from psycopg.errors import QueryCanceled
 from starlette.concurrency import run_in_threadpool
 
 from gvap import catalog, matching, variants
 from gvap.cli import db_cursor
 
 MAX_BYTES = 5 * 1024 * 1024
+BODY_TIMEOUT_SECONDS = 30
+PROCESSING_TIMEOUT_SECONDS = 30
 SUPPORTED_FORMAT = {"##fileformat=VCFv4.1", "##fileformat=VCFv4.2"}
 DECLARATION = re.compile(
     r"(?<![A-Za-z0-9])(?:GRCh[0-9]+(?:\.p[0-9]+)?|hg[0-9]+|NCBI[0-9]+|hs37d5|b37|"
@@ -24,6 +29,36 @@ CONTIG_PAIR = re.compile(r'([A-Za-z][A-Za-z0-9_]*)=("(?:[^"\\]|\\.)*"|[^,"<>\s]+
 
 class VcfError(ValueError):
     """A safe, actionable message without user-supplied data."""
+
+
+class ProcessingTimeout(TimeoutError):
+    """Upload processing exhausted its shared deadline."""
+
+
+@dataclass(frozen=True)
+class ProcessingDeadline:
+    expires_at: float
+
+    def remaining(self):
+        seconds = self.expires_at - monotonic()
+        if seconds <= 0:
+            raise ProcessingTimeout
+        return seconds
+
+
+class UploadCursor:
+    """Apply the remaining upload budget before each catalog statement."""
+
+    def __init__(self, cursor, remaining):
+        self.cursor = cursor
+        self.remaining = remaining
+
+    def execute(self, statement, params=None, **kwargs):
+        # PostgreSQL interprets zero as an unlimited statement timeout.
+        budget_ms = max(1, int(self.remaining() * 1000))
+        self.cursor.execute("SELECT set_config('statement_timeout', %s, true)", (f"{budget_ms}ms",))
+        self.remaining()
+        return self.cursor.execute(statement, params, **kwargs)
 
 
 @dataclass(frozen=True)
@@ -83,7 +118,7 @@ def parse_contig(line, aliases, release):
     return label
 
 
-def parse(data, aliases, release):
+def parse(data, aliases, release, *, remaining=None):
     if data.startswith(b"\x1f\x8b"):
         raise VcfError("Decompress the file and select a plain-text .vcf file.")
     if data.startswith(b"BCF"):
@@ -99,6 +134,8 @@ def parse(data, aliases, release):
     declared = set()
     data_start = 0
     for number, line in enumerate(source, 2):
+        if remaining is not None:
+            remaining()
         line = line.rstrip("\n")
         if line == variants.COLUMNS:
             data_start = number
@@ -118,6 +155,8 @@ def parse(data, aliases, release):
         raise VcfError("Add the tab-separated eight-column #CHROM header.")
     items, originals = [], []
     for source_line, line in enumerate(source, data_start + 1):
+        if remaining is not None:
+            remaining()
         line = line.rstrip("\n")
         if len(items) >= matching.MAX_BATCH:
             raise OverflowError("The VCF exceeds 10,000 data rows.")
@@ -135,25 +174,52 @@ def parse(data, aliases, release):
     return items, originals
 
 
-def annotate(db, reference, data, release_id=None):
-    with db_cursor(db) as (cursor, _):
-        snapshot = catalog.resolve(cursor, release_id)
-        if snapshot["provenance"].get("assembly", {}).get("vcf_reference", "GRCh38") != "GRCh38":
-            raise VcfError("The selected catalog does not use GRCh38.")
-        contigs = catalog.contigs_for(cursor, snapshot)
-        items, originals = parse(data, variants.alias_table(contigs), snapshot)
-        result = matching.match(cursor, reference, items, snapshot=snapshot, contigs=contigs)
-    result["assembly_accession"] = snapshot["assembly"]
-    result["source_date"] = snapshot["source_date"]
-    for row, original in zip(result["results"], originals, strict=True):
-        row["original"] = original
-        if row["status"] == "malformed":
-            row["reason"] = "malformed_vcf_row"
+def annotate(db, reference, data, release_id=None, *, deadline=None):
+    remaining = deadline.remaining if deadline is not None else None
+    try:
+        if remaining is not None:
+            remaining()
+        with db_cursor(db) as (cursor, _):
+            if remaining is not None:
+                cursor = UploadCursor(cursor, remaining)
+                cursor.execute("SET LOCAL log_parameter_max_length_on_error = 0")
+            snapshot = catalog.resolve(cursor, release_id)
+            if snapshot["provenance"].get("assembly", {}).get("vcf_reference", "GRCh38") != "GRCh38":
+                raise VcfError("The selected catalog does not use GRCh38.")
+            contigs = catalog.contigs_for(cursor, snapshot)
+            items, originals = parse(data, variants.alias_table(contigs), snapshot, remaining=remaining)
+            result = matching.match(cursor, reference, items, snapshot=snapshot, contigs=contigs, remaining=remaining)
+            result["assembly_accession"] = snapshot["assembly"]
+            result["source_date"] = snapshot["source_date"]
+            for row, original in zip(result["results"], originals, strict=True):
+                if remaining is not None:
+                    remaining()
+                row["original"] = original
+                if row["status"] == "malformed":
+                    row["reason"] = "malformed_vcf_row"
+            if remaining is not None:
+                remaining()
+        if remaining is not None:
+            remaining()
+    except (QueryCanceled, subprocess.TimeoutExpired):
+        if deadline is None:
+            raise
+        # The child has exited and db_cursor has unwound before this is returned.
+        raise ProcessingTimeout from None
+    except Exception:
+        if remaining is not None:
+            remaining()
+        raise
     return result
 
 
 def add_route(app, config):
     gate = asyncio.Lock()
+
+    def release_after_worker(worker):
+        if not worker.cancelled():
+            worker.exception()  # A disconnected request no longer receives this exception.
+        gate.release()
 
     @app.post("/v1/annotate", include_in_schema=config.enabled)
     async def upload(request: Request):
@@ -176,28 +242,41 @@ def add_route(app, config):
             raise HTTPException(415, "Use an uncompressed request.")
         if gate.locked():
             raise HTTPException(429, "An annotation is already running. Try again when it finishes.")
-        async with gate:
-            data = bytearray()
+        await gate.acquire()
+        worker = None
+        data = bytearray()
+        try:
             try:
-                async with asyncio.timeout(30):
+                async with asyncio.timeout(BODY_TIMEOUT_SECONDS):
                     async for chunk in request.stream():
                         if len(data) + len(chunk) > MAX_BYTES:
                             raise HTTPException(413, "The VCF exceeds 5 MiB.")
                         data.extend(chunk)
-                release_id = request.headers.get("x-gvap-release")
-                return await run_in_threadpool(annotate, app.state.db, app.state.reference, data, release_id)
-            except HTTPException:
-                raise
             except TimeoutError:
                 raise HTTPException(408, "The VCF upload took too long.") from None
-            except OverflowError as error:
-                raise HTTPException(413, str(error)) from None
-            except catalog.Missing:
-                raise HTTPException(404, "The selected release is unavailable.") from None
-            except VcfError as error:
-                raise HTTPException(422, str(error)) from None
-            except ValueError:
-                raise HTTPException(422, "Catalog release or reference verification failed.") from None
-            except Exception:
-                # An exception can contain a scratch path or input from native tooling.
-                raise HTTPException(500, "Local annotation failed while processing the VCF.") from None
+            deadline = ProcessingDeadline(monotonic() + PROCESSING_TIMEOUT_SECONDS)
+            release_id = request.headers.get("x-gvap-release")
+            worker = asyncio.create_task(run_in_threadpool(
+                annotate, app.state.upload_db, app.state.reference, data, release_id, deadline=deadline,
+            ))
+            return await asyncio.shield(worker)
+        except HTTPException:
+            raise
+        except ProcessingTimeout:
+            raise HTTPException(504, "VCF annotation exceeded the processing deadline.") from None
+        except OverflowError as error:
+            raise HTTPException(413, str(error)) from None
+        except catalog.Missing:
+            raise HTTPException(404, "The selected release is unavailable.") from None
+        except VcfError as error:
+            raise HTTPException(422, str(error)) from None
+        except ValueError:
+            raise HTTPException(422, "Catalog release or reference verification failed.") from None
+        except Exception:
+            # An exception can contain a scratch path or input from native tooling.
+            raise HTTPException(500, "Local annotation failed while processing the VCF.") from None
+        finally:
+            if worker is not None and not worker.done():
+                worker.add_done_callback(release_after_worker)
+            else:
+                gate.release()

@@ -119,3 +119,84 @@ def test_cleanup_after_normalizer_failure(client, tmp_path, monkeypatch):
     assert response.status_code == 500
     assert "DO NOT ECHO" not in response.text
     assert not list(tmp_path.glob("tmp*"))
+
+
+PRIVATE_MARKER = "PRIVATE_VCF_TIMEOUT_SENTINEL"
+
+
+def assert_private_timeout(response, capfd, caplog):
+    assert response.status_code == 504
+    assert response.json() == {"detail": "VCF annotation exceeded the processing deadline."}
+    captured = capfd.readouterr()
+    assert PRIVATE_MARKER not in response.text + captured.out + captured.err + caplog.text
+
+
+def test_stalled_normalizer_is_killed_before_next_upload(client, tmp_path, monkeypatch, capfd, caplog):
+    import os
+
+    web, _ = client
+    pid_file = tmp_path / "normalizer.pid"
+    shim = tmp_path / "bcftools"
+    shim.write_text(
+        "#!/usr/bin/env python3\n"
+        "import os, sys, time\n"
+        "from pathlib import Path\n"
+        "Path(os.environ['GVAP_TEST_NORMALIZER_PID']).write_text(str(os.getpid()))\n"
+        f"print({PRIVATE_MARKER!r}, file=sys.stderr, flush=True)\n"
+        "time.sleep(60)\n"
+    )
+    shim.chmod(0o755)
+    with monkeypatch.context() as stalled:
+        stalled.setattr("gvap.upload.PROCESSING_TIMEOUT_SECONDS", 1)
+        stalled.setenv("GVAP_TEST_NORMALIZER_PID", str(pid_file))
+        stalled.setenv("PATH", f"{tmp_path}{os.pathsep}{os.environ['PATH']}")
+        response = web.post("/v1/annotate", headers=HEADERS, content=vcf(row(3, PRIVATE_MARKER, "A", "AA")))
+    assert_private_timeout(response, capfd, caplog)
+    with pytest.raises(ProcessLookupError):
+        os.kill(int(pid_file.read_text()), 0)
+    assert not list(tmp_path.glob("tmp*"))
+    follow_up = web.post("/v1/annotate", headers=HEADERS, content=vcf(row(3, ".", "A", "AA")))
+    assert follow_up.status_code == 200 and follow_up.json()["results"][0]["status"] == "matched"
+
+
+def test_database_timeout_rolls_back_before_upload_slot_is_released(client, db, tmp_path, monkeypatch, capfd, caplog):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Event
+
+    from psycopg.errors import QueryCanceled
+
+    from gvap.cli import db_cursor
+
+    web, _ = client
+    cancelled, finish_cleanup = Event(), Event()
+
+    def stalled_lookup(cursor, *_):
+        setting = cursor.execute("SHOW log_parameter_max_length_on_error").fetchone()
+        assert setting["log_parameter_max_length_on_error"] == "0"
+        cursor.execute("CREATE TEMP TABLE annotation_timeout_probe (n int)")
+        try:
+            cursor.execute("SELECT pg_sleep(60), %s::text", (PRIVATE_MARKER,))
+        except QueryCanceled as exc:
+            assert "statement timeout" in exc.diag.message_primary
+            cancelled.set()
+            assert finish_cleanup.wait(timeout=10)
+            raise
+
+    with monkeypatch.context() as stalled:
+        stalled.setattr("gvap.upload.PROCESSING_TIMEOUT_SECONDS", 1)
+        stalled.setattr(matching, "lookup", stalled_lookup)
+        with ThreadPoolExecutor(max_workers=1) as pool:
+            request = pool.submit(web.post, "/v1/annotate", headers=HEADERS,
+                                  content=vcf(row(3, PRIVATE_MARKER, "A", "AA")))
+            try:
+                assert cancelled.wait(timeout=10), "PostgreSQL never cancelled its active statement"
+                assert web.post("/v1/annotate", headers=HEADERS, content=vcf(row(3, ".", "A", "AA"))).status_code == 429
+            finally:
+                finish_cleanup.set()
+            response = request.result(timeout=10)
+    assert_private_timeout(response, capfd, caplog)
+    assert not list(tmp_path.glob("tmp*"))
+    with db_cursor(db) as (cursor, _):
+        assert cursor.execute("SELECT to_regclass('annotation_timeout_probe') AS name").fetchone()["name"] is None
+    follow_up = web.post("/v1/annotate", headers=HEADERS, content=vcf(row(3, ".", "A", "AA")))
+    assert follow_up.status_code == 200 and follow_up.json()["results"][0]["status"] == "matched"
