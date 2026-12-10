@@ -1,6 +1,12 @@
-# Genomic Variant Analysis Platform
+# Variant Atlas
 
-Phase 1 loads public human ClinVar VCF snapshots into PostgreSQL for research and education. Its interfaces are the CLI and the database schema. The measured validation and limitations are in [the implementation report](reports/phase-1.md).
+Explore public ClinVar classifications and annotate GRCh38 VCFs against a local, versioned catalog. Search by gene, identifier, or locus, then inspect source classifications, review status, and conflicting reports.
+
+[Open the public demo](https://srthota11-byte.github.io/genomic-variant-analysis-platform/) · [Run the local app](#native-local-app) · [Release report](reports/phase3/release.md)
+
+The public demo uses a 268-record extract and includes a walkthrough with a seven-row example VCF. Search results reflect that extract. The local app can query a full selected ClinVar snapshot and enables VCF annotation only when explicitly configured. Variant Atlas is intended for research and education.
+
+The [initial ingestion report](reports/phase-1.md) covers the versioned PostgreSQL catalog, validation, and scope. See the [software notice](LICENSE.md) and [ClinVar attribution](#data-attribution) for reuse terms.
 
 ## Docker Compose setup
 
